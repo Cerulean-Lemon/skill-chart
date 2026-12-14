@@ -8,6 +8,7 @@ mkdir -p "$DIR"
 curl -fsSL "$RAW" -o "$DIR/skill_chart.py.new" 2>/dev/null && python3 -m py_compile "$DIR/skill_chart.py.new" 2>/dev/null && mv "$DIR/skill_chart.py.new" "$DIR/skill_chart.py"
 rm -f "$DIR/skill_chart.py.new"
 if command -v python3 >/dev/null 2>&1 && [ -f "$DIR/skill_chart.py" ]; then
+  pkill -f "$DIR/skill_chart.py" 2>/dev/null; sleep 0.3   # 예전 도우미가 켜져 있으면 새 버전으로 교체
   nohup python3 "$DIR/skill_chart.py" >"$DIR/log.txt" 2>&1 &
   disown
 else
