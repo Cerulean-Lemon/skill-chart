@@ -1,6 +1,38 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "rising_rank": {
+  "erkamyaman/rust-anything": 1,
+  "Misakago/langcore-live2d-studio": 2,
+  "DeadInternetStudios/100x-engineer-skill": 3,
+  "EL4CTEO/fast-anything": 4,
+  "cayden970207/nb3-pixel-character-craft": 5,
+  "hejingzhouai/geminidock": 6,
+  "zhenbai123/GPT-code-video-skills": 7,
+  "erkamyaman/sleepytoken": 8,
+  "maobao-ai/banana3-25d-parallax": 9,
+  "pierridotite/mobile-agent-testers": 10,
+  "mikutyan4/P-Accept": 11,
+  "qianyiai/KuroCat": 12,
+  "O2eg/prompt-and-agent-engineering": 13,
+  "Jaksenc/icon-design": 14,
+  "EL4CTEO/rust-blender-mcp": 15,
+  "sybil-solutions/inference-optimisation-skill": 16,
+  "NVlabs/nanolize": 17,
+  "Intelfy-Co/virality-skills": 18,
+  "papapitufo/atlas": 19,
+  "flowith-ai/awesome-gpt-6.3-astra": 20,
+  "danielwh2/sprite-stacking": 21,
+  "DrHazemAli/well-architected": 22,
+  "crispens/fanqiecli": 23,
+  "Jonnyhlkw/muse-xkit": 24,
+  "doorlessai/explainer-video": 25,
+  "scrolltide/ai-studio-skill": 26,
+  "sybil-solutions/skill-distill": 27,
+  "sherwinvishesh/clara": 28,
+  "agnogad/ohmyrust": 29,
+  "sakuraoxo-clio/weiyu-vibevideo-skills": 30
+ },
+ "prev_rank": {
   "Misakago/langcore-live2d-studio": 1,
   "erkamyaman/rust-anything": 2,
   "hejingzhouai/geminidock": 3,
@@ -32,7 +64,6 @@
   "kaomei/explainer-video": 29,
   "Moh4696/inkworks-skill": 30
  },
- "prev_rank": {},
  "first_seen": {
   "wrong-nebula/sculta": "2026-12-14",
   "51bodila/all-uncensored-ai": "2026-12-14",
@@ -132,6 +163,13 @@
   "elementalsouls/Claude-BugHunter": "2026-12-14",
   "VoltAgent/claude-code-skills": "2026-12-14",
   "googleworkspace/cli": "2026-12-14",
-  "lumtekvn/lumreels": "2026-12-14"
+  "lumtekvn/lumreels": "2026-12-14",
+  "DrHazemAli/well-architected": "2026-12-15",
+  "crispens/fanqiecli": "2026-12-15",
+  "doorlessai/explainer-video": "2026-12-15",
+  "liuhongran626/F2AX": "2026-12-15",
+  "Phantom-Con-Artist/unparalleled-motion-design": "2026-12-15",
+  "WinkLore/cartoon-shorts-kit": "2026-12-15",
+  "clipy-recorder/video-to-markdown": "2026-12-15"
  }
 }
