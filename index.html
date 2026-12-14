@@ -401,7 +401,9 @@ document.addEventListener('click',e=>{
 $('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render(false)});
 addEventListener('hashchange',()=>{render(true);const a=document.querySelector('.tab.on');a&&a.scrollIntoView({inline:'nearest',block:'nearest'});if(scrollY>$('main').offsetTop)$('main').scrollIntoView()});
 
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;hero();vinyl();chips();syncVinyl();render(true)})
+const RAW='https://raw.githubusercontent.com/Cerulean-Lemon/skill-chart/main/data.json';
+const load=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
+(location.hostname.endsWith('github.io')?load(RAW).catch(()=>load('data.json')):load('data.json')).then(d=>{D=d;hero();vinyl();chips();syncVinyl();render(true)})
  .catch(()=>{$('view').innerHTML=empty('차트 데이터를 불러오지 못했어요.<br>잠시 후 새로고침해 주세요.')});
 }
 </script>
