@@ -203,6 +203,37 @@ footer b{color:var(--ink2);display:block;margin-bottom:4px}
 .totop.show{opacity:1;pointer-events:auto}
 .grain{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
+
+.inst{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg3);display:inline-flex;align-items:center;gap:6px;padding:0 14px;cursor:pointer;font-weight:700;font-size:14px;white-space:nowrap}
+.inst:hover{border-color:var(--acc);color:var(--ink)}
+.inst.done{background:color-mix(in srgb,#36e3a1 16%,transparent);border-color:transparent;color:color-mix(in srgb,#36e3a1 70%,var(--ink))}
+.helper{display:none;align-items:center;gap:6px;font-size:13px;font-weight:700;padding:6px 10px;border-radius:99px;background:color-mix(in srgb,#36e3a1 16%,transparent);color:color-mix(in srgb,#36e3a1 70%,var(--ink))}
+.helper.on{display:inline-flex}
+.scrim{position:fixed;inset:0;z-index:60;background:#0008;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;padding:16px}
+.scrim.open{display:flex}
+@media(min-width:720px){.scrim{align-items:center}}
+.sheet{width:min(100%,520px);background:var(--bg2);border:1px solid var(--line);border-radius:26px;padding:26px;display:flex;flex-direction:column;gap:16px;max-height:90vh;overflow:auto}
+.sheet .h{display:flex;gap:14px;align-items:center}
+.sheet h3{font-size:22px;line-height:1.25;font-weight:800}
+.sheet .h small{display:block;font-size:13px;color:var(--ink3)}
+.sheet .x{margin-left:auto}
+.sheet .desc{font-size:15.5px;color:var(--ink2);line-height:1.65}
+.sheet .note{font-size:14px;color:var(--ink2);background:var(--bg3);border-radius:14px;padding:12px 14px;line-height:1.6}
+.sheet .note b{color:var(--ink)}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:16px;border:1px solid var(--line);background:var(--bg3);font-weight:750;font-size:16px;cursor:pointer;width:100%}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.pri:disabled{opacity:.6;cursor:progress}
+.btn:hover{filter:brightness(1.08)}
+.btns{display:grid;gap:8px}
+.alt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}
+.alt .btn{font-size:14.5px;min-height:48px}
+.res{font-size:14.5px;line-height:1.6;border-radius:14px;padding:12px 14px;background:color-mix(in srgb,#36e3a1 14%,transparent)}
+.res.err{background:color-mix(in srgb,#ff3b5c 14%,transparent)}
+.res code{font-size:13px}
+.spin{animation:rot 1s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);z-index:70;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:650;font-size:15px;opacity:0;transition:.25s;pointer-events:none;max-width:calc(100% - 32px)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:720px){.inst span{display:none}.inst{padding:0 12px}}
 @media (max-width:1024px){.intro,.disc{grid-column:span 12;min-height:0}.disc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.disc h2{grid-column:1/-1}.podium{grid-template-columns:minmax(0,1fr)}.pod{min-height:0}.pod .rk{font-size:48px}}
 @media (max-width:720px){
  .disc{grid-template-columns:minmax(0,1fr)}
@@ -227,6 +258,7 @@ footer b{color:var(--ink2);display:block;margin-bottom:4px}
 <div class="wrap hd">
   <a class="logo" href="#top" aria-label="나의 스킬 차트 처음으로"><span class="mk"></span>SKILL CHART</a>
   <div class="hdr">
+    <span class="helper" id="helper"></span>
     <span class="upd"><span class="dot"></span><span id="upd">불러오는 중</span></span>
     <button class="ib" id="theme" aria-label="밝기 전환"></button>
   </div>
@@ -267,12 +299,14 @@ footer b{color:var(--ink2);display:block;margin-bottom:4px}
   <div><b>어디서 가져오나요?</b>GitHub 토픽 claude-skills, agent-skills, claude-code, claude-code-plugin 등을 매일 아침 검색합니다. 한국어 요약은 Claude가 매일 덧붙여요.</div>
   <div><b>♥ 관심 목록</b>하트를 누른 스킬은 지금 쓰는 브라우저에만 저장됩니다. 설치를 마치면 보유 스킬로 옮겨 드려요.</div>
 </div></footer>
+<div class="scrim" id="scrim" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="sheet" id="sheet"></div></div>
+<div class="toast" id="toast" role="status"></div>
 <button class="ib totop" id="totop" aria-label="맨 위로"></button>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
 <script>
 {
-const I={"shorts": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "video": "<path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z\" /> <path d=\"m6.2 5.3 3.1 3.9\" /> <path d=\"m12.4 3.4 3.1 4\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z\" />", "audio": "<path d=\"M2 10v3\" /> <path d=\"M6 6v11\" /> <path d=\"M10 3v18\" /> <path d=\"M14 8v7\" /> <path d=\"M18 5v13\" /> <path d=\"M22 10v3\" />", "design": "<circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\" /> <path d=\"M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z\" />", "social": "<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\" /> <path d=\"m21.854 2.147-10.94 10.939\" />", "marketing": "<path d=\"m3 11 18-5v12L3 14v-3z\" /> <path d=\"M11.6 16.8a3 3 0 1 1-5.8-1.6\" />", "research": "<path d=\"m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44\" /> <path d=\"m13.56 11.747 4.332-.924\" /> <path d=\"m16 21-3.105-6.21\" /> <path d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /> <path d=\"m6.158 8.633 1.114 4.456\" /> <path d=\"m8 21 3.105-6.21\" /> <circle cx=\"12\" cy=\"13\" r=\"2\" />", "agent": "<path d=\"M12 8V4H8\" /> <rect width=\"16\" height=\"12\" x=\"4\" y=\"8\" rx=\"2\" /> <path d=\"M2 14h2\" /> <path d=\"M20 14h2\" /> <path d=\"M15 13v2\" /> <path d=\"M9 13v2\" />", "dev": "<path d=\"m18 16 4-4-4-4\" /> <path d=\"m6 8-4 4 4 4\" /> <path d=\"m14.5 4-5 16\" />", "etc": "<path d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\" /> <path d=\"M20 3v4\" /> <path d=\"M22 5h-4\" /> <path d=\"M4 17v2\" /> <path d=\"M5 18H3\" />", "flame": "<path d=\"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z\" />", "disc": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M6 12c0-1.7.7-3.2 1.8-4.2\" /> <circle cx=\"12\" cy=\"12\" r=\"2\" /> <path d=\"M18 12c0 1.7-.7 3.2-1.8 4.2\" />", "wand": "<path d=\"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72\" /> <path d=\"m14 7 3 3\" /> <path d=\"M5 6v4\" /> <path d=\"M19 14v4\" /> <path d=\"M10 2v2\" /> <path d=\"M7 8H3\" /> <path d=\"M21 16h-4\" /> <path d=\"M11 3H9\" />", "crown": "<path d=\"M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z\" /> <path d=\"M5 21h14\" />", "lib": "<rect width=\"8\" height=\"18\" x=\"3\" y=\"3\" rx=\"1\" /> <path d=\"M7 3v18\" /> <path d=\"M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z\" />", "grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" /> <rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" /> <rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" /> <rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" />", "heart": "<path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" />", "out": "<path d=\"M7 7h10v10\" /> <path d=\"M7 17 17 7\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "search": "<circle cx=\"11\" cy=\"11\" r=\"8\" /> <path d=\"m21 21-4.3-4.3\" />", "up": "<polyline points=\"22 7 13.5 15.5 8.5 10.5 2 17\" /> <polyline points=\"16 7 22 7 22 13\" />", "down": "<polyline points=\"22 17 13.5 8.5 8.5 13.5 2 7\" /> <polyline points=\"16 17 22 17 22 11\" />", "owned": "<path d=\"m16 16 2 2 4-4\" /> <path d=\"M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14\" /> <path d=\"m7.5 4.27 9 5.15\" /> <polyline points=\"3.29 7 12 12 20.71 7\" /> <line x1=\"12\" x2=\"12\" y1=\"22\" y2=\"12\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <polyline points=\"12 6 12 12 16 14\" />", "zap": "<path d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\" />", "check": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m9 12 2 2 4-4\" />", "chev": "<path d=\"m9 18 6-6-6-6\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "github": "<path d=\"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4\" /> <path d=\"M9 18c-4.51 2-5-2-7-2\" />", "arrowup": "<path d=\"m5 12 7-7 7 7\" /> <path d=\"M12 19V5\" />", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\" /> <path d=\"M12 2v2\" /> <path d=\"M12 20v2\" /> <path d=\"m4.93 4.93 1.41 1.41\" /> <path d=\"m17.66 17.66 1.41 1.41\" /> <path d=\"M2 12h2\" /> <path d=\"M20 12h2\" /> <path d=\"m6.34 17.66-1.41 1.41\" /> <path d=\"m19.07 4.93-1.41 1.41\" />", "moon": "<path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\" />"};
+const I={"shorts": "<rect width=\"14\" height=\"20\" x=\"5\" y=\"2\" rx=\"2\" ry=\"2\" /> <path d=\"M12 18h.01\" />", "video": "<path d=\"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z\" /> <path d=\"m6.2 5.3 3.1 3.9\" /> <path d=\"m12.4 3.4 3.1 4\" /> <path d=\"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z\" />", "audio": "<path d=\"M2 10v3\" /> <path d=\"M6 6v11\" /> <path d=\"M10 3v18\" /> <path d=\"M14 8v7\" /> <path d=\"M18 5v13\" /> <path d=\"M22 10v3\" />", "design": "<circle cx=\"13.5\" cy=\"6.5\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"17.5\" cy=\"10.5\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"8.5\" cy=\"7.5\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"6.5\" cy=\"12.5\" r=\".5\" fill=\"currentColor\" /> <path d=\"M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z\" />", "social": "<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\" /> <path d=\"m21.854 2.147-10.94 10.939\" />", "marketing": "<path d=\"m3 11 18-5v12L3 14v-3z\" /> <path d=\"M11.6 16.8a3 3 0 1 1-5.8-1.6\" />", "research": "<path d=\"m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44\" /> <path d=\"m13.56 11.747 4.332-.924\" /> <path d=\"m16 21-3.105-6.21\" /> <path d=\"M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z\" /> <path d=\"m6.158 8.633 1.114 4.456\" /> <path d=\"m8 21 3.105-6.21\" /> <circle cx=\"12\" cy=\"13\" r=\"2\" />", "agent": "<path d=\"M12 8V4H8\" /> <rect width=\"16\" height=\"12\" x=\"4\" y=\"8\" rx=\"2\" /> <path d=\"M2 14h2\" /> <path d=\"M20 14h2\" /> <path d=\"M15 13v2\" /> <path d=\"M9 13v2\" />", "dev": "<path d=\"m18 16 4-4-4-4\" /> <path d=\"m6 8-4 4 4 4\" /> <path d=\"m14.5 4-5 16\" />", "etc": "<path d=\"M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z\" /> <path d=\"M20 3v4\" /> <path d=\"M22 5h-4\" /> <path d=\"M4 17v2\" /> <path d=\"M5 18H3\" />", "flame": "<path d=\"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z\" />", "disc": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"M6 12c0-1.7.7-3.2 1.8-4.2\" /> <circle cx=\"12\" cy=\"12\" r=\"2\" /> <path d=\"M18 12c0 1.7-.7 3.2-1.8 4.2\" />", "wand": "<path d=\"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72\" /> <path d=\"m14 7 3 3\" /> <path d=\"M5 6v4\" /> <path d=\"M19 14v4\" /> <path d=\"M10 2v2\" /> <path d=\"M7 8H3\" /> <path d=\"M21 16h-4\" /> <path d=\"M11 3H9\" />", "crown": "<path d=\"M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z\" /> <path d=\"M5 21h14\" />", "lib": "<rect width=\"8\" height=\"18\" x=\"3\" y=\"3\" rx=\"1\" /> <path d=\"M7 3v18\" /> <path d=\"M20.4 18.9c.2.5-.1 1.1-.6 1.3l-1.9.7c-.5.2-1.1-.1-1.3-.6L11.1 5.1c-.2-.5.1-1.1.6-1.3l1.9-.7c.5-.2 1.1.1 1.3.6Z\" />", "grid": "<rect width=\"7\" height=\"7\" x=\"3\" y=\"3\" rx=\"1\" /> <rect width=\"7\" height=\"7\" x=\"14\" y=\"3\" rx=\"1\" /> <rect width=\"7\" height=\"7\" x=\"14\" y=\"14\" rx=\"1\" /> <rect width=\"7\" height=\"7\" x=\"3\" y=\"14\" rx=\"1\" />", "heart": "<path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\" />", "out": "<path d=\"M7 7h10v10\" /> <path d=\"M7 17 17 7\" />", "star": "<path d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />", "search": "<circle cx=\"11\" cy=\"11\" r=\"8\" /> <path d=\"m21 21-4.3-4.3\" />", "up": "<polyline points=\"22 7 13.5 15.5 8.5 10.5 2 17\" /> <polyline points=\"16 7 22 7 22 13\" />", "down": "<polyline points=\"22 17 13.5 8.5 8.5 13.5 2 7\" /> <polyline points=\"16 17 22 17 22 11\" />", "owned": "<path d=\"m16 16 2 2 4-4\" /> <path d=\"M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l2-1.14\" /> <path d=\"m7.5 4.27 9 5.15\" /> <polyline points=\"3.29 7 12 12 20.71 7\" /> <line x1=\"12\" x2=\"12\" y1=\"22\" y2=\"12\" />", "clock": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <polyline points=\"12 6 12 12 16 14\" />", "zap": "<path d=\"M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z\" />", "check": "<circle cx=\"12\" cy=\"12\" r=\"10\" /> <path d=\"m9 12 2 2 4-4\" />", "chev": "<path d=\"m9 18 6-6-6-6\" />", "x": "<path d=\"M18 6 6 18\" /> <path d=\"m6 6 12 12\" />", "github": "<path d=\"M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4\" /> <path d=\"M9 18c-4.51 2-5-2-7-2\" />", "arrowup": "<path d=\"m5 12 7-7 7 7\" /> <path d=\"M12 19V5\" />", "sun": "<circle cx=\"12\" cy=\"12\" r=\"4\" /> <path d=\"M12 2v2\" /> <path d=\"M12 20v2\" /> <path d=\"m4.93 4.93 1.41 1.41\" /> <path d=\"m17.66 17.66 1.41 1.41\" /> <path d=\"M2 12h2\" /> <path d=\"M20 12h2\" /> <path d=\"m6.34 17.66-1.41 1.41\" /> <path d=\"m19.07 4.93-1.41 1.41\" />", "moon": "<path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\" />", "dl": "<path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4\" /> <polyline points=\"7 10 12 15 17 10\" /> <line x1=\"12\" x2=\"12\" y1=\"15\" y2=\"3\" />", "copy": "<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\" /> <path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\" />", "folder": "<path d=\"m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2\" />", "term": "<polyline points=\"4 17 10 11 4 5\" /> <line x1=\"12\" x2=\"20\" y1=\"19\" y2=\"19\" />", "msg": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\" /> <path d=\"M13 8H7\" /> <path d=\"M17 12H7\" />", "spin": "<path d=\"M21 12a9 9 0 1 1-6.219-8.56\" />", "plug": "<path d=\"M6.3 20.3a2.4 2.4 0 0 0 3.4 0L12 18l-6-6-2.3 2.3a2.4 2.4 0 0 0 0 3.4Z\" /> <path d=\"m2 22 3-3\" /> <path d=\"M7.5 13.5 10 11\" /> <path d=\"M10.5 16.5 13 14\" /> <path d=\"m18 3-4 4h6l-4 4\" />"};
 const ic=(k,cls='i')=>`<svg class="${cls}" data-k="${k}" viewBox="0 0 24 24" aria-hidden="true">${I[k]||I.etc}</svg>`;
 const CC={shorts:'#ff3b5c',video:'#ff7a45',audio:'#ffc93d',design:'#a77bff',social:'#38c5ff',marketing:'#ff5fbf',research:'#4d8bff',agent:'#36e3a1',dev:'#9aa6bd',etc:'#c7c7d1'};
 const CORDER=['shorts','video','audio','design','social','marketing','research','agent','dev','etc'];
@@ -318,7 +352,7 @@ function row(x,n,showMv){const [o,r]=x.repo.split('/');return `<li class="row" s
  ${x.ko?`<p class="ko">${esc(x.ko)}</p>`:''}<p class="en">${esc(x.desc)}</p>
  <div class="tags"><span class="tg c">${ic(x.cat)}${esc(cname(x.cat))}</span><span class="tg">${ic('clock')}${age(x.age)}</span>${x.lang?`<span class="tg">${esc(x.lang)}</span>`:''}</div></div>
  <div class="side"><div class="st"><b class="tnum">${ic('star')}${fmt(x.stars)}</b><small class="tnum">하루 +${fmt(Math.round(x.velocity))}</small></div>
- <button class="hrt${liked[x.repo]?' on':''}" data-r="${esc(x.repo)}" aria-pressed="${!!liked[x.repo]}" aria-label="${esc(r)} 관심 목록에 ${liked[x.repo]?'빼기':'담기'}">${ic('heart')}</button></div></li>`}
+ ${instBtn(x)}<button class="hrt${liked[x.repo]?' on':''}" data-r="${esc(x.repo)}" aria-pressed="${!!liked[x.repo]}" aria-label="${esc(r)} 관심 목록에 ${liked[x.repo]?'빼기':'담기'}">${ic('heart')}</button></div></li>`}
 function empty(msg,k='search'){return `<div class="empty"><span class="cico lg2" style="--c:var(--ink3)">${ic(k)}</span>${msg}</div>`}
 function list(arr,showMv,useRank){const a=arr.filter(match);return a.length?`<ol class="list">${a.map((x,i)=>row(x,useRank?x.rank:i+1,showMv)).join('')}</ol>`:empty(cat!=='all'?`‘${esc(cname(cat))}’ 카테고리에는 아직 해당하는 스킬이 없어요.<br>다른 카테고리를 눌러 보세요.`:'검색 결과가 없어요.')}
 
@@ -327,6 +361,9 @@ function ownedView(){
  const counts=CORDER.map(c=>[c,D.playlist.filter(p=>p.cat===c).length]).filter(x=>x[1]);
  let h=`<div class="dist" role="group" aria-label="보유 스킬 카테고리 분포">${counts.map(([c,n])=>`<button style="--c:${CC[c]};--n:${n}" data-c="${c}" title="${esc(cname(c))} ${n}개" aria-label="${esc(cname(c))} ${n}개만 보기">${ic(c)}${n}</button>`).join('')}</div>
  <div class="distl">${counts.map(([c,n])=>`<span style="--c:${CC[c]}"><i></i>${esc(cname(c))} ${n}</span>`).join('')}</div>`;
+ const own=new Set(D.playlist.map(p=>p.repo.toLowerCase()));const m=allItems();
+ const NI=HELPER?Object.keys(HELPER.installed).filter(r=>!own.has(r.toLowerCase())).map(r=>m.get(r)).filter(Boolean).filter(match):[];
+ if(NI.length)h+=`<section class="grp" style="--c:#36e3a1;display:block"><header><span class="cico">${ic('dl')}</span><div><h3>방금 설치한 스킬</h3><p>차트에서 설치한 스킬이에요. 다음 정리 때 알맞은 카테고리로 옮겨 드려요.</p></div><span class="cnt">${NI.length}개</span></header><ol class="list">${NI.map((x,i)=>row(x,i+1,false)).join('')}</ol></section>`;
  if(!P.length)return h+empty('검색 결과가 없어요.');
  for(const c of CORDER){const g=P.filter(p=>p.cat===c);if(!g.length)continue;
   h+=(h.includes('class="grps"')?'':'<div class="grps">')+`<section class="grp" style="--c:${CC[c]}"><header><span class="cico">${ic(c)}</span><div><h3>${esc(cname(c))}</h3><p>${esc(D.cats[c]?.when||'')}</p></div><span class="cnt">${g.length}개 보유</span></header><div class="own">${g.map(p=>`<article class="card oc"><div class="h"><div><h4>${esc(p.name)}</h4><span class="src repo">${esc(p.repo)}</span></div><span class="cico sm">${ic(c)}</span></div><p class="what">${esc(p.what)}</p><p class="when"><b>이럴 때</b><span>${esc(p.when)}</span></p><div class="ft"><span class="tnum">${ic('star')} ${fmt(p.stars)}</span>${p.pushed?`<span>최근 업데이트 ${esc(p.pushed.slice(5).replace('-','.'))}</span>`:''}<a href="${esc(p.url)}" target="_blank" rel="noopener">GitHub ${ic('out')}</a></div></article>`).join('')}</div></section>`}
@@ -393,7 +430,48 @@ function hero(){
  if(window.gsap&&!reduce){gsap.from('.intro h1,.intro .sub,.kpi',{y:24,opacity:0,duration:.8,stagger:.08,ease:'power3.out'});gsap.from('.vinyl svg',{scale:.85,rotate:-40,opacity:0,duration:1.2,ease:'expo.out'});gsap.from('.pod',{y:30,opacity:0,duration:.7,stagger:.1,delay:.2,ease:'power3.out'})}
 }
 
+
+/* 설치 */
+let HELPER=null;const TOKEN=document.querySelector('meta[name=sc-helper]')?.content;
+const api=(p,b)=>fetch(p,{method:b?'POST':'GET',headers:{'X-SC-Token':TOKEN,'Content-Type':'application/json'},body:b?JSON.stringify(b):undefined}).then(r=>r.json());
+const isInst=r=>!!(HELPER&&HELPER.installed&&HELPER.installed[r]);
+function instBtn(x){return isInst(x.repo)?`<button class="inst done" data-i="${esc(x.repo)}" aria-label="${esc(x.repo)} 설치됨">${ic('check')}<span>설치됨</span></button>`:`<button class="inst" data-i="${esc(x.repo)}" aria-label="${esc(x.repo)} 설치하기">${ic('dl')}<span>설치</span></button>`}
+function toast(t){const e=$('toast');e.textContent=t;e.classList.add('show');clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove('show'),2600)}
+async function copy(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){toast('복사하지 못했어요. 길게 눌러 직접 선택해 주세요.')}}
+let lastFocus=null;
+function openSheet(repo){
+ const x=allItems().get(repo)||D.playlist.find(p=>p.repo===repo);if(!x)return;lastFocus=document.activeElement;
+ const [o,r]=repo.split('/');const done=isInst(repo);
+ const cmd=`python3 ~/Desktop/.skill-chart/skill_chart.py install ${repo}`;
+ const ask=`GitHub 스킬 ${repo} (https://github.com/${repo}) 를 내 맥의 Claude Code에 설치해줘.`;
+ $('sheet').style.setProperty('--c',CC[x.cat]);
+ $('sheet').innerHTML=`<div class="h"><span class="cico lg2" style="--c:${CC[x.cat]}">${ic(x.cat)}</span><div><h3 id="shT" class="repo">${esc(r)}</h3><small class="repo">${esc(o)} · ${esc(cname(x.cat))}</small></div><button class="ib x" id="shX" aria-label="닫기">${ic('x')}</button></div>
+ <p class="desc">${esc(x.ko||x.what||x.desc)}</p>
+ ${HELPER?`<p class="note">누르면 이 맥에 저장소를 받아 <b>~/.claude/skills</b>에 연결해요. 스킬 파일(SKILL.md)이 없는 일반 프로그램이면 받아만 두고 폴더를 열어 드려요.</p>
+ <div class="btns"><button class="btn pri" id="doInst">${ic(done?'check':'dl')}${done?'다시 설치(업데이트)':'이 맥에 바로 설치'}</button>${done?`<button class="btn" id="reveal">${ic('folder')}받은 폴더 열기</button>`:''}</div><div id="res"></div>`
+ :`<p class="note"><b>바로 설치하려면</b> 맥 바탕화면의 ‘스킬 차트’를 더블클릭해서 열어 주세요. 그 창에서는 버튼 한 번으로 설치돼요. 지금은 아래 방법 중 하나로 설치할 수 있어요.</p>`}
+ <div class="alt"><button class="btn" id="cpAsk">${ic('msg')}Claude에게 부탁 문장 복사</button><button class="btn" id="cpCmd">${ic('term')}터미널 명령 복사</button></div>
+ <a class="btn" href="https://github.com/${esc(repo)}" target="_blank" rel="noopener">${ic('github')}GitHub에서 자세히 보기 ${ic('out')}</a>`;
+ $('scrim').classList.add('open');document.body.style.overflow='hidden';$('shX').focus();
+ $('shX').onclick=closeSheet;
+ $('cpAsk').onclick=()=>copy(ask,'Claude에게 붙여 넣을 문장을 복사했어요');
+ $('cpCmd').onclick=()=>copy(cmd,'터미널 명령을 복사했어요');
+ if($('reveal'))$('reveal').onclick=()=>api('/api/reveal',{repo});
+ if($('doInst'))$('doInst').onclick=async()=>{const b=$('doInst');b.disabled=true;b.innerHTML=`<svg class="i spin" viewBox="0 0 24 24">${I.spin}</svg>설치하는 중…`;
+  try{const j=await api('/api/install',{repo});if(!j.ok)throw new Error(j.error||'설치에 실패했어요');
+   const R=j.result;HELPER.installed[repo]=R;
+   const what=R.kind==='plugin'?`Claude 플러그인 ${R.plugins.length}개(${esc(R.plugins.join(', '))})와 스킬 ${R.skills.length}개를 설치했어요.`:R.kind==='skill'?`스킬 ${R.skills.length}개를 설치했어요: <b>${esc(R.skills.slice(0,8).join(', '))}${R.skills.length>8?' 외':''}</b>`:'스킬 파일이 없는 일반 프로그램이라 받아만 뒀어요. README를 보고 실행해 주세요.';
+   $('res').innerHTML=`<div class="res">${what}<br>Claude Code를 새로 열면 바로 쓸 수 있어요.</div>`;
+   b.disabled=false;b.innerHTML=`${ic('folder')}받은 폴더 열기`;b.onclick=()=>api('/api/reveal',{repo});
+   toast('설치 완료');render(false)}
+  catch(e){b.disabled=false;b.innerHTML=`${ic('dl')}다시 시도`;$('res').innerHTML=`<div class="res err">${esc(e.message)}</div>`}};
+}
+function closeSheet(){$('scrim').classList.remove('open');document.body.style.overflow='';lastFocus&&lastFocus.focus()}
+$('scrim').addEventListener('click',e=>{if(e.target.id==='scrim')closeSheet()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&$('scrim').classList.contains('open'))closeSheet()});
+
 document.addEventListener('click',e=>{
+ const ib=e.target.closest('[data-i]');if(ib){openSheet(ib.dataset.i);return}
  const c=e.target.closest('.chip,.lg,.dist button');if(c){const v=c.dataset.c;setCat(c.classList.contains('chip')?v:(cat===v?'all':v),c.classList.contains('lg')?true:false);return}
  const g=e.target.closest('[data-go]');if(g){cat=g.dataset.go;location.hash='chart';chips();syncVinyl();return}
  const h=e.target.closest('.hrt');if(h){const r=h.dataset.r;if(liked[r])delete liked[r];else liked[r]=1;save();render(false)}
@@ -403,7 +481,8 @@ addEventListener('hashchange',()=>{render(true);const a=document.querySelector('
 
 const RAW='https://raw.githubusercontent.com/Cerulean-Lemon/skill-chart/main/data.json';
 const load=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()});
-(location.hostname.endsWith('github.io')?load(RAW).catch(()=>load('data.json')):load('data.json')).then(d=>{D=d;hero();vinyl();chips();syncVinyl();render(true)})
+(location.hostname.endsWith('github.io')?load(RAW).catch(()=>load('data.json')):load('data.json')).then(d=>{D=d;hero();vinyl();chips();syncVinyl();render(true);
+ if(TOKEN)api('/api/ping').then(j=>{if(j.ok){HELPER=j;$('helper').innerHTML=`${ic('plug')}설치 도우미 연결됨`;$('helper').classList.add('on');render(false)}}).catch(()=>{})})
  .catch(()=>{$('view').innerHTML=empty('차트 데이터를 불러오지 못했어요.<br>잠시 후 새로고침해 주세요.')});
 }
 </script>
