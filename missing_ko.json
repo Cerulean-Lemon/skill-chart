@@ -1,14 +1,6 @@
 {
- "VoltAgent/awesome-openclaw-skills": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
- "VoltAgent/claude-code-skills": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
- "alchaincyf/nuwa-skill": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
  "alibaba/open-code-review": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
- "boringmarketer/boring-marketing-skills": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
- "elementalsouls/Claude-BugHunter": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
- "googleworkspace/cli": " Community CLI for Google Workspace APIs.",
  "hesreallyhim/awesome-claude-code": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable sho",
- "obsidianmd/obsidian-skills": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
- "sidharthrajaram/walle": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
- "virgiliojr94/book-to-skill": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
- "wshobson/agents": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
+ "lumtekvn/lumreels": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI a",
+ "obsidianmd/obsidian-skills": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
 }

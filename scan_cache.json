@@ -5,15 +5,19 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "erkamyaman/rust-anything": {
 "pushed": "2026-12-13",
-"verdict": "unchecked",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"실행 파일(프로그램 바이너리) 포함",
+"사용자에게 숨기라는 지시"
 ],
-"v": 2
+"skills": 3,
+"binaries": 1,
+"v": 3
 },
 "nexu-io/opengame": {
 "pushed": "2026-12-13",
@@ -21,7 +25,7 @@
 "risk": [
 "용량이 커서 검사하지 못함"
 ],
-"v": 2
+"v": 3
 },
 "hejingzhouai/geminidock": {
 "pushed": "2026-12-13",
@@ -31,7 +35,7 @@
 ],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "EL4CTEO/fast-anything": {
 "pushed": "2026-12-13",
@@ -41,7 +45,7 @@
 ],
 "skills": 4,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
 "pushed": "2026-12-13",
@@ -52,7 +56,7 @@
 ],
 "skills": 28,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "zhenbai123/GPT-code-video-skills": {
 "pushed": "2026-12-12",
@@ -60,7 +64,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "maobao-ai/banana3-25d-parallax": {
 "pushed": "2026-12-13",
@@ -68,7 +72,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "cayden970207/nb3-pixel-character-craft": {
 "pushed": "2026-12-13",
@@ -76,7 +80,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "erkamyaman/sleepytoken": {
 "pushed": "2026-12-14",
@@ -84,7 +88,7 @@
 "risk": [],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "pierridotite/mobile-agent-testers": {
 "pushed": "2026-12-11",
@@ -95,7 +99,7 @@
 ],
 "skills": 2,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "Jaksenc/icon-design": {
 "pushed": "2026-12-09",
@@ -103,18 +107,18 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "qianyiai/KuroCat": {
 "pushed": "2026-12-13",
 "verdict": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "EL4CTEO/rust-blender-mcp": {
 "pushed": "2026-12-14",
@@ -122,7 +126,7 @@
 "risk": [],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "clipy-recorder/clipy": {
 "pushed": "2026-12-10",
@@ -132,7 +136,7 @@
 ],
 "skills": 2,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "sybil-solutions/inference-optimisation-skill": {
 "pushed": "2026-12-04",
@@ -140,7 +144,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "O2eg/prompt-and-agent-engineering": {
 "pushed": "2026-12-13",
@@ -148,7 +152,7 @@
 "risk": [],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "NVlabs/nanolize": {
 "pushed": "2026-12-13",
@@ -156,7 +160,7 @@
 "risk": [],
 "skills": 3,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "mikutyan4/P-Accept": {
 "pushed": "2026-12-14",
@@ -164,7 +168,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "papapitufo/atlas": {
 "pushed": "2026-12-12",
@@ -172,7 +176,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "danielwh2/sprite-stacking": {
 "pushed": "2026-12-11",
@@ -180,7 +184,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "Jonnyhlkw/muse-xkit": {
 "pushed": "2026-12-13",
@@ -188,7 +192,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "flowith-ai/awesome-gpt-6.3-astra": {
 "pushed": "2026-12-13",
@@ -198,7 +202,7 @@
 ],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "sybil-solutions/skill-distill": {
 "pushed": "2026-11-21",
@@ -206,7 +210,7 @@
 "risk": [],
 "skills": 2,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "scrolltide/ai-studio-skill": {
 "pushed": "2026-12-03",
@@ -214,7 +218,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "maobao-ai/banana3-3d-poster": {
 "pushed": "2026-12-13",
@@ -222,7 +226,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "sakuraoxo-clio/weiyu-vibevideo-skills": {
 "pushed": "2026-12-05",
@@ -230,7 +234,7 @@
 "risk": [],
 "skills": 5,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "agnogad/ohmyrust": {
 "pushed": "2026-12-13",
@@ -240,7 +244,7 @@
 ],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "openartifactsai/open-artifacts": {
 "pushed": "2026-12-13",
@@ -250,19 +254,17 @@
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
 "실행 파일(프로그램 바이너리) 포함"
 ],
-"skills": 9,
+"skills": 0,
 "binaries": 1,
-"v": 2
+"v": 3
 },
 "sherwinvishesh/clara": {
 "pushed": "2026-12-13",
-"verdict": "danger",
-"risk": [
-"글자 순서를 눈속임하는 숨은 제어 문자"
-],
+"verdict": "safe",
+"risk": [],
 "skills": 6,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "EH-bitcoin/true-story-video": {
 "pushed": "2026-12-11",
@@ -270,7 +272,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "hardikrana111h-spec/trade-stories-dsl": {
 "pushed": "2026-12-09",
@@ -278,7 +280,7 @@
 "risk": [],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "Intelfy-Co/virality-skills": {
 "pushed": "2026-12-13",
@@ -286,7 +288,7 @@
 "risk": [],
 "skills": 2,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "AgriciDaniel/prompting-master-brain": {
 "pushed": "2026-12-10",
@@ -294,7 +296,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "springwall/mini-game-video-skill": {
 "pushed": "2026-12-13",
@@ -302,7 +304,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "lusor-ai/skills": {
 "pushed": "2026-12-08",
@@ -310,7 +312,7 @@
 "risk": [],
 "skills": 34,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "Carm1ne6/quant-strategies": {
 "pushed": "2026-12-11",
@@ -318,7 +320,7 @@
 "risk": [],
 "skills": 34,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "SaschaHeyer/model-bunker": {
 "pushed": "2026-12-11",
@@ -329,7 +331,7 @@
 ],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "JamesDimachkie/make-the-film": {
 "pushed": "2026-12-06",
@@ -337,7 +339,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "Moh4696/inkworks-skill": {
 "pushed": "2026-11-25",
@@ -347,7 +349,7 @@
 ],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "kaomei/explainer-video": {
 "pushed": "2026-12-13",
@@ -355,7 +357,7 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "mocasus/unprompted": {
 "pushed": "2026-12-05",
@@ -363,15 +365,17 @@
 "risk": [],
 "skills": 8,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "morluto/rea": {
 "pushed": "2026-12-14",
-"verdict": "unchecked",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"v": 2
+"skills": 8,
+"binaries": 0,
+"v": 3
 },
 "DietrichGebert/ponytail": {
 "pushed": "2026-12-13",
@@ -379,28 +383,30 @@
 "risk": [],
 "skills": 14,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "anthropics/skills": {
 "pushed": "2026-12-04",
-"verdict": "danger",
+"verdict": "caution",
 "risk": [
-"숨기라는 지시와 개인 정보 접근이 함께 있음",
 "받은 스크립트를 바로 실행 (curl | sh)",
 "사용자에게 숨기라는 지시",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
 "skills": 20,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "garrytan/gstack": {
 "pushed": "2026-12-14",
-"verdict": "unchecked",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
 ],
-"v": 2
+"skills": 75,
+"binaries": 0,
+"v": 3
 },
 "Leonxlnx/taste-skill": {
 "pushed": "2026-12-14",
@@ -408,15 +414,15 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "pbakaus/impeccable": {
 "pushed": "2026-12-14",
-"verdict": "unchecked",
-"risk": [
-"용량이 커서 검사하지 못함"
-],
-"v": 2
+"verdict": "safe",
+"risk": [],
+"skills": 27,
+"binaries": 0,
+"v": 3
 },
 "addyosmani/agent-skills": {
 "pushed": "2026-12-03",
@@ -424,23 +430,33 @@
 "risk": [],
 "skills": 26,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "thedotmack/claude-mem": {
 "pushed": "2026-12-14",
-"verdict": "unchecked",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"키체인(저장된 비밀번호) 읽기",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"v": 2
+"skills": 48,
+"binaries": 0,
+"v": 3
 },
 "paperclipai/paperclip": {
 "pushed": "2026-12-14",
-"verdict": "unchecked",
+"verdict": "danger",
 "risk": [
-"용량이 커서 검사하지 못함"
+"글자 순서를 눈속임하는 숨은 제어 문자",
+"설치할 때 자동 실행되는 스크립트(postinstall)",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"v": 2
+"skills": 65,
+"binaries": 0,
+"v": 3
 },
 "nexu-io/open-design": {
 "pushed": "2026-12-14",
@@ -448,7 +464,7 @@
 "risk": [
 "용량이 커서 검사하지 못함"
 ],
-"v": 2
+"v": 3
 },
 "tt-a1i/archify": {
 "pushed": "2026-12-13",
@@ -456,7 +472,7 @@
 "risk": [
 "용량이 커서 검사하지 못함"
 ],
-"v": 2
+"v": 3
 },
 "Egonex-AI/Understand-Anything": {
 "pushed": "2026-12-13",
@@ -466,7 +482,7 @@
 ],
 "skills": 9,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "career-ops-hq/career-ops": {
 "pushed": "2026-12-13",
@@ -477,17 +493,15 @@
 ],
 "skills": 15,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "cathrynlavery/diagram-design": {
 "pushed": "2026-12-13",
-"verdict": "caution",
-"risk": [
-"사용자에게 숨기라는 지시"
-],
+"verdict": "safe",
+"risk": [],
 "skills": 1,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "ComposioHQ/awesome-claude-skills": {
 "pushed": "2026-09-18",
@@ -495,7 +509,7 @@
 "risk": [],
 "skills": 864,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "blader/humanizer": {
 "pushed": "2026-12-13",
@@ -503,15 +517,20 @@
 "risk": [],
 "skills": 2,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "code-yeongyu/oh-my-openagent": {
 "pushed": "2026-12-14",
-"verdict": "unchecked",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"설치할 때 자동 실행되는 스크립트(postinstall)",
+"외부 메신저 웹훅으로 전송",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
-"v": 2
+"skills": 3,
+"binaries": 0,
+"v": 3
 },
 "ayghri/i-have-adhd": {
 "pushed": "2026-12-10",
@@ -519,7 +538,7 @@
 "risk": [],
 "skills": 2,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "emilkowalski/skills": {
 "pushed": "2026-12-13",
@@ -529,15 +548,17 @@
 ],
 "skills": 22,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "K-Dense-AI/scientific-agent-skills": {
 "pushed": "2026-12-07",
-"verdict": "unchecked",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"v": 2
+"skills": 177,
+"binaries": 0,
+"v": 3
 },
 "erkamyaman/safe-anything": {
 "pushed": "2026-12-13",
@@ -564,15 +585,14 @@
 },
 "lumtekvn/lumreels": {
 "pushed": "2026-12-13",
-"verdict": "danger",
+"verdict": "caution",
 "risk": [
-"글자 순서를 눈속임하는 숨은 제어 문자",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "boringmarketer/boring-marketing-skills": {
 "pushed": "2026-11-17",
@@ -588,20 +608,20 @@
 "risk": [],
 "skills": 0,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "alibaba/open-code-review": {
 "pushed": "2026-12-12",
 "verdict": "caution",
 "risk": [
-"설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
+"설치할 때 자동 실행되는 스크립트(postinstall)",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "실행 파일(프로그램 바이너리) 포함"
 ],
 "skills": 6,
 "binaries": 1,
-"v": 2
+"v": 3
 },
 "obsidianmd/obsidian-skills": {
 "pushed": "2026-11-26",
@@ -609,7 +629,7 @@
 "risk": [],
 "skills": 7,
 "binaries": 0,
-"v": 2
+"v": 3
 },
 "CherryHQ/cherry-studio": {
 "pushed": "2026-12-14",

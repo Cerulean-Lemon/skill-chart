@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14 10:18",
+"updated": "2026-12-14 10:21",
 "cats": {
 "shorts": {
 "name": "숏폼·클립",
@@ -50,7 +50,7 @@
 "what": "마케팅 분야 전문가 에이전트 37종(레딧·틱톡·인스타 전략가, 콘텐츠 크리에이터 등)을 Claude에 바로 입히는 에이전트 모음 (전체 283종 중 마케팅만 설치)",
 "when": "한 작업을 여러 전문가 관점(기획·카피·검수)으로 나눠 맡기고 싶을 때",
 "url": "https://github.com/msitarzewski/agency-agents",
-"stars": 175087,
+"stars": 175088,
 "pushed": "2026-12-03",
 "catName": "마케팅·카피"
 },
@@ -61,7 +61,7 @@
 "what": "HTML/코드로 모션그래픽과 영상을 만들고 기존 영상을 편집하는 오픈소스 AI 비디오 에디터",
 "when": "릴스·쇼츠에 들어갈 자막 애니메이션, 인트로, 텍스트 모션을 만들 때",
 "url": "https://github.com/heygen-com/hyperframes",
-"stars": 102059,
+"stars": 102060,
 "pushed": "2026-12-14",
 "catName": "영상 제작·편집"
 },
@@ -72,7 +72,7 @@
 "what": "인스타·유튜브·틱톡 등 28개 이상 채널에 게시물을 예약 발행하는 SNS 스케줄러",
 "when": "완성된 콘텐츠를 여러 플랫폼에 한 번에 예약 업로드할 때",
 "url": "https://github.com/gitroomhq/postiz-app",
-"stars": 43724,
+"stars": 43725,
 "pushed": "2026-12-13",
 "catName": "SNS 업로드·운영"
 },
@@ -83,7 +83,7 @@
 "what": "레딧·X·유튜브 등에서 최근 30일간 화제인 내용을 조사해 출처와 함께 정리하는 리서치 스킬",
 "when": "콘텐츠 주제를 정하기 전에 지금 뜨는 이야기와 반응을 확인할 때",
 "url": "https://github.com/mvanhorn/last30days-skill",
-"stars": 84139,
+"stars": 84140,
 "pushed": "2026-12-13",
 "catName": "리서치·트렌드"
 },
@@ -94,7 +94,7 @@
 "what": "유튜브 등 수천 개 사이트에서 영상·음성을 내려받는 명령줄 다운로더",
 "when": "레퍼런스 영상이나 내 원본 영상을 로컬로 받아 편집·분석할 때",
 "url": "https://github.com/yt-dlp/yt-dlp",
-"stars": 215272,
+"stars": 215273,
 "pushed": "2026-12-13",
 "catName": "영상 제작·편집"
 },
@@ -127,7 +127,7 @@
 "what": "유명 브랜드 디자인 시스템을 DESIGN.md 문서로 정리한 참고 자료 모음. 프로젝트에 넣으면 그 스타일로 디자인",
 "when": "특정 브랜드 느낌(애플, 스트라이프 등)으로 일관된 디자인을 만들 때",
 "url": "https://github.com/VoltAgent/awesome-design-md",
-"stars": 140153,
+"stars": 140154,
 "pushed": "2026-12-11",
 "catName": "디자인·이미지"
 },
@@ -149,7 +149,7 @@
 "what": "긴 영상에서 바이럴 구간을 AI로 찾아 9:16 쇼츠로 자동 잘라주는 클립 생성기",
 "when": "롱폼 영상 하나로 쇼츠·릴스 여러 개를 뽑아낼 때",
 "url": "https://github.com/mutonby/openshorts",
-"stars": 10538,
+"stars": 10539,
 "pushed": "2026-12-14",
 "catName": "숏폼·클립"
 },
@@ -205,10 +205,41 @@
 "catName": "영상 제작·편집"
 },
 {
+"repo": "erkamyaman/rust-anything",
+"url": "https://github.com/erkamyaman/rust-anything",
+"desc": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+"stars": 16558,
+"created": "2026-11-16",
+"pushed": "2026-12-13",
+"lang": "Rust",
+"topics": [
+"agent-skills",
+"claude-code",
+"cli",
+"code-migration",
+"codex",
+"ffi"
+],
+"age": 28,
+"velocity": 591.4,
+"cat": "dev",
+"size": 379626,
+"safety": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"실행 파일(프로그램 바이너리) 포함",
+"사용자에게 숨기라는 지시"
+],
+"rank": 2,
+"move": "new",
+"ko": "앱을 원본과 비교 검증하며 조금씩 Rust로 다시 쓰는 스킬",
+"catName": "개발·코딩"
+},
+{
 "repo": "hejingzhouai/geminidock",
 "url": "https://github.com/hejingzhouai/geminidock",
 "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-"stars": 686,
+"stars": 687,
 "created": "2026-12-12",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -221,14 +252,14 @@
 "gemini"
 ],
 "age": 2,
-"velocity": 343.0,
+"velocity": 343.5,
 "cat": "dev",
 "size": 393,
 "safety": "caution",
 "risk": [
 "로그인 시 자동 실행 등록"
 ],
-"rank": 2,
+"rank": 3,
 "move": "new",
 "ko": "맥의 Gemini 앱을 Claude Code가 부르는 백그라운드 보조 에이전트로 바꿈",
 "catName": "개발·코딩"
@@ -237,7 +268,7 @@
 "repo": "EL4CTEO/fast-anything",
 "url": "https://github.com/EL4CTEO/fast-anything",
 "desc": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents",
-"stars": 7482,
+"stars": 7483,
 "created": "2026-11-21",
 "pushed": "2026-12-13",
 "lang": "Rust",
@@ -257,7 +288,7 @@
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
-"rank": 3,
+"rank": 4,
 "move": "new",
 "ko": "느린 명령을 분석해 실제로 빨라지는 수정만 골라주는 성능 개선 스킬",
 "catName": "개발·코딩"
@@ -266,7 +297,7 @@
 "repo": "DeadInternetStudios/100x-engineer-skill",
 "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
 "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-"stars": 6818,
+"stars": 6819,
 "created": "2026-11-23",
 "pushed": "2026-12-13",
 "lang": "JavaScript",
@@ -287,7 +318,7 @@
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"rank": 4,
+"rank": 5,
 "move": "new",
 "ko": "프롬프트를 검증된 실서비스 수준 코드로 바꿔주는 코딩 스킬",
 "catName": "개발·코딩"
@@ -314,7 +345,7 @@
 "size": 10549,
 "safety": "safe",
 "risk": [],
-"rank": 5,
+"rank": 6,
 "move": "new",
 "ko": "나노바나나3로 게임용 픽셀 캐릭터 스프라이트를 만드는 스킬",
 "catName": "디자인·이미지"
@@ -334,7 +365,7 @@
 "size": 302,
 "safety": "safe",
 "risk": [],
-"rank": 6,
+"rank": 7,
 "move": "new",
 "ko": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원",
 "catName": "영상 제작·편집"
@@ -361,7 +392,7 @@
 "size": 2210,
 "safety": "safe",
 "risk": [],
-"rank": 7,
+"rank": 8,
 "move": "new",
 "ko": "평면 이미지 한 장을 입체감 있는 2.5D 패럴랙스 릴스로 바꾸는 스킬",
 "catName": "영상 제작·편집"
@@ -370,7 +401,7 @@
 "repo": "erkamyaman/sleepytoken",
 "url": "https://github.com/erkamyaman/sleepytoken",
 "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-"stars": 1219,
+"stars": 1220,
 "created": "2026-12-08",
 "pushed": "2026-12-14",
 "lang": "Rust",
@@ -383,12 +414,12 @@
 "codex"
 ],
 "age": 6,
-"velocity": 203.2,
+"velocity": 203.3,
 "cat": "dev",
 "size": 9404,
 "safety": "safe",
 "risk": [],
-"rank": 8,
+"rank": 9,
 "move": "new",
 "ko": "자는 동안 남은 AI 사용량으로 메모 속 아이디어를 프로젝트로 만들어줌",
 "catName": "개발·코딩"
@@ -418,7 +449,7 @@
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"rank": 9,
+"rank": 10,
 "move": "new",
 "ko": "실제 폰 20대에서 AI가 사용자처럼 앱을 테스트하는 도구",
 "catName": "개발·코딩"
@@ -445,7 +476,7 @@
 "size": 288,
 "safety": "safe",
 "risk": [],
-"rank": 10,
+"rank": 11,
 "move": "new",
 "ko": "앱 스타일에 맞는 아이콘 세트를 그려주는 아이콘 디자인 스킬",
 "catName": "디자인·이미지"
@@ -472,10 +503,10 @@
 "size": 43537,
 "safety": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"rank": 11,
+"rank": 12,
 "move": "new",
 "ko": "타이핑에 반응하는 데스크톱 고양이 펫 & AI 친구",
 "catName": "개발·코딩"
@@ -502,7 +533,7 @@
 "size": 6023,
 "safety": "safe",
 "risk": [],
-"rank": 12,
+"rank": 13,
 "move": "new",
 "ko": "Claude가 블렌더(3D)를 빠르게 조작하게 해주는 MCP",
 "catName": "개발·코딩"
@@ -529,7 +560,7 @@
 "size": 6352,
 "safety": "safe",
 "risk": [],
-"rank": 13,
+"rank": 14,
 "move": "new",
 "ko": "프롬프트 작성부터 코딩 에이전트 활용까지 실전 가이드",
 "catName": "개발·코딩"
@@ -556,7 +587,7 @@
 "size": 23,
 "safety": "safe",
 "risk": [],
-"rank": 14,
+"rank": 15,
 "move": "new",
 "ko": "로컬 LLM 응답 속도를 단계별로 최적화하는 스킬",
 "catName": "개발·코딩"
@@ -565,7 +596,7 @@
 "repo": "mikutyan4/P-Accept",
 "url": "https://github.com/mikutyan4/P-Accept",
 "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agen",
-"stars": 668,
+"stars": 669,
 "created": "2026-12-08",
 "pushed": "2026-12-14",
 "lang": "Python",
@@ -578,12 +609,12 @@
 "neurips"
 ],
 "age": 6,
-"velocity": 111.3,
+"velocity": 111.5,
 "cat": "research",
 "size": 32114,
 "safety": "safe",
 "risk": [],
-"rank": 15,
+"rank": 16,
 "move": "new",
 "ko": "AI 학회 논문 채택 확률을 예측해주는 도구",
 "catName": "리서치·트렌드"
@@ -610,7 +641,7 @@
 "size": 52326,
 "safety": "safe",
 "risk": [],
-"rank": 16,
+"rank": 17,
 "move": "new",
 "ko": "기능은 유지하면서 코드베이스를 절반 크기로 줄여주는 도구",
 "catName": "에이전트·자동화"
@@ -637,7 +668,7 @@
 "size": 5299,
 "safety": "safe",
 "risk": [],
-"rank": 17,
+"rank": 18,
 "move": "new",
 "ko": "코드베이스 구조와 변경점을 상자 그림으로 보여주는 Claude Code 플러그인",
 "catName": "개발·코딩"
@@ -664,7 +695,7 @@
 "size": 6631,
 "safety": "safe",
 "risk": [],
-"rank": 18,
+"rank": 19,
 "move": "new",
 "ko": "픽셀아트 4방향 이미지를 돌릴 수 있는 가짜 3D 스프라이트로 바꾸는 스킬",
 "catName": "디자인·이미지"
@@ -673,7 +704,7 @@
 "repo": "Jonnyhlkw/muse-xkit",
 "url": "https://github.com/Jonnyhlkw/muse-xkit",
 "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-"stars": 343,
+"stars": 344,
 "created": "2026-12-10",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -686,12 +717,12 @@
 "nitter"
 ],
 "age": 4,
-"velocity": 85.8,
+"velocity": 86.0,
 "cat": "research",
 "size": 260,
 "safety": "safe",
 "risk": [],
-"rank": 19,
+"rank": 20,
 "move": "new",
 "ko": "로그인·API키 없이 X(트위터) 게시물·댓글·트렌드를 읽고 검색하는 도구",
 "catName": "리서치·트렌드"
@@ -720,7 +751,7 @@
 "risk": [
 "눈에 안 보이는 숨은 문자"
 ],
-"rank": 20,
+"rank": 21,
 "move": "new",
 "ko": "GPT-6.3 Astra로 만든 작품 2,900여 개와 제작법 모음",
 "catName": "개발·코딩"
@@ -740,7 +771,7 @@
 "size": 25,
 "safety": "safe",
 "risk": [],
-"rank": 21,
+"rank": 22,
 "move": "new",
 "ko": "잘 된 Claude Code 작업 세션을 재사용 가능한 스킬로 추출",
 "catName": "개발·코딩"
@@ -767,7 +798,7 @@
 "size": 463,
 "safety": "safe",
 "risk": [],
-"rank": 22,
+"rank": 23,
 "move": "new",
 "ko": "스크롤하면 움직이는 웹사이트(패럴랙스, 스크롤 영상)를 만드는 스킬",
 "catName": "개발·코딩"
@@ -794,7 +825,7 @@
 "size": 4001,
 "safety": "safe",
 "risk": [],
-"rank": 23,
+"rank": 24,
 "move": "new",
 "ko": "제품 사진·인물 사진 한 장을 3D 타이포 모션 포스터 영상으로 만드는 스킬",
 "catName": "디자인·이미지"
@@ -820,7 +851,7 @@
 "size": 39186,
 "safety": "safe",
 "risk": [],
-"rank": 24,
+"rank": 25,
 "move": "new",
 "ko": "한 달 6만 팔로워를 만든 편집 스타일(인물 뒤 큰 글자, 원형 관계도) 영상 스킬",
 "catName": "영상 제작·편집"
@@ -849,9 +880,36 @@
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"rank": 25,
+"rank": 26,
 "move": "new",
 "ko": "Rust 빌드·개발 속도를 높이는 코딩 스킬과 CLI",
+"catName": "개발·코딩"
+},
+{
+"repo": "sherwinvishesh/clara",
+"url": "https://github.com/sherwinvishesh/clara",
+"desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+"stars": 1014,
+"created": "2026-11-26",
+"pushed": "2026-12-13",
+"lang": "TypeScript",
+"topics": [
+"agile",
+"ai-agents",
+"claude-code",
+"cli",
+"codex",
+"coding-agents"
+],
+"age": 18,
+"velocity": 56.3,
+"cat": "dev",
+"size": 63019,
+"safety": "safe",
+"risk": [],
+"rank": 27,
+"move": "new",
+"ko": "코딩 에이전트와 함께 쓰는 마크다운 기반 프로젝트 관리 보드",
 "catName": "개발·코딩"
 },
 {
@@ -876,7 +934,7 @@
 "size": 8130,
 "safety": "safe",
 "risk": [],
-"rank": 26,
+"rank": 28,
 "move": "new",
 "ko": "짧은 브리프만으로 소리와 화면이 맞는 단편 영상·모션을 만드는 스킬",
 "catName": "영상 제작·편집"
@@ -885,7 +943,7 @@
 "repo": "kaomei/explainer-video",
 "url": "https://github.com/kaomei/explainer-video",
 "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-"stars": 428,
+"stars": 429,
 "created": "2026-12-06",
 "pushed": "2026-12-13",
 "lang": "HTML",
@@ -898,12 +956,12 @@
 "codex-skill"
 ],
 "age": 8,
-"velocity": 53.5,
+"velocity": 53.6,
 "cat": "video",
 "size": 204015,
 "safety": "safe",
 "risk": [],
-"rank": 27,
+"rank": 29,
 "move": "new",
 "ko": "Vox·쿠르츠게작트 등 인기 채널 스타일의 3D 설명 영상을 코드로 만드는 스킬",
 "catName": "영상 제작·편집"
@@ -932,66 +990,10 @@
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"rank": 28,
+"rank": 30,
 "move": "new",
 "ko": "작동 원리를 보여주는 인터랙티브 3D 설명 페이지를 만드는 스킬",
 "catName": "영상 제작·편집"
-},
-{
-"repo": "sidharthrajaram/walle",
-"url": "https://github.com/sidharthrajaram/walle",
-"desc": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
-"stars": 634,
-"created": "2026-12-01",
-"pushed": "2026-12-12",
-"lang": "Swift",
-"topics": [
-"claude-code",
-"claude-skills",
-"codex",
-"codex-skill",
-"coding-agents",
-"skills"
-],
-"age": 13,
-"velocity": 48.8,
-"cat": "dev",
-"size": 73,
-"safety": "caution",
-"risk": [
-"받은 스크립트를 바로 실행 (curl | sh)"
-],
-"rank": 29,
-"move": "new",
-"ko": "",
-"catName": "개발·코딩"
-},
-{
-"repo": "mocasus/unprompted",
-"url": "https://github.com/mocasus/unprompted",
-"desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
-"stars": 731,
-"created": "2026-11-29",
-"pushed": "2026-12-05",
-"lang": "JavaScript",
-"topics": [
-"accessibility",
-"agent-skills",
-"ai-agents",
-"anti-slop",
-"antigravity",
-"claude-code"
-],
-"age": 15,
-"velocity": 48.7,
-"cat": "design",
-"size": 42941,
-"safety": "safe",
-"risk": [],
-"rank": 30,
-"move": "new",
-"ko": "AI가 만든 뻔한 웹디자인을 걸러내고 아트디렉션을 입히는 엔진",
-"catName": "디자인·이미지"
 }
 ],
 "latest": [
@@ -1026,7 +1028,7 @@
 "repo": "erkamyaman/sleepytoken",
 "url": "https://github.com/erkamyaman/sleepytoken",
 "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-"stars": 1219,
+"stars": 1220,
 "created": "2026-12-08",
 "pushed": "2026-12-14",
 "lang": "Rust",
@@ -1039,12 +1041,12 @@
 "codex"
 ],
 "age": 6,
-"velocity": 203.2,
+"velocity": 203.3,
 "cat": "dev",
 "size": 9404,
 "safety": "safe",
 "risk": [],
-"rank": 8,
+"rank": 9,
 "move": "new",
 "ko": "자는 동안 남은 AI 사용량으로 메모 속 아이디어를 프로젝트로 만들어줌",
 "catName": "개발·코딩"
@@ -1071,7 +1073,7 @@
 "size": 2210,
 "safety": "safe",
 "risk": [],
-"rank": 7,
+"rank": 8,
 "move": "new",
 "ko": "평면 이미지 한 장을 입체감 있는 2.5D 패럴랙스 릴스로 바꾸는 스킬",
 "catName": "영상 제작·편집"
@@ -1098,7 +1100,7 @@
 "size": 288,
 "safety": "safe",
 "risk": [],
-"rank": 10,
+"rank": 11,
 "move": "new",
 "ko": "앱 스타일에 맞는 아이콘 세트를 그려주는 아이콘 디자인 스킬",
 "catName": "디자인·이미지"
@@ -1107,7 +1109,7 @@
 "repo": "hejingzhouai/geminidock",
 "url": "https://github.com/hejingzhouai/geminidock",
 "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-"stars": 686,
+"stars": 687,
 "created": "2026-12-12",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -1120,14 +1122,14 @@
 "gemini"
 ],
 "age": 2,
-"velocity": 343.0,
+"velocity": 343.5,
 "cat": "dev",
 "size": 393,
 "safety": "caution",
 "risk": [
 "로그인 시 자동 실행 등록"
 ],
-"rank": 2,
+"rank": 3,
 "move": "new",
 "ko": "맥의 Gemini 앱을 Claude Code가 부르는 백그라운드 보조 에이전트로 바꿈",
 "catName": "개발·코딩"
@@ -1136,7 +1138,7 @@
 "repo": "mikutyan4/P-Accept",
 "url": "https://github.com/mikutyan4/P-Accept",
 "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agen",
-"stars": 668,
+"stars": 669,
 "created": "2026-12-08",
 "pushed": "2026-12-14",
 "lang": "Python",
@@ -1149,12 +1151,12 @@
 "neurips"
 ],
 "age": 6,
-"velocity": 111.3,
+"velocity": 111.5,
 "cat": "research",
 "size": 32114,
 "safety": "safe",
 "risk": [],
-"rank": 15,
+"rank": 16,
 "move": "new",
 "ko": "AI 학회 논문 채택 확률을 예측해주는 도구",
 "catName": "리서치·트렌드"
@@ -1181,7 +1183,7 @@
 "size": 6352,
 "safety": "safe",
 "risk": [],
-"rank": 13,
+"rank": 14,
 "move": "new",
 "ko": "프롬프트 작성부터 코딩 에이전트 활용까지 실전 가이드",
 "catName": "개발·코딩"
@@ -1201,7 +1203,7 @@
 "size": 302,
 "safety": "safe",
 "risk": [],
-"rank": 6,
+"rank": 7,
 "move": "new",
 "ko": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원",
 "catName": "영상 제작·편집"
@@ -1210,7 +1212,7 @@
 "repo": "Jonnyhlkw/muse-xkit",
 "url": "https://github.com/Jonnyhlkw/muse-xkit",
 "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-"stars": 343,
+"stars": 344,
 "created": "2026-12-10",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -1223,12 +1225,12 @@
 "nitter"
 ],
 "age": 4,
-"velocity": 85.8,
+"velocity": 86.0,
 "cat": "research",
 "size": 260,
 "safety": "safe",
 "risk": [],
-"rank": 19,
+"rank": 20,
 "move": "new",
 "ko": "로그인·API키 없이 X(트위터) 게시물·댓글·트렌드를 읽고 검색하는 도구",
 "catName": "리서치·트렌드"
@@ -1255,7 +1257,7 @@
 "size": 10549,
 "safety": "safe",
 "risk": [],
-"rank": 5,
+"rank": 6,
 "move": "new",
 "ko": "나노바나나3로 게임용 픽셀 캐릭터 스프라이트를 만드는 스킬",
 "catName": "디자인·이미지"
@@ -1282,7 +1284,7 @@
 "size": 4001,
 "safety": "safe",
 "risk": [],
-"rank": 23,
+"rank": 24,
 "move": "new",
 "ko": "제품 사진·인물 사진 한 장을 3D 타이포 모션 포스터 영상으로 만드는 스킬",
 "catName": "디자인·이미지"
@@ -1336,7 +1338,7 @@
 "risk": [
 "눈에 안 보이는 숨은 문자"
 ],
-"rank": 20,
+"rank": 21,
 "move": "new",
 "ko": "GPT-6.3 Astra로 만든 작품 2,900여 개와 제작법 모음",
 "catName": "개발·코딩"
@@ -1345,7 +1347,7 @@
 "repo": "Intelfy-Co/virality-skills",
 "url": "https://github.com/Intelfy-Co/virality-skills",
 "desc": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-"stars": 126,
+"stars": 127,
 "created": "2026-12-11",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -1357,7 +1359,7 @@
 "thumbnails"
 ],
 "age": 3,
-"velocity": 42.0,
+"velocity": 42.3,
 "cat": "dev",
 "size": 4848,
 "safety": "safe",
@@ -1569,7 +1571,7 @@
 "size": 10549,
 "safety": "safe",
 "risk": [],
-"rank": 5,
+"rank": 6,
 "move": "new",
 "ko": "나노바나나3로 게임용 픽셀 캐릭터 스프라이트를 만드는 스킬",
 "catName": "디자인·이미지"
@@ -1589,7 +1591,7 @@
 "size": 302,
 "safety": "safe",
 "risk": [],
-"rank": 6,
+"rank": 7,
 "move": "new",
 "ko": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원",
 "catName": "영상 제작·편집"
@@ -1616,7 +1618,7 @@
 "size": 2210,
 "safety": "safe",
 "risk": [],
-"rank": 7,
+"rank": 8,
 "move": "new",
 "ko": "평면 이미지 한 장을 입체감 있는 2.5D 패럴랙스 릴스로 바꾸는 스킬",
 "catName": "영상 제작·편집"
@@ -1643,7 +1645,7 @@
 "size": 288,
 "safety": "safe",
 "risk": [],
-"rank": 10,
+"rank": 11,
 "move": "new",
 "ko": "앱 스타일에 맞는 아이콘 세트를 그려주는 아이콘 디자인 스킬",
 "catName": "디자인·이미지"
@@ -1652,7 +1654,7 @@
 "repo": "mikutyan4/P-Accept",
 "url": "https://github.com/mikutyan4/P-Accept",
 "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agen",
-"stars": 668,
+"stars": 669,
 "created": "2026-12-08",
 "pushed": "2026-12-14",
 "lang": "Python",
@@ -1665,12 +1667,12 @@
 "neurips"
 ],
 "age": 6,
-"velocity": 111.3,
+"velocity": 111.5,
 "cat": "research",
 "size": 32114,
 "safety": "safe",
 "risk": [],
-"rank": 15,
+"rank": 16,
 "move": "new",
 "ko": "AI 학회 논문 채택 확률을 예측해주는 도구",
 "catName": "리서치·트렌드"
@@ -1697,7 +1699,7 @@
 "size": 6631,
 "safety": "safe",
 "risk": [],
-"rank": 18,
+"rank": 19,
 "move": "new",
 "ko": "픽셀아트 4방향 이미지를 돌릴 수 있는 가짜 3D 스프라이트로 바꾸는 스킬",
 "catName": "디자인·이미지"
@@ -1706,7 +1708,7 @@
 "repo": "Jonnyhlkw/muse-xkit",
 "url": "https://github.com/Jonnyhlkw/muse-xkit",
 "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-"stars": 343,
+"stars": 344,
 "created": "2026-12-10",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -1719,12 +1721,12 @@
 "nitter"
 ],
 "age": 4,
-"velocity": 85.8,
+"velocity": 86.0,
 "cat": "research",
 "size": 260,
 "safety": "safe",
 "risk": [],
-"rank": 19,
+"rank": 20,
 "move": "new",
 "ko": "로그인·API키 없이 X(트위터) 게시물·댓글·트렌드를 읽고 검색하는 도구",
 "catName": "리서치·트렌드"
@@ -1751,7 +1753,7 @@
 "size": 4001,
 "safety": "safe",
 "risk": [],
-"rank": 23,
+"rank": 24,
 "move": "new",
 "ko": "제품 사진·인물 사진 한 장을 3D 타이포 모션 포스터 영상으로 만드는 스킬",
 "catName": "디자인·이미지"
@@ -1777,7 +1779,7 @@
 "size": 39186,
 "safety": "safe",
 "risk": [],
-"rank": 24,
+"rank": 25,
 "move": "new",
 "ko": "한 달 6만 팔로워를 만든 편집 스타일(인물 뒤 큰 글자, 원형 관계도) 영상 스킬",
 "catName": "영상 제작·편집"
@@ -1804,7 +1806,7 @@
 "size": 8130,
 "safety": "safe",
 "risk": [],
-"rank": 26,
+"rank": 28,
 "move": "new",
 "ko": "짧은 브리프만으로 소리와 화면이 맞는 단편 영상·모션을 만드는 스킬",
 "catName": "영상 제작·편집"
@@ -1813,7 +1815,7 @@
 "repo": "kaomei/explainer-video",
 "url": "https://github.com/kaomei/explainer-video",
 "desc": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
-"stars": 428,
+"stars": 429,
 "created": "2026-12-06",
 "pushed": "2026-12-13",
 "lang": "HTML",
@@ -1826,12 +1828,12 @@
 "codex-skill"
 ],
 "age": 8,
-"velocity": 53.5,
+"velocity": 53.6,
 "cat": "video",
 "size": 204015,
 "safety": "safe",
 "risk": [],
-"rank": 27,
+"rank": 29,
 "move": "new",
 "ko": "Vox·쿠르츠게작트 등 인기 채널 스타일의 3D 설명 영상을 코드로 만드는 스킬",
 "catName": "영상 제작·편집"
@@ -1860,7 +1862,7 @@
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"rank": 28,
+"rank": 30,
 "move": "new",
 "ko": "작동 원리를 보여주는 인터랙티브 3D 설명 페이지를 만드는 스킬",
 "catName": "영상 제작·편집"
@@ -1887,43 +1889,71 @@
 "size": 42941,
 "safety": "safe",
 "risk": [],
-"rank": 30,
-"move": "new",
 "ko": "AI가 만든 뻔한 웹디자인을 걸러내고 아트디렉션을 입히는 엔진",
 "catName": "디자인·이미지"
 },
 {
-"repo": "boringmarketer/boring-marketing-skills",
-"url": "https://github.com/boringmarketer/boring-marketing-skills",
-"desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
-"stars": 1058,
-"created": "2026-11-16",
-"pushed": "2026-11-17",
-"lang": "Python",
+"repo": "lumtekvn/lumreels",
+"url": "https://github.com/lumtekvn/lumreels",
+"desc": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI a",
+"stars": 787,
+"created": "2026-11-27",
+"pushed": "2026-12-13",
+"lang": "JavaScript",
 "topics": [
-"agent-skills",
 "ai-agents",
+"ai-video",
+"claude",
 "claude-code",
-"codex",
-"copywriting",
-"local-seo"
+"faceless-video",
+"hyperframes"
 ],
-"age": 28,
-"velocity": 37.8,
-"cat": "marketing",
-"size": 1148,
-"safety": "safe",
-"risk": [],
+"age": 17,
+"velocity": 46.3,
+"cat": "shorts",
+"size": 18226,
+"safety": "caution",
+"risk": [
+"설치할 때 자동 실행되는 스크립트(postinstall)",
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
 "ko": "",
-"catName": "마케팅·카피"
+"catName": "숏폼·클립"
 }
 ],
 "hof": [
 {
+"repo": "morluto/rea",
+"url": "https://github.com/morluto/rea",
+"desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+"stars": 498445,
+"created": "2026-04-14",
+"pushed": "2026-12-14",
+"lang": "TypeScript",
+"topics": [
+"agent-skills",
+"ai",
+"android",
+"claude-code",
+"cli",
+"cpp"
+],
+"age": 244,
+"velocity": 2042.8,
+"cat": "dev",
+"size": 316810,
+"safety": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"ko": "앱 동작부터 바이너리까지 무엇이든 리버스 엔지니어링하는 도구",
+"catName": "개발·코딩"
+},
+{
 "repo": "DietrichGebert/ponytail",
 "url": "https://github.com/DietrichGebert/ponytail",
 "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-"stars": 211995,
+"stars": 212002,
 "created": "2026-06-12",
 "pushed": "2026-12-13",
 "lang": "JavaScript",
@@ -1936,12 +1966,63 @@
 "cursor-rules"
 ],
 "age": 185,
-"velocity": 1145.9,
+"velocity": 1146.0,
 "cat": "dev",
 "size": 14267,
 "safety": "safe",
 "risk": [],
 "ko": "AI가 불필요한 코드를 덜 쓰고 단순하게 해결하도록 만드는 스킬",
+"catName": "개발·코딩"
+},
+{
+"repo": "anthropics/skills",
+"url": "https://github.com/anthropics/skills",
+"desc": "Public repository for Agent Skills",
+"stars": 207776,
+"created": "2025-09-22",
+"pushed": "2026-12-04",
+"lang": "Python",
+"topics": [
+"agent-skills"
+],
+"age": 448,
+"velocity": 463.8,
+"cat": "agent",
+"size": 6003,
+"safety": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"사용자에게 숨기라는 지시",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+],
+"ko": "Anthropic 공식 Claude 스킬 저장소 (문서·PPT·엑셀·디자인 등)",
+"catName": "에이전트·자동화"
+},
+{
+"repo": "garrytan/gstack",
+"url": "https://github.com/garrytan/gstack",
+"desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+"stars": 143898,
+"created": "2026-03-11",
+"pushed": "2026-12-14",
+"lang": "TypeScript",
+"topics": [
+"agent-skills",
+"ai-agents",
+"claude-code",
+"code-review",
+"codex"
+],
+"age": 278,
+"velocity": 517.6,
+"cat": "dev",
+"size": 322216,
+"safety": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
+],
+"ko": "에이전트가 쓴 코드를 리뷰·QA·위험명령 차단으로 믿고 배포하게 해주는 도구",
 "catName": "개발·코딩"
 },
 {
@@ -1970,10 +2051,34 @@
 "catName": "디자인·이미지"
 },
 {
+"repo": "pbakaus/impeccable",
+"url": "https://github.com/pbakaus/impeccable",
+"desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+"stars": 126160,
+"created": "2025-11-16",
+"pushed": "2026-12-14",
+"lang": "Rust",
+"topics": [
+"agent-skills",
+"ai",
+"anti-slop",
+"design",
+"slop"
+],
+"age": 393,
+"velocity": 321.0,
+"cat": "design",
+"size": 989872,
+"safety": "safe",
+"risk": [],
+"ko": "디자인 다듬기·비평·검수 명령으로 AI 디자인 품질을 끌어올리는 스킬",
+"catName": "디자인·이미지"
+},
+{
 "repo": "addyosmani/agent-skills",
 "url": "https://github.com/addyosmani/agent-skills",
 "desc": "Production-grade engineering skills for AI coding agents.",
-"stars": 124592,
+"stars": 124593,
 "created": "2026-02-15",
 "pushed": "2026-12-03",
 "lang": "JavaScript",
@@ -1995,10 +2100,40 @@
 "catName": "개발·코딩"
 },
 {
+"repo": "thedotmack/claude-mem",
+"url": "https://github.com/thedotmack/claude-mem",
+"desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, ",
+"stars": 122818,
+"created": "2025-08-31",
+"pushed": "2026-12-14",
+"lang": "TypeScript",
+"topics": [
+"ai",
+"ai-agents",
+"ai-memory",
+"anthropic",
+"artificial-intelligence",
+"chromadb"
+],
+"age": 470,
+"velocity": 261.3,
+"cat": "agent",
+"size": 1064772,
+"safety": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"키체인(저장된 비밀번호) 읽기",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+],
+"ko": "세션 간 기억을 저장해 다음 작업에 자동으로 넣어주는 메모리 플러그인",
+"catName": "에이전트·자동화"
+},
+{
 "repo": "Egonex-AI/Understand-Anything",
 "url": "https://github.com/Egonex-AI/Understand-Anything",
 "desc": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-"stars": 96343,
+"stars": 96342,
 "created": "2026-03-15",
 "pushed": "2026-12-13",
 "lang": "TypeScript",
@@ -2053,7 +2188,7 @@
 "repo": "cathrynlavery/diagram-design",
 "url": "https://github.com/cathrynlavery/diagram-design",
 "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-"stars": 81925,
+"stars": 81927,
 "created": "2026-04-16",
 "pushed": "2026-12-13",
 "lang": "HTML",
@@ -2069,10 +2204,8 @@
 "velocity": 338.5,
 "cat": "design",
 "size": 42495,
-"safety": "caution",
-"risk": [
-"사용자에게 숨기라는 지시"
-],
+"safety": "safe",
+"risk": [],
 "ko": "54종 다이어그램을 잡지 스타일 HTML·SVG로 그려주는 스킬",
 "catName": "디자인·이미지"
 },
@@ -2105,7 +2238,7 @@
 "repo": "blader/humanizer",
 "url": "https://github.com/blader/humanizer",
 "desc": "Agent skill that removes signs of AI-generated writing from text",
-"stars": 80348,
+"stars": 80350,
 "created": "2026-01-18",
 "pushed": "2026-12-13",
 "lang": "Python",
@@ -2124,6 +2257,36 @@
 "safety": "safe",
 "risk": [],
 "ko": "AI가 쓴 티가 나는 문장을 자연스럽게 다듬어주는 스킬",
+"catName": "에이전트·자동화"
+},
+{
+"repo": "code-yeongyu/oh-my-openagent",
+"url": "https://github.com/code-yeongyu/oh-my-openagent",
+"desc": "OmO: Just type \"mass ulw\" keyword with your prompt. Now you are the master of graph engineering.",
+"stars": 71512,
+"created": "2025-12-03",
+"pushed": "2026-12-14",
+"lang": "TypeScript",
+"topics": [
+"ai",
+"ai-agents",
+"anthropic",
+"chatgpt",
+"claude",
+"claude-skills"
+],
+"age": 376,
+"velocity": 190.2,
+"cat": "agent",
+"size": 998929,
+"safety": "caution",
+"risk": [
+"설치할 때 자동 실행되는 스크립트(postinstall)",
+"외부 메신저 웹훅으로 전송",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
+],
+"ko": "키워드 하나로 여러 에이전트를 묶어 돌리는 오케스트레이션 도구",
 "catName": "에이전트·자동화"
 },
 {
@@ -2155,7 +2318,7 @@
 "repo": "emilkowalski/skills",
 "url": "https://github.com/emilkowalski/skills",
 "desc": "Skills for Designers and Engineers.",
-"stars": 65161,
+"stars": 65163,
 "created": "2026-03-16",
 "pushed": "2026-12-13",
 "lang": "Markdown",
@@ -2179,6 +2342,33 @@
 "catName": "영상 제작·편집"
 },
 {
+"repo": "K-Dense-AI/scientific-agent-skills",
+"url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+"desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medici",
+"stars": 60465,
+"created": "2025-10-19",
+"pushed": "2026-12-07",
+"lang": "Python",
+"topics": [
+"agent-skills",
+"ai-scientist",
+"bioinformatics",
+"chemoinformatics",
+"claude",
+"claude-skills"
+],
+"age": 421,
+"velocity": 143.6,
+"cat": "research",
+"size": 471865,
+"safety": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"ko": "과학 연구용 검증 스킬 177개 모음",
+"catName": "리서치·트렌드"
+},
+{
 "repo": "hesreallyhim/awesome-claude-code",
 "url": "https://github.com/hesreallyhim/awesome-claude-code",
 "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable sho",
@@ -2197,7 +2387,7 @@
 "age": 604,
 "velocity": 99.3,
 "cat": "dev",
-"size": 37289,
+"size": 37290,
 "safety": "safe",
 "risk": [],
 "ko": "",
@@ -2225,8 +2415,8 @@
 "size": 61834,
 "safety": "caution",
 "risk": [
-"설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
+"설치할 때 자동 실행되는 스크립트(postinstall)",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "실행 파일(프로그램 바이너리) 포함"
 ],
@@ -2257,187 +2447,6 @@
 "risk": [],
 "ko": "",
 "catName": "개발·코딩"
-},
-{
-"repo": "VoltAgent/awesome-openclaw-skills",
-"url": "https://github.com/VoltAgent/awesome-openclaw-skills",
-"desc": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
-"stars": 54236,
-"created": "2026-01-25",
-"pushed": "2026-12-13",
-"lang": "",
-"topics": [
-"agent-skills",
-"awesome",
-"awesome-list",
-"awesome-lists",
-"clawd",
-"clawdbot"
-],
-"age": 323,
-"velocity": 167.9,
-"cat": "agent",
-"size": 2763,
-"safety": "safe",
-"risk": [],
-"ko": "",
-"catName": "에이전트·자동화"
-},
-{
-"repo": "wshobson/agents",
-"url": "https://github.com/wshobson/agents",
-"desc": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-"stars": 43556,
-"created": "2025-07-24",
-"pushed": "2026-12-14",
-"lang": "Python",
-"topics": [
-"agent-skills",
-"agentic-ai",
-"ai-agents",
-"anthropic",
-"antigravity",
-"claude"
-],
-"age": 508,
-"velocity": 85.7,
-"cat": "dev",
-"size": 6894,
-"safety": "caution",
-"risk": [
-"관리자 권한(sudo) 사용"
-],
-"ko": "",
-"catName": "개발·코딩"
-},
-{
-"repo": "alchaincyf/nuwa-skill",
-"url": "https://github.com/alchaincyf/nuwa-skill",
-"desc": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
-"stars": 40380,
-"created": "2026-04-05",
-"pushed": "2026-12-10",
-"lang": "Python",
-"topics": [
-"agent-skills",
-"ai-agents",
-"claude-code",
-"claude-code-skills",
-"claude-skills",
-"codex"
-],
-"age": 253,
-"velocity": 159.6,
-"cat": "dev",
-"size": 50626,
-"safety": "safe",
-"risk": [],
-"ko": "",
-"catName": "개발·코딩"
-},
-{
-"repo": "virgiliojr94/book-to-skill",
-"url": "https://github.com/virgiliojr94/book-to-skill",
-"desc": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
-"stars": 40310,
-"created": "2026-05-01",
-"pushed": "2026-12-13",
-"lang": "Python",
-"topics": [
-"agent-skills",
-"ai-agents",
-"book-to-skill",
-"context-engineering",
-"document-processing",
-"edtech"
-],
-"age": 227,
-"velocity": 177.6,
-"cat": "agent",
-"size": 3080,
-"safety": "safe",
-"risk": [],
-"ko": "",
-"catName": "에이전트·자동화"
-},
-{
-"repo": "elementalsouls/Claude-BugHunter",
-"url": "https://github.com/elementalsouls/Claude-BugHunter",
-"desc": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure ",
-"stars": 38148,
-"created": "2026-05-05",
-"pushed": "2026-12-13",
-"lang": "Python",
-"topics": [
-"ai-security",
-"anthropic",
-"application-security",
-"bug-bounty",
-"bugbounty",
-"bugcrowd"
-],
-"age": 223,
-"velocity": 171.1,
-"cat": "dev",
-"size": 7160,
-"safety": "caution",
-"risk": [
-"받은 스크립트를 바로 실행 (curl | sh)"
-],
-"ko": "",
-"catName": "개발·코딩"
-},
-{
-"repo": "VoltAgent/claude-code-skills",
-"url": "https://github.com/VoltAgent/claude-code-skills",
-"desc": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-"stars": 38066,
-"created": "2025-10-28",
-"pushed": "2026-12-13",
-"lang": "",
-"topics": [
-"agent-skills",
-"ai-agents",
-"awesome-list",
-"claude-code",
-"claude-code-skills",
-"claude-skills"
-],
-"age": 412,
-"velocity": 92.4,
-"cat": "dev",
-"size": 1496,
-"safety": "safe",
-"risk": [],
-"ko": "",
-"catName": "개발·코딩"
-},
-{
-"repo": "googleworkspace/cli",
-"url": "https://github.com/googleworkspace/cli",
-"desc": " Community CLI for Google Workspace APIs.",
-"stars": 32756,
-"created": "2026-03-02",
-"pushed": "2026-12-11",
-"lang": "Rust",
-"topics": [
-"agent-skills",
-"ai-agent",
-"automation",
-"cli",
-"discovery-api",
-"gemini-cli-extension"
-],
-"age": 287,
-"velocity": 114.1,
-"cat": "agent",
-"size": 10730,
-"safety": "caution",
-"risk": [
-"설치할 때 자동 실행되는 스크립트(postinstall)"
-],
-"ko": "",
-"catName": "에이전트·자동화"
 }
 ],
 "byCat": {
@@ -2453,6 +2462,7 @@
 "emilkowalski/skills"
 ],
 "dev": [
+"erkamyaman/rust-anything",
 "hejingzhouai/geminidock",
 "EL4CTEO/fast-anything",
 "DeadInternetStudios/100x-engineer-skill",
@@ -2467,23 +2477,21 @@
 "sybil-solutions/skill-distill",
 "scrolltide/ai-studio-skill",
 "agnogad/ohmyrust",
-"sidharthrajaram/walle",
+"sherwinvishesh/clara",
 "Intelfy-Co/virality-skills",
 "hardikrana111h-spec/trade-stories-dsl",
 "AgriciDaniel/prompting-master-brain",
 "springwall/mini-game-video-skill",
+"morluto/rea",
 "DietrichGebert/ponytail",
+"garrytan/gstack",
 "addyosmani/agent-skills",
 "Egonex-AI/Understand-Anything",
 "career-ops-hq/career-ops",
 "ayghri/i-have-adhd",
 "hesreallyhim/awesome-claude-code",
 "alibaba/open-code-review",
-"obsidianmd/obsidian-skills",
-"wshobson/agents",
-"alchaincyf/nuwa-skill",
-"elementalsouls/Claude-BugHunter",
-"VoltAgent/claude-code-skills"
+"obsidianmd/obsidian-skills"
 ],
 "design": [
 "cayden970207/nb3-pixel-character-craft",
@@ -2492,29 +2500,31 @@
 "maobao-ai/banana3-3d-poster",
 "mocasus/unprompted",
 "Leonxlnx/taste-skill",
+"pbakaus/impeccable",
 "cathrynlavery/diagram-design"
 ],
 "research": [
 "mikutyan4/P-Accept",
-"Jonnyhlkw/muse-xkit"
+"Jonnyhlkw/muse-xkit",
+"K-Dense-AI/scientific-agent-skills"
 ],
 "agent": [
 "NVlabs/nanolize",
 "lusor-ai/skills",
 "SaschaHeyer/model-bunker",
+"anthropics/skills",
+"thedotmack/claude-mem",
 "ComposioHQ/awesome-claude-skills",
 "blader/humanizer",
-"VoltAgent/awesome-openclaw-skills",
-"virgiliojr94/book-to-skill",
-"googleworkspace/cli"
+"code-yeongyu/oh-my-openagent"
 ],
 "social": [
 "Carm1ne6/quant-strategies"
 ],
-"marketing": [
-"boringmarketer/boring-marketing-skills"
+"shorts": [
+"lumtekvn/lumreels"
 ]
 },
 "poolSize": 239,
-"blocked": 23
+"blocked": 6
 }
