@@ -10,6 +10,7 @@ on:
 permissions:
   contents: write
   pages: write
+  id-token: write
 
 concurrency:
   group: refresh
@@ -37,7 +38,13 @@ jobs:
           git add data.json history.json missing_ko.json
           git diff --cached --quiet || git commit -m "차트 데이터 갱신 $(TZ=Asia/Seoul date +%F)"
           git push
-      - name: GitHub Pages 다시 빌드 요청
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST repos/${{ github.repository }}/pages/builds || echo "Pages 빌드 요청 실패(다음 push 때 반영)"
+      # Pages 소스가 "GitHub Actions"면 여기서 배포된다. 브랜치 배포 방식이면 건너뛰어도 페이지가 저장소 최신 data.json을 직접 읽는다.
+      - uses: actions/configure-pages@v5
+        id: pages
+        continue-on-error: true
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outcome == 'success'
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4
+        if: steps.pages.outcome == 'success'
