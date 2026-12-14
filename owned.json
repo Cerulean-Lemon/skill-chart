@@ -1,0 +1,86 @@
+[
+ {
+  "repo": "msitarzewski/agency-agents",
+  "name": "agency-agents",
+  "cat": "marketing",
+  "what": "마케팅 분야 전문가 에이전트 37종(레딧·틱톡·인스타 전략가, 콘텐츠 크리에이터 등)을 Claude에 바로 입히는 에이전트 모음 (전체 283종 중 마케팅만 설치)",
+  "when": "한 작업을 여러 전문가 관점(기획·카피·검수)으로 나눠 맡기고 싶을 때"
+ },
+ {
+  "repo": "heygen-com/hyperframes",
+  "name": "HyperFrames",
+  "cat": "video",
+  "what": "HTML/코드로 모션그래픽과 영상을 만들고 기존 영상을 편집하는 오픈소스 AI 비디오 에디터",
+  "when": "릴스·쇼츠에 들어갈 자막 애니메이션, 인트로, 텍스트 모션을 만들 때"
+ },
+ {
+  "repo": "gitroomhq/postiz-app",
+  "name": "Postiz",
+  "cat": "social",
+  "what": "인스타·유튜브·틱톡 등 28개 이상 채널에 게시물을 예약 발행하는 SNS 스케줄러",
+  "when": "완성된 콘텐츠를 여러 플랫폼에 한 번에 예약 업로드할 때"
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "name": "last30days",
+  "cat": "research",
+  "what": "레딧·X·유튜브 등에서 최근 30일간 화제인 내용을 조사해 출처와 함께 정리하는 리서치 스킬",
+  "when": "콘텐츠 주제를 정하기 전에 지금 뜨는 이야기와 반응을 확인할 때"
+ },
+ {
+  "repo": "yt-dlp/yt-dlp",
+  "name": "yt-dlp",
+  "cat": "video",
+  "what": "유튜브 등 수천 개 사이트에서 영상·음성을 내려받는 명령줄 다운로더",
+  "when": "레퍼런스 영상이나 내 원본 영상을 로컬로 받아 편집·분석할 때"
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "name": "marketingskills",
+  "cat": "marketing",
+  "what": "카피라이팅, SEO, 전환율 최적화, 그로스 전략 등 마케팅 전문 스킬 묶음",
+  "when": "후킹 문구, 캡션, 랜딩페이지 문구, 성장 전략을 짤 때"
+ },
+ {
+  "repo": "alchaincyf/huashu-design",
+  "name": "huashu-design",
+  "cat": "design",
+  "what": "한 문장 지시로 웹·앱 시안, 카드뉴스, PPT, 인포그래픽, 애니메이션 디자인을 뽑아주는 디자인 스킬",
+  "when": "썸네일, 카드뉴스, 캐러셀 이미지처럼 바로 쓸 디자인이 필요할 때"
+ },
+ {
+  "repo": "VoltAgent/awesome-design-md",
+  "name": "awesome-design-md",
+  "cat": "design",
+  "what": "유명 브랜드 디자인 시스템을 DESIGN.md 문서로 정리한 참고 자료 모음. 프로젝트에 넣으면 그 스타일로 디자인",
+  "when": "특정 브랜드 느낌(애플, 스트라이프 등)으로 일관된 디자인을 만들 때"
+ },
+ {
+  "repo": "remotion-dev/skills",
+  "name": "Remotion skills",
+  "cat": "video",
+  "what": "React 코드로 영상을 만드는 Remotion을 Claude가 잘 쓰도록 돕는 공식 스킬",
+  "when": "데이터·텍스트 기반 영상을 템플릿으로 대량 생산할 때"
+ },
+ {
+  "repo": "mutonby/openshorts",
+  "name": "OpenShorts",
+  "cat": "shorts",
+  "what": "긴 영상에서 바이럴 구간을 AI로 찾아 9:16 쇼츠로 자동 잘라주는 클립 생성기",
+  "when": "롱폼 영상 하나로 쇼츠·릴스 여러 개를 뽑아낼 때"
+ },
+ {
+  "repo": "openai/whisper",
+  "name": "Whisper",
+  "cat": "audio",
+  "what": "OpenAI의 음성 인식 모델. 영상·음성을 텍스트와 자막으로 변환",
+  "when": "영상 자막(SRT)을 만들거나 대본을 추출할 때"
+ },
+ {
+  "repo": "markfulton/ai-employees",
+  "name": "AI Employees",
+  "cat": "agent",
+  "what": "마케터·리서처 등 8개 업무 역할과 60개 정기 루틴을 Claude Code에서 돌리는 AI 직원 세트",
+  "when": "매일·매주 반복되는 업무를 정해진 시간에 자동으로 돌리고 싶을 때"
+ }
+]

@@ -1,0 +1,46 @@
+name: 차트 갱신 및 배포
+
+on:
+  schedule:
+    - cron: "17 21 * * *"   # 매일 06:17 KST
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: GitHub에서 스킬 데이터 수집
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 refresh.py
+      - name: 한국어 요약 반영 (push 때는 검색 없이 재계산만)
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 refresh.py --offline
+      - name: 변경된 데이터 커밋
+        run: |
+          git config user.name "skill-chart-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json history.json missing_ko.json
+          git diff --cached --quiet || git commit -m "차트 데이터 갱신 $(TZ=Asia/Seoul date +%F)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,17 @@
+# 나의 스킬 차트
+
+GitHub에서 새로 뜨는 Claude 스킬을 음악 차트처럼 매일 모아 보여 주는 개인 아카이브입니다.
+
+- 사이트: https://cerulean-lemon.github.io/skill-chart/
+- 매일 06:17(KST) GitHub Actions가 `refresh.py`로 데이터를 모아 `data.json`을 갱신하고 GitHub Pages에 배포합니다.
+- 새로 들어온 스킬의 한국어 한 줄 요약은 Claude 정기 작업이 `ko_cache.json`에 채워 넣습니다(`missing_ko.json` 참고).
+
+## 파일
+| 파일 | 역할 |
+| --- | --- |
+| `index.html` | 차트 페이지 (Pretendard, Lucide 아이콘, GSAP) |
+| `data.json` | 페이지가 읽는 데이터 (자동 생성) |
+| `owned.json` | 내 보유 스킬 목록, 설명, 카테고리 — 새 스킬을 설치하면 여기에 추가 |
+| `ko_cache.json` | 저장소별 한국어 요약 |
+| `refresh.py` | 데이터 수집 스크립트 (`--offline`: 검색 없이 owned/요약만 다시 반영) |
+| `launcher/skill_chart.py` | 바탕화면 바로가기용 실행 스크립트 |
