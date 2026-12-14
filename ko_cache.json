@@ -60,5 +60,9 @@
 "sybil-solutions/skill-distill": "잘 된 Claude Code 작업 세션을 재사용 가능한 스킬로 추출",
 "thedotmack/claude-mem": "세션 간 기억을 저장해 다음 작업에 자동으로 넣어주는 메모리 플러그인",
 "tt-a1i/archify": "아이디어·코드를 인터랙티브 다이어그램이나 한 장 요약으로 바꿔줌",
-"zhenbai123/GPT-code-video-skills": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원"
+"zhenbai123/GPT-code-video-skills": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원",
+"alibaba/open-code-review": "코드를 한 줄씩 짚어주는 알리바바의 AI 코드 리뷰 도구",
+"hesreallyhim/awesome-claude-code": "Claude Code 스킬·도구·자료를 엄선해 모은 목록",
+"lumtekvn/lumreels": "글만 넣으면 음악·음성 입힌 세로형 릴스 영상을 자동 제작",
+"obsidianmd/obsidian-skills": "AI가 옵시디언 노트와 캔버스를 직접 다루게 해주는 스킬"
 }

@@ -1,6 +1,1 @@
-{
- "alibaba/open-code-review": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS,",
- "hesreallyhim/awesome-claude-code": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable sho",
- "lumtekvn/lumreels": "Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI a",
- "obsidianmd/obsidian-skills": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
-}
+{}
