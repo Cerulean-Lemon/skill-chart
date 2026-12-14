@@ -40,7 +40,16 @@ CATS = [
      ["code", "coding", "dev", "test", "rust", "python", "refactor", "migration", "cli", "game", "app", "web", "frontend", "debug"]),
 ]
 CAT_META = {c[0]: {"name": c[1], "when": c[2]} for c in CATS}
+CAT_META["docs"] = {"name": "문서·업무", "when": "문서·표·보고서를 만들거나 업무를 정리할 때"}
 CAT_META["etc"] = {"name": "기타", "when": "그 밖의 유용한 도구"}
+
+
+def desktop_owned():
+    """Claude 데스크톱(계정)에 설치된 플러그인·스킬 목록."""
+    f = HERE / "owned_claude.json"
+    if not f.exists():
+        return []
+    return [{**o, "catName": CAT_META[o["cat"]]["name"]} for o in json.loads(f.read_text())]
 CONTENT_CATS = {"shorts", "video", "audio", "design", "social", "marketing", "research"}
 
 
@@ -226,6 +235,7 @@ def main():
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "cats": CAT_META,
         "playlist": playlist,
+        "desktop": desktop_owned(),
         "rising": rising,
         "latest": latest,
         "picks": picks,
@@ -258,6 +268,8 @@ def offline():
                          "stars": old.get(o["repo"].lower(), {}).get("stars"),
                          "pushed": old.get(o["repo"].lower(), {}).get("pushed", ""),
                          "catName": CAT_META[o["cat"]]["name"]} for o in owned]
+    data["desktop"] = desktop_owned()
+    data["cats"] = CAT_META
     missing = {}
     cache, blocked = load_scan_cache(), {}
     for k in ("rising", "latest", "picks", "hof"):

@@ -1,0 +1,619 @@
+[
+ {
+  "id": "canva",
+  "name": "Canva",
+  "kind": "plugin",
+  "cat": "design",
+  "what": "Canva 디자인을 직접 고치고, 브랜드 가이드 점검, 여러 SNS 규격으로 리사이즈, 표 데이터로 대량 제작까지",
+  "when": "카드뉴스·썸네일을 Canva에서 손보거나 한 디자인을 채널별 사이즈로 뽑을 때",
+  "skills": [
+   "brand-check",
+   "bulk-create",
+   "edit-design",
+   "get-design-feedback",
+   "implement-feedback",
+   "resize-for-social-media"
+  ]
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "kind": "plugin",
+  "cat": "design",
+  "what": "Figma 파일을 읽고 쓰는 공식 도구. 화면 생성, 디자인 시스템, 디자인↔코드 변환, 모션·셰이더",
+  "when": "UI 시안을 Figma로 만들거나 Figma 디자인을 코드로 옮길 때",
+  "skills": [
+   "figma-3d-transforms",
+   "figma-code-connect",
+   "figma-code-workflows",
+   "figma-create-new-file",
+   "figma-design-to-code",
+   "figma-generate-design",
+   "figma-generate-diagram",
+   "figma-generate-library",
+   "figma-generative-plugins",
+   "figma-implement-motion",
+   "figma-shaders",
+   "figma-spec",
+   "figma-swiftui",
+   "figma-use",
+   "figma-use-figjam",
+   "figma-use-motion",
+   "figma-use-slides"
+  ]
+ },
+ {
+  "id": "adobe-for-creativity",
+  "name": "Adobe for creativity",
+  "kind": "plugin",
+  "cat": "design",
+  "what": "포토샵급 사진 보정·배경 제거, Express 템플릿 디자인, 영상 리사이즈·퀵컷, PDF 변환까지 어도비 도구 묶음",
+  "when": "사진 보정, 영상 규격 변환, 템플릿 기반 포스터가 필요할 때",
+  "skills": [
+   "adobe",
+   "adobe-anydocx",
+   "adobe-anyexcel",
+   "adobe-anypdf",
+   "adobe-anypptx",
+   "adobe-batch-edit-photos",
+   "adobe-create-pdfs-from-data",
+   "adobe-create-social-variations",
+   "adobe-design-from-template",
+   "adobe-design-to-pdf",
+   "adobe-document-review",
+   "adobe-edit-quick-cut",
+   "adobe-fonts",
+   "adobe-resize-photos-and-videos",
+   "adobe-retouch-portraits"
+  ]
+ },
+ {
+  "id": "design",
+  "name": "디자인 검토",
+  "kind": "plugin",
+  "cat": "design",
+  "what": "디자인 크리틱, 접근성 점검, UX 문구, 개발 핸드오프 명세, 사용자 리서치 정리",
+  "when": "만든 화면을 객관적으로 평가받거나 버튼·안내 문구를 다듬을 때",
+  "skills": [
+   "accessibility-review",
+   "design-critique",
+   "design-handoff",
+   "design-system",
+   "research-synthesis",
+   "user-research",
+   "ux-copy"
+  ]
+ },
+ {
+  "id": "brand-voice",
+  "name": "브랜드 보이스",
+  "kind": "plugin",
+  "cat": "marketing",
+  "what": "자료에서 브랜드 말투 가이드를 뽑고, 그 톤에 맞춰 글을 쓰고 검수",
+  "when": "채널 말투를 정해두고 캡션·카피를 일관된 톤으로 쓰고 싶을 때",
+  "skills": [
+   "discover-brand",
+   "enforce-voice",
+   "generate-guidelines",
+   "brand-voice-enforcement",
+   "guideline-generation"
+  ]
+ },
+ {
+  "id": "noibu",
+  "name": "Noibu",
+  "kind": "plugin",
+  "cat": "marketing",
+  "what": "온라인 스토어의 결제 이탈, 상품·채널별 전환, 사이트 오류를 Noibu 데이터로 분석",
+  "when": "쇼핑몰을 운영하며 어디서 매출이 새는지 볼 때",
+  "skills": [
+   "accessibility-audit",
+   "build-business-context",
+   "checkout-analysis",
+   "product-analysis",
+   "querying-noibu-data",
+   "segment-analysis",
+   "store-pulse",
+   "tech-diagnosis"
+  ]
+ },
+ {
+  "id": "postiz",
+  "name": "Postiz",
+  "kind": "plugin",
+  "cat": "social",
+  "what": "인스타·유튜브·틱톡 등 28개 이상 채널에 글과 영상을 예약 발행",
+  "when": "완성한 숏폼을 여러 채널에 한 번에 올릴 때",
+  "skills": [
+   "postiz"
+  ]
+ },
+ {
+  "id": "tinyfish",
+  "name": "TinyFish",
+  "kind": "plugin",
+  "cat": "research",
+  "what": "클라우드 브라우저로 웹 검색, 페이지 본문 추출, 로그인·클릭 같은 웹 작업 자동화, 페이지 변화 모니터링",
+  "when": "트렌드 자료를 모으거나 특정 페이지의 변화를 꾸준히 지켜볼 때",
+  "skills": [
+   "agent",
+   "doctor",
+   "feedback",
+   "fetch",
+   "monitor",
+   "search"
+  ]
+ },
+ {
+  "id": "browser-use",
+  "name": "Browser Use",
+  "kind": "plugin",
+  "cat": "research",
+  "what": "실제 브라우저를 띄워 사이트를 탐색하고 조작하는 도구",
+  "when": "사람이 클릭해야 하는 웹 작업을 대신 시킬 때",
+  "skills": []
+ },
+ {
+  "id": "enterprise-search",
+  "name": "통합 검색",
+  "kind": "plugin",
+  "cat": "research",
+  "what": "연결된 메일·문서·채팅을 한 번에 검색하고 요약, 일간·주간 다이제스트",
+  "when": "흩어진 자료에서 '그거 어디 있었지'를 찾을 때",
+  "skills": [
+   "digest",
+   "knowledge-synthesis",
+   "search",
+   "search-strategy",
+   "source-management"
+  ]
+ },
+ {
+  "id": "desktop-commander",
+  "name": "Desktop Commander",
+  "kind": "plugin",
+  "cat": "agent",
+  "what": "맥의 터미널·파일·프로세스를 직접 다루고, MCP 설정 점검, 옵시디언·지식베이스 정리",
+  "when": "내 컴퓨터에서 명령을 돌리거나 파일을 대량으로 정리할 때",
+  "skills": [
+   "ai-tools-setup",
+   "computer-health-check",
+   "desktop-commander-overview",
+   "knowledge-base",
+   "obsidian-vault",
+   "terminal"
+  ]
+ },
+ {
+  "id": "productivity",
+  "name": "생산성",
+  "kind": "plugin",
+  "cat": "agent",
+  "what": "할 일 목록(TASKS.md) 관리와 업무 맥락 기억",
+  "when": "해야 할 일을 Claude와 함께 꾸준히 관리하고 싶을 때",
+  "skills": [
+   "memory-management",
+   "start",
+   "task-management",
+   "update"
+  ]
+ },
+ {
+  "id": "cowork-plugin-management",
+  "name": "플러그인 관리",
+  "kind": "plugin",
+  "cat": "agent",
+  "what": "새 플러그인을 만들거나 기존 플러그인을 내 업무에 맞게 고치는 도구",
+  "when": "나만의 자동화 묶음을 플러그인으로 만들 때",
+  "skills": [
+   "cowork-plugin-customizer",
+   "create-cowork-plugin"
+  ]
+ },
+ {
+  "id": "monday-com",
+  "name": "monday.com",
+  "kind": "plugin",
+  "cat": "docs",
+  "what": "monday 보드·업무·문서·폼을 만들고 상태 보고서 작성",
+  "when": "콘텐츠 제작 일정을 보드로 관리할 때",
+  "skills": [
+   "board-setup",
+   "docs-collaborator",
+   "forms-builder",
+   "project-status-report",
+   "task-management"
+  ]
+ },
+ {
+  "id": "monday-crm",
+  "name": "monday CRM",
+  "kind": "plugin",
+  "cat": "docs",
+  "what": "monday CRM의 고객·거래 데이터를 다루는 연결",
+  "when": "협업 브랜드·광고주 관리가 필요할 때",
+  "skills": []
+ },
+ {
+  "id": "data",
+  "name": "데이터 분석",
+  "kind": "plugin",
+  "cat": "docs",
+  "what": "데이터 탐색, SQL 작성, 통계 분석, 차트·대시보드 제작",
+  "when": "조회수·성과 데이터를 분석하고 그래프로 볼 때",
+  "skills": [
+   "analyze",
+   "build-dashboard",
+   "create-viz",
+   "data-context-extractor",
+   "data-visualization",
+   "explore-data",
+   "sql-queries",
+   "statistical-analysis",
+   "validate-data",
+   "write-query"
+  ]
+ },
+ {
+  "id": "operations",
+  "name": "운영",
+  "kind": "plugin",
+  "cat": "docs",
+  "what": "업무 프로세스 문서화, 런북, 리스크 평가, 상태 보고서, 업체 비교",
+  "when": "반복 업무를 매뉴얼로 만들거나 보고서를 쓸 때",
+  "skills": [
+   "capacity-plan",
+   "change-request",
+   "compliance-tracking",
+   "process-doc",
+   "process-optimization",
+   "risk-assessment",
+   "runbook",
+   "status-report",
+   "vendor-review"
+  ]
+ },
+ {
+  "id": "legal",
+  "name": "법무",
+  "kind": "plugin",
+  "cat": "docs",
+  "what": "계약서 검토, NDA 분류, 컴플라이언스 점검, 법무 회신 초안",
+  "when": "협찬·광고 계약서를 받았을 때 위험 조항을 볼 때",
+  "skills": [
+   "brief",
+   "compliance-check",
+   "legal-response",
+   "legal-risk-assessment",
+   "meeting-briefing",
+   "review-contract",
+   "signature-request",
+   "triage-nda",
+   "vendor-check"
+  ]
+ },
+ {
+  "id": "pdf-viewer",
+  "name": "PDF 뷰어",
+  "kind": "plugin",
+  "cat": "docs",
+  "what": "PDF를 열어 주석·하이라이트, 양식 채우기, 서명 넣기",
+  "when": "PDF 계약서·신청서를 바로 채우고 서명할 때",
+  "skills": [
+   "annotate",
+   "fill-form",
+   "open",
+   "sign",
+   "view-pdf"
+  ]
+ },
+ {
+  "id": "unity",
+  "name": "Unity",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "유니티 게임 제작 전반(2D·물리·UI·URP·멀티플레이·결제·광고)",
+  "when": "게임이나 인터랙티브 콘텐츠를 만들 때",
+  "skills": [
+   "2d-pixel-perfect",
+   "asset-transformer-toolkit",
+   "audio-setup-mixers",
+   "build-gtk",
+   "build-live-game",
+   "craft-game-floors",
+   "create-2d-physics",
+   "create-tile-palette-or-rule-tiles",
+   "generate-editor-search-query",
+   "implement-in-app-purchases",
+   "initialize-ai-navigation",
+   "levelplay-unity-integration",
+   "localization",
+   "manage-sprite-atlas",
+   "migrate-birp-to-urp",
+   "new-unity-project",
+   "optimize-audio",
+   "optimize-text-mesh-pro",
+   "optimize-web",
+   "physics-3d-collision",
+   "setup-multiplayer-services",
+   "setup-vivox-voice-chat",
+   "shader-graph-create-custom-node",
+   "sprite-editor",
+   "sprite-segment-3x3grid",
+   "ui",
+   "ui-imgui",
+   "ui-ugui",
+   "ui-uitk",
+   "unity-cli",
+   "unity-package-management",
+   "urp-postprocessing",
+   "validate-urp-render-graph-renderer-feature"
+  ]
+ },
+ {
+  "id": "wix",
+  "name": "Wix",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "Wix 사이트·헤드리스 앱 제작과 관리, 기존 사이트 이전",
+  "when": "포트폴리오·쇼핑몰 사이트를 Wix로 만들 때",
+  "skills": [
+   "wix-app",
+   "wix-base44-connector",
+   "wix-design-system",
+   "wix-docs",
+   "wix-harmony-editor",
+   "wix-headless",
+   "wix-headless-cold-start",
+   "wix-headless-kit",
+   "wix-headless-replatform",
+   "wix-headless-templates",
+   "wix-manage",
+   "wix-readme",
+   "wix-replatform",
+   "wix-studio-two",
+   "wix-vibe-headless"
+  ]
+ },
+ {
+  "id": "valtown",
+  "name": "Val Town",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "작은 서버 코드(API·웹훅·크론·이메일)를 바로 배포",
+  "when": "간단한 자동화 서버나 웹훅이 필요할 때",
+  "skills": [
+   "blob-storage",
+   "client-side-js",
+   "create-skill",
+   "cron-and-intervals",
+   "email",
+   "http-endpoints",
+   "oauth",
+   "react-ui",
+   "restricted-access",
+   "sqlite-storage",
+   "third-party-integrations"
+  ]
+ },
+ {
+  "id": "sanity",
+  "name": "Sanity",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "Sanity CMS 스키마 설계, GROQ, 콘텐츠 이전, SEO 가이드",
+  "when": "콘텐츠 사이트의 CMS를 만들 때",
+  "skills": [
+   "deploy-schema",
+   "sanity-review",
+   "sanity",
+   "typegen",
+   "content-experimentation-best-practices",
+   "content-modeling-best-practices",
+   "portable-text-conversion",
+   "portable-text-serialization",
+   "sanity-best-practices",
+   "sanity-migration",
+   "sanity-studio-upgrade",
+   "seo-aeo-best-practices"
+  ]
+ },
+ {
+  "id": "fastly-agent-toolkit",
+  "name": "Fastly",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "Fastly CDN 설정, VCL, 트래픽 통계, 보안 점검",
+  "when": "사이트 속도·캐시를 손볼 때",
+  "skills": [
+   "falco",
+   "fastlike",
+   "fastly",
+   "fastly-cli",
+   "fastly-fiddle",
+   "fastly-ngwaf",
+   "fastly-reference-architectures",
+   "fastly-stats",
+   "viceroy",
+   "xvcl"
+  ]
+ },
+ {
+  "id": "qt-development-skills",
+  "name": "Qt",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "Qt/QML 앱 개발, 코드 리뷰, 테스트, 문서화",
+  "when": "데스크톱·임베디드 앱을 Qt로 만들 때",
+  "skills": [
+   "qt-canvas2d",
+   "qt-cmake-project",
+   "qt-cpp-docs",
+   "qt-cpp-review",
+   "qt-figma-component-generation",
+   "qt-figma-token-extraction",
+   "qt-qml",
+   "qt-qml-docs",
+   "qt-qml-profiler",
+   "qt-qml-review",
+   "qt-qml-test",
+   "qt-qml-test-run",
+   "qt-ui-design"
+  ]
+ },
+ {
+  "id": "datarobot-agent-skills",
+  "name": "DataRobot",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "DataRobot에서 모델 학습·배포·모니터링, 에이전트 배포",
+  "when": "머신러닝 모델을 만들고 운영할 때",
+  "skills": [
+   "datarobot-agent-assist",
+   "datarobot-agent-llm-selection",
+   "datarobot-app-framework-cicd",
+   "datarobot-connectivity-datastore-sql",
+   "datarobot-connectivity-jdbc-sql",
+   "datarobot-data-preparation",
+   "datarobot-discover",
+   "datarobot-external-agent-monitoring",
+   "datarobot-feature-engineering",
+   "datarobot-model-deployment",
+   "datarobot-model-explainability",
+   "datarobot-model-monitoring",
+   "datarobot-model-training",
+   "datarobot-predictions",
+   "datarobot-setup",
+   "datarobot-workload-api"
+  ]
+ },
+ {
+  "id": "product-tracking-skills",
+  "name": "제품 트래킹",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "코드의 분석 이벤트를 점검하고 트래킹 계획·구현 코드를 생성",
+  "when": "앱·사이트에 사용자 행동 분석을 심을 때",
+  "skills": [
+   "product-tracking-audit-current-tracking",
+   "product-tracking-business-case",
+   "product-tracking-design-tracking-plan",
+   "product-tracking-generate-implementation-guide",
+   "product-tracking-implement-tracking",
+   "product-tracking-instrument-new-feature",
+   "product-tracking-model-product"
+  ]
+ },
+ {
+  "id": "miro",
+  "name": "Miro",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "코드 구조 설명, 코드 리뷰, 기획서를 Miro 보드로 시각화",
+  "when": "구조나 기획을 보드 한 장으로 정리할 때",
+  "skills": [
+   "miro-code-explain-on-board",
+   "miro-code-review",
+   "miro-code-spec"
+  ]
+ },
+ {
+  "id": "security-guidance",
+  "name": "보안 가이드",
+  "kind": "plugin",
+  "cat": "dev",
+  "what": "코드 수정 중 위험한 패턴을 자동으로 경고",
+  "when": "코드를 고칠 때 보안 실수를 막고 싶을 때",
+  "skills": []
+ },
+ {
+  "id": "prompt-master",
+  "name": "Prompt Master",
+  "kind": "mine",
+  "cat": "agent",
+  "what": "Claude·미드저니·영상 AI 등 도구별로 최적화된 프롬프트를 작성·개선",
+  "when": "이미지·영상 생성 AI에 넣을 프롬프트를 다듬을 때",
+  "skills": []
+ },
+ {
+  "id": "kordoc",
+  "name": "kordoc",
+  "kind": "mine",
+  "cat": "docs",
+  "what": "한글(.hwp/.hwpx) 문서를 읽고, 만들고, 양식을 채우고, 비교",
+  "when": "한글 파일을 다루거나 서식을 자동으로 채울 때",
+  "skills": []
+ },
+ {
+  "id": "gongmunseo",
+  "name": "공문서",
+  "kind": "mine",
+  "cat": "docs",
+  "what": "내용만 주면 행정 공문서(기안문·보고서·계획서) 표준 서식 HWPX로 작성",
+  "when": "공문·보고서를 규정 서식대로 뽑아야 할 때",
+  "skills": []
+ },
+ {
+  "id": "deep-research",
+  "name": "딥 리서치",
+  "kind": "builtin",
+  "cat": "research",
+  "what": "여러 출처를 찾아 비교·정리한 조사 보고서 작성",
+  "when": "주제 하나를 깊게 파고들어야 할 때",
+  "skills": []
+ },
+ {
+  "id": "skill-creator",
+  "name": "스킬 만들기",
+  "kind": "builtin",
+  "cat": "agent",
+  "what": "새 스킬을 만들고 고치고 성능을 시험",
+  "when": "반복 작업을 나만의 스킬로 굳힐 때",
+  "skills": []
+ },
+ {
+  "id": "web-artifacts-builder",
+  "name": "웹 아티팩트 빌더",
+  "kind": "builtin",
+  "cat": "dev",
+  "what": "React·Tailwind로 여러 화면짜리 웹 페이지를 아티팩트로 제작",
+  "when": "복잡한 인터랙티브 페이지를 만들 때",
+  "skills": []
+ },
+ {
+  "id": "docx",
+  "name": "Word",
+  "kind": "builtin",
+  "cat": "docs",
+  "what": "워드 문서 만들기·읽기·수정",
+  "when": "보고서·기획서를 .docx로 줘야 할 때",
+  "skills": []
+ },
+ {
+  "id": "xlsx",
+  "name": "Excel",
+  "kind": "builtin",
+  "cat": "docs",
+  "what": "엑셀·CSV 만들기·분석·수정",
+  "when": "콘텐츠 성과표나 일정표를 엑셀로 만들 때",
+  "skills": []
+ },
+ {
+  "id": "pptx",
+  "name": "PowerPoint",
+  "kind": "builtin",
+  "cat": "docs",
+  "what": "파워포인트 슬라이드 만들기·수정",
+  "when": "제안서·발표 자료를 .pptx로 만들 때",
+  "skills": []
+ },
+ {
+  "id": "pdf",
+  "name": "PDF",
+  "kind": "builtin",
+  "cat": "docs",
+  "what": "PDF 합치기·나누기·텍스트 추출·양식 채우기",
+  "when": "PDF를 편집하거나 내용을 뽑을 때",
+  "skills": []
+ }
+]
