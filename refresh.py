@@ -7,10 +7,14 @@ data.json 을 만든다. 순위 변동은 history.json 의 어제 순위와 비�
 
 사용: python3 refresh.py
 """
-import json, re, subprocess, sys, time, datetime as dt
+import json, re, shutil, subprocess, sys, tempfile, time, datetime as dt
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE / "launcher"))
+from skill_chart import scan_dir  # 맥 설치 도우미와 같은 검사 규칙을 쓴다
+
+MAX_SCAN_KB = 300_000  # 이보다 큰 저장소는 검사하지 못하므로 차트에서 뺀다
 KST = dt.timezone(dt.timedelta(hours=9))
 TOPICS = ["claude-skills", "agent-skills", "claude-code", "claude-code-plugin", "agent-skill", "claude-skill"]
 
@@ -85,7 +89,57 @@ def slim(it, today):
         "age": age,
         "velocity": round(it["stargazers_count"] / age, 1),
         "cat": categorize(it),
+        "size": it.get("size", 0),
     }
+
+
+def load_scan_cache():
+    p = HERE / "scan_cache.json"
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+def safety(x, cache):
+    """저장소를 받아 정적 검사한다. 같은 커밋 시점이면 캐시를 쓴다."""
+    key = x["repo"]
+    c = cache.get(key)
+    if c and c.get("pushed") == x.get("pushed"):
+        return c
+    if x.get("size", 0) > MAX_SCAN_KB:
+        c = {"pushed": x.get("pushed"), "verdict": "unchecked", "risk": ["용량이 커서 검사하지 못함"]}
+    else:
+        tmp = Path(tempfile.mkdtemp(prefix="sc_"))
+        try:
+            r = subprocess.run(["git", "clone", "--depth", "1", "--no-recurse-submodules", "-q",
+                                f"https://github.com/{key}.git", str(tmp / "r")], capture_output=True, text=True, timeout=180)
+            if r.returncode != 0:
+                c = {"pushed": x.get("pushed"), "verdict": "unchecked", "risk": ["내려받지 못함"]}
+            else:
+                rep = scan_dir(tmp / "r")
+                c = {"pushed": x.get("pushed"), "verdict": rep["verdict"],
+                     "risk": list(dict.fromkeys(f["title"] for f in rep["findings"] if f["sev"] != "low"))[:4],
+                     "skills": rep["counts"]["skills"], "binaries": rep["counts"]["binaries"]}
+        except Exception as e:
+            c = {"pushed": x.get("pushed"), "verdict": "unchecked", "risk": [f"검사 오류: {e.__class__.__name__}"]}
+        finally:
+            shutil.rmtree(tmp, ignore_errors=True)
+    cache[key] = c
+    return c
+
+
+def keep_safe(cands, n, cache, blocked):
+    """위험하거나 검사하지 못한 저장소는 빼고 n개를 채운다."""
+    out = []
+    for x in cands:
+        if len(out) >= n:
+            break
+        c = safety(x, cache)
+        if c["verdict"] in ("danger", "unchecked"):
+            blocked[x["repo"]] = c
+            continue
+        x["safety"] = c["verdict"]
+        x["risk"] = c.get("risk", [])
+        out.append(x)
+    return out
 
 
 def main():
@@ -137,10 +191,13 @@ def main():
             hof_pool[it["full_name"]] = slim(it, today)
 
     items = list(pool.values())
-    rising = sorted(items, key=lambda x: x["velocity"], reverse=True)[:30]
-    latest = sorted([x for x in items if x["created"] > d7], key=lambda x: x["stars"], reverse=True)[:20]
-    picks = sorted([x for x in items if x["cat"] in CONTENT_CATS], key=lambda x: x["velocity"], reverse=True)[:15]
-    hof = sorted(hof_pool.values(), key=lambda x: x["stars"], reverse=True)[:20]
+    cache, blocked = load_scan_cache(), {}
+    rising = keep_safe(sorted(items, key=lambda x: x["velocity"], reverse=True), 30, cache, blocked)
+    latest = keep_safe(sorted([x for x in items if x["created"] > d7], key=lambda x: x["stars"], reverse=True), 20, cache, blocked)
+    picks = keep_safe(sorted([x for x in items if x["cat"] in CONTENT_CATS], key=lambda x: x["velocity"], reverse=True), 15, cache, blocked)
+    hof = keep_safe(sorted(hof_pool.values(), key=lambda x: x["stars"], reverse=True), 20, cache, blocked)
+    (HERE / "scan_cache.json").write_text(json.dumps(cache, ensure_ascii=False, indent=0))
+    print(f"안전 검사: 제외 {len(blocked)}개 " + ", ".join(f"{k}({v['verdict']})" for k, v in list(blocked.items())[:10]))
 
     # 같은 날 다시 실행해도 비교 기준은 전날 순위로 유지
     same_day = hist.get("date") == today.isoformat()
@@ -174,6 +231,7 @@ def main():
         "hof": hof,
         "byCat": by_cat,
         "poolSize": len(items),
+        "blocked": len(blocked),
     }
     (HERE / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=0))
 
@@ -200,15 +258,20 @@ def offline():
                          "pushed": old.get(o["repo"].lower(), {}).get("pushed", ""),
                          "catName": CAT_META[o["cat"]]["name"]} for o in owned]
     missing = {}
+    cache, blocked = load_scan_cache(), {}
     for k in ("rising", "latest", "picks", "hof"):
         data[k] = [x for x in data[k] if x["repo"].lower() not in owned_names]
+        data[k] = keep_safe(data[k], len(data[k]), cache, blocked)
         for x in data[k]:
             x["ko"] = ko.get(x["repo"], x.get("ko", ""))
             if not x["ko"]:
                 missing[x["repo"]] = x["desc"]
     for i, x in enumerate(data["rising"], 1):
         x["rank"] = i
-    data["byCat"] = {c: [r for r in v if r.lower() not in owned_names] for c, v in data["byCat"].items()}
+    gone = {r.lower() for r in blocked} | owned_names
+    data["byCat"] = {c: [r for r in v if r.lower() not in gone] for c, v in data["byCat"].items()}
+    data["blocked"] = data.get("blocked", 0) + len(blocked)
+    (HERE / "scan_cache.json").write_text(json.dumps(cache, ensure_ascii=False, indent=0))
     (HERE / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=0))
     (HERE / "missing_ko.json").write_text(json.dumps(dict(sorted(missing.items())), ensure_ascii=False, indent=1))
     print(f"offline ok: 한국어 요약 필요 {len(missing)}")

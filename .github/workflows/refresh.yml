@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "skill-chart-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.json history.json missing_ko.json
+          git add data.json history.json missing_ko.json scan_cache.json
           git diff --cached --quiet || git commit -m "차트 데이터 갱신 $(TZ=Asia/Seoul date +%F)"
           git push
       # Pages 소스가 "GitHub Actions"면 여기서 배포된다. 브랜치 배포 방식이면 건너뛰어도 페이지가 저장소 최신 data.json을 직접 읽는다.

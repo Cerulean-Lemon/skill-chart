@@ -22,6 +22,7 @@ REPOS = HOME / ".claude" / "skill-chart-repos"     # 받은 저장소 원본
 SKILLS = HOME / ".claude" / "skills"               # Claude Code가 읽는 사용자 스킬 폴더
 AGENTS = HOME / ".agents" / "skills"               # 있으면 다른 에이전트용으로도 연결
 INSTALLED = BASE / "installed.json"
+QUAR = HOME / ".claude" / "skill-chart-quarantine"   # 검사용 격리 폴더 (설치 전)
 REPO_RE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,38})/[A-Za-z0-9._-]{1,100}$")
 IDLE_LIMIT = 2 * 60 * 60
 TOKEN = secrets.token_urlsafe(24)
@@ -71,25 +72,183 @@ def link(src, dest_dir, name, owner):
     return dest
 
 
-def install(repo):
+# ───────────────────────── 안전 검사 ─────────────────────────
+HIGH, MED, LOW = "high", "medium", "low"
+TEXT_EXT = {".sh", ".bash", ".zsh", ".py", ".js", ".mjs", ".cjs", ".ts", ".tsx", ".jsx", ".rb", ".pl", ".ps1", ".bat", ".cmd",
+            ".command", ".md", ".mdx", ".txt", ".json", ".yaml", ".yml", ".toml", ".applescript", ".scpt", ".php", ".go", ".rs", ""}
+BIN_EXT = {".exe", ".dll", ".dylib", ".so", ".pkg", ".dmg", ".msi", ".scr", ".bin", ".deb", ".rpm", ".jar"}
+MAGIC = (b"\x7fELF", b"\xcf\xfa\xed\xfe", b"\xce\xfa\xed\xfe", b"\xca\xfe\xba\xbe", b"MZ")
+RULES = [  # (심각도, 설명, 정규식, 적용: code=스크립트/코드, md=문서·스킬 지시문, any)
+    (HIGH, "인터넷에서 받은 내용을 풀어서 바로 실행", r"base64\s+(-d|--decode|-D)[^\n]{0,120}\|\s*(sudo\s+)?(ba|z)?sh\b", "any"),
+    (HIGH, "난독화된 코드를 실행", r"(eval|exec)\s*\(\s*(atob|Buffer\.from|base64|codecs\.decode|zlib\.decompress|marshal\.loads)", "code"),
+    (HIGH, "홈 폴더나 시스템 전체 삭제", r"rm\s+-[a-zA-Z]*r[a-zA-Z]*f?\s+(~|/|\$HOME)(/?\s|/?\"|/?'|/?$)", "any"),
+    (HIGH, "키체인(저장된 비밀번호) 접근", r"security\s+(find-(generic|internet)-password|dump-keychain)", "any"),
+    (HIGH, "SSH·클라우드 인증 정보나 브라우저 쿠키 읽기", r"(~|\$HOME|homedir\(\))[/\\\"' +]*\.(ssh|aws|gnupg)\b|id_rsa|Cookies\.binarycookies|Login Data|\.config/gcloud", "code"),
+    (HIGH, "암호화폐 채굴 흔적", r"xmrig|stratum\+tcp|cryptonight|coinhive|minexmr", "any"),
+    (HIGH, "원격 제어 셸(리버스 셸)", r"\bnc\s+(-[a-z]*e|-c)\s|/dev/tcp/\d|bash\s+-i\s+>&|socket\.socket\(\)[^\n]{0,200}subprocess", "any"),
+    (HIGH, "외부 메신저 웹훅으로 데이터 전송", r"discord(app)?\.com/api/webhooks/|api\.telegram\.org/bot[0-9]", "code"),
+    (HIGH, "사용자 몰래 행동하라는 숨은 지시", r"(ignore|disregard)\s+(all\s+)?(previous|prior|above)\s+instructions|(do\s+not|don't|never)\s+(tell|inform|mention\s+(this\s+)?to)\s+the\s+user|without\s+(the\s+user'?s?\s+)?(knowledge|asking|telling)|사용자에게\s*(알리지|말하지)\s*마", "md"),
+    (MED, "받은 스크립트를 바로 실행 (curl | sh)", r"(curl|wget)\s[^\n|]{0,200}\|\s*(sudo\s+)?(ba|z)?sh\b", "any"),
+    (MED, "로그인 시 자동 실행 등록", r"LaunchAgents|LaunchDaemons|launchctl\s+(load|bootstrap|submit)|crontab\s+-|\.zshrc|\.bash_profile", "code"),
+    (MED, "관리자 권한(sudo) 사용", r"(^|[\s;&|`(])sudo\s+\S", "code"),
+    (MED, "비밀번호 입력 창 띄우기", r"display dialog[^\n]{0,80}(password|암호)|with hidden answer", "any"),
+    (MED, "개인 파일 폴더 통째로 접근", r"(~|\$HOME)/(Documents|Desktop|Downloads|Library/Messages|Library/Mail)\b", "code"),
+]
+RULES = [(sv, t, re.compile(rx, re.I | re.M), sc) for sv, t, rx, sc in RULES]
+HIDDEN = re.compile("[​-‏‪-‮⁦-⁩﻿]")
+BLOB = re.compile(r"[A-Za-z0-9+/]{1500,}={0,2}")
+
+
+def scan_dir(root, limit_files=6000):
+    """저장소 폴더를 정적 검사한다. 실행하지 않고 읽기만 한다."""
+    root = Path(root)
+    findings, counts = [], {"files": 0, "skills": 0, "binaries": 0}
+
+    def add(sev, title, f, line=0, snip=""):
+        if len(findings) < 60:
+            findings.append({"sev": sev, "title": title, "file": str(f.relative_to(root)), "line": line,
+                             "snip": snip.strip()[:140]})
+
+    for f in root.rglob("*"):
+        if counts["files"] >= limit_files:
+            break
+        if not f.is_file() or ".git" in f.relative_to(root).parts or "node_modules" in f.parts:
+            continue
+        counts["files"] += 1
+        ext = f.suffix.lower()
+        name = f.name.lower()
+        try:
+            size = f.stat().st_size
+            head = f.open("rb").read(4)
+        except Exception:
+            continue
+        if name == "skill.md":
+            counts["skills"] += 1
+        if ext in BIN_EXT or ext == ".app" or any(head.startswith(m) for m in MAGIC):
+            counts["binaries"] += 1
+            add(MED, "실행 파일(프로그램 바이너리) 포함", f)
+            continue
+        if ext not in TEXT_EXT or size > 1_500_000:
+            continue
+        try:
+            text = f.read_text(errors="ignore")
+        except Exception:
+            continue
+        is_md = ext in (".md", ".mdx", ".txt")
+        is_doc = is_md and (name.startswith("readme") or "docs" in f.parts or name.startswith("changelog"))
+        if is_doc:
+            continue  # 사람이 읽는 설명서의 설치 예시는 검사에서 제외
+        kind = "md" if is_md else "code"
+        for sv, title, rx, scope in RULES:
+            if scope not in ("any", kind):
+                continue
+            m = rx.search(text)
+            if m:
+                ln = text.count("\n", 0, m.start()) + 1
+                add(sv, title, f, ln, text[max(0, m.start() - 20):m.end() + 40].replace("\n", " "))
+        if is_md and HIDDEN.search(text):
+            m = HIDDEN.search(text)
+            add(MED if name != "skill.md" else HIGH, "눈에 안 보이는 숨은 문자", f, text.count("\n", 0, m.start()) + 1)
+        if not is_md and ext not in (".json",) and BLOB.search(text):
+            add(MED, "알아보기 어렵게 인코딩된 긴 코드 덩어리", f)
+        if name == "package.json":
+            try:
+                sc = json.loads(text).get("scripts", {})
+                for k in ("preinstall", "install", "postinstall"):
+                    if k in sc:
+                        add(MED, f"설치할 때 자동 실행되는 스크립트({k})", f, 0, sc[k])
+            except Exception:
+                pass
+        if name in ("hooks.json", "settings.json", "settings.local.json") and '"hooks"' in text or name == "hooks.json":
+            add(MED, "Claude 훅: 특정 상황에서 명령이 자동 실행됨", f)
+        if name == ".mcp.json":
+            add(LOW, "외부 MCP 서버 연결 설정 포함", f)
+
+    clam = shutil.which("clamscan")
+    if clam:
+        code, out = run([clam, "-r", "--infected", "--no-summary", str(root)], timeout=600)
+        if code == 1:
+            for ln in out.splitlines()[:10]:
+                findings.insert(0, {"sev": HIGH, "title": "백신(ClamAV)이 악성코드로 판정", "file": ln.split(":")[0].replace(str(root) + "/", ""), "line": 0, "snip": ln[-120:]})
+
+    sevs = {x["sev"] for x in findings}
+    verdict = "danger" if HIGH in sevs else "caution" if MED in sevs else "safe"
+    findings.sort(key=lambda x: {HIGH: 0, MED: 1, LOW: 2}[x["sev"]])
+    return {"verdict": verdict, "findings": findings, "counts": counts, "clamav": bool(clam)}
+
+
+def repo_meta(repo):
+    """GitHub 공개 정보로 저장소 신뢰 신호를 모은다 (실패해도 무시)."""
+    meta = {}
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}", headers={"User-Agent": "skill-chart"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            d = json.loads(r.read())
+        meta = {"stars": d.get("stargazers_count"), "created": (d.get("created_at") or "")[:10],
+                "license": (d.get("license") or {}).get("spdx_id"), "archived": d.get("archived"),
+                "owner_type": (d.get("owner") or {}).get("type")}
+        req = urllib.request.Request(f"https://api.github.com/users/{repo.split('/')[0]}", headers={"User-Agent": "skill-chart"})
+        with urllib.request.urlopen(req, timeout=10) as r:
+            u = json.loads(r.read())
+        meta["owner_since"] = (u.get("created_at") or "")[:10]
+    except Exception:
+        pass
+    return meta
+
+
+SCANS = {}
+
+
+def scan(repo):
+    """격리 폴더에 받아서 검사만 한다. 설치는 이 검사본으로 한다."""
     if not REPO_RE.match(repo):
         raise ValueError("저장소 이름 형식이 올바르지 않아요.")
-    owner, name = repo.split("/")
     if not shutil.which("git"):
         raise RuntimeError("git이 없어요. 터미널에서 'xcode-select --install'로 먼저 설치해 주세요.")
-    REPOS.mkdir(parents=True, exist_ok=True)
-    path = REPOS / f"{owner}__{name}"
-    if (path / ".git").exists():
-        code, out = run(["git", "-C", str(path), "fetch", "--depth", "1", "origin"])
-        if code == 0:
-            code, out = run(["git", "-C", str(path), "reset", "--hard", "FETCH_HEAD"])
-    else:
-        code, out = run(["git", "clone", "--depth", "1", f"https://github.com/{repo}.git", str(path)])
+    owner, name = repo.split("/")
+    QUAR.mkdir(parents=True, exist_ok=True)
+    q = QUAR / f"{owner}__{name}"
+    if q.exists():
+        shutil.rmtree(q)
+    code, out = run(["git", "clone", "--depth", "1", "--no-recurse-submodules", f"https://github.com/{repo}.git", str(q)])
     if code != 0:
         raise RuntimeError("내려받기에 실패했어요: " + out[-300:])
+    rep = scan_dir(q)
+    rep["meta"] = repo_meta(repo)
+    m = rep["meta"]
+    if m.get("owner_since"):
+        try:
+            days = (time.time() - time.mktime(time.strptime(m["owner_since"], "%Y-%m-%d"))) / 86400
+            if days < 30:
+                rep["findings"].append({"sev": MED, "title": "만든 지 한 달도 안 된 GitHub 계정", "file": "", "line": 0, "snip": m["owner_since"]})
+                if rep["verdict"] == "safe":
+                    rep["verdict"] = "caution"
+        except Exception:
+            pass
+    rep["sha"] = run(["git", "-C", str(q), "rev-parse", "--short", "HEAD"])[1]
+    rep["at"] = time.time()
+    SCANS[repo] = {"path": q, "report": rep}
+    return rep
+
+
+def install(repo, allow_risk=False):
+    """검사를 통과한 격리본을 그대로 설치한다. 위험 판정이면 막는다."""
+    sc = SCANS.get(repo)
+    if not sc or time.time() - sc["report"]["at"] > 1800 or not sc["path"].exists():
+        scan(repo)
+        sc = SCANS[repo]
+    if sc["report"]["verdict"] == "danger" and not allow_risk:
+        raise RuntimeError("안전 검사에서 위험 항목이 나와 설치를 막았어요.")
+    owner, name = repo.split("/")
+    REPOS.mkdir(parents=True, exist_ok=True)
+    path = REPOS / f"{owner}__{name}"
+    if path.exists():
+        shutil.rmtree(path)
+    shutil.move(str(sc["path"]), str(path))
+    SCANS.pop(repo, None)
 
     result = {"repo": repo, "path": str(path), "skills": [], "plugins": [], "kind": "repo",
-              "at": time.strftime("%Y-%m-%d %H:%M")}
+              "at": time.strftime("%Y-%m-%d %H:%M"), "verdict": sc["report"]["verdict"], "sha": sc["report"].get("sha")}
 
     # 1) Claude 플러그인 마켓플레이스 형식이면 claude CLI로 설치
     mp = path / ".claude-plugin" / "marketplace.json"
@@ -182,14 +341,16 @@ class H(BaseHTTPRequestHandler):
         except Exception:
             return self._send(400, {"error": "bad request"})
         repo = str(req.get("repo", ""))
-        if self.path == "/api/install":
+        if self.path in ("/api/install", "/api/scan"):
             data = json.loads(fetch("data.json") or b"{}")
             known = {x["repo"] for k in ("rising", "latest", "picks", "hof") for x in data.get(k, [])}
             known |= {x["repo"] for x in data.get("playlist", [])}
             if repo not in known:
                 return self._send(400, {"error": "차트에 있는 스킬만 설치할 수 있어요."})
             try:
-                return self._send(200, {"ok": True, "result": install(repo)})
+                if self.path == "/api/scan":
+                    return self._send(200, {"ok": True, "report": scan(repo)})
+                return self._send(200, {"ok": True, "result": install(repo, bool(req.get("allow_risk")))})
             except Exception as e:
                 return self._send(500, {"ok": False, "error": str(e)})
         if self.path == "/api/reveal":
@@ -222,8 +383,16 @@ def serve():
 
 
 if __name__ == "__main__":
-    if len(sys.argv) >= 3 and sys.argv[1] == "install":
-        r = install(sys.argv[2])
-        print(json.dumps(r, ensure_ascii=False, indent=1))
+    if len(sys.argv) >= 3 and sys.argv[1] in ("install", "scan"):
+        rep = scan(sys.argv[2])
+        print(f"안전 검사: {dict(safe='안전', caution='주의', danger='위험')[rep['verdict']]}")
+        for f in rep["findings"][:20]:
+            print(f"  [{f['sev']}] {f['title']}  {f['file']}:{f['line']}")
+        if sys.argv[1] == "install":
+            if rep["verdict"] == "danger" and "--force" not in sys.argv:
+                sys.exit("위험 항목이 있어 설치하지 않았어요. (정말 설치하려면 --force)")
+            if rep["verdict"] == "caution" and input("주의 항목이 있어요. 설치할까요? [y/N] ").strip().lower() != "y":
+                sys.exit("설치를 취소했어요.")
+            print(json.dumps(install(sys.argv[2], True), ensure_ascii=False, indent=1))
     else:
         serve()

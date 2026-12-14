@@ -13,6 +13,7 @@ GitHub에서 새로 뜨는 Claude 스킬을 음악 차트처럼 매일 모아 �
 | `data.json` | 페이지가 읽는 데이터 (자동 생성) |
 | `owned.json` | 내 보유 스킬 목록, 설명, 카테고리 — 새 스킬을 설치하면 여기에 추가 |
 | `ko_cache.json` | 저장소별 한국어 요약 |
-| `refresh.py` | 데이터 수집 스크립트 (`--offline`: 검색 없이 owned/요약만 다시 반영) |
+| `refresh.py` | 데이터 수집 + 안전 검사(위험·검사 불가 저장소는 차트에서 제외) (`--offline`: 검색 없이 다시 반영) |
+| `scan_cache.json` | 저장소별 안전 검사 결과 캐시 |
 | `launcher/skill_chart.py` | 맥용 설치 도우미 (127.0.0.1:8787에서 차트를 띄우고 설치 버튼 처리) |
 | `launcher/스킬 차트.command` | 바탕화면 바로가기 (도우미 자동 업데이트 후 실행) |
