@@ -10,7 +10,6 @@ on:
 permissions:
   contents: write
   pages: write
-  id-token: write
 
 concurrency:
   group: refresh
@@ -38,9 +37,7 @@ jobs:
           git add data.json history.json missing_ko.json
           git diff --cached --quiet || git commit -m "차트 데이터 갱신 $(TZ=Asia/Seoul date +%F)"
           git push
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: .
-      - id: deployment
-        uses: actions/deploy-pages@v4
+      - name: GitHub Pages 다시 빌드 요청
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || echo "Pages 빌드 요청 실패(다음 push 때 반영)"
