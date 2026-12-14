@@ -1,0 +1,578 @@
+{
+"Misakago/langcore-live2d-studio": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"erkamyaman/rust-anything": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용",
+"실행 파일(프로그램 바이너리) 포함"
+],
+"skills": 3,
+"binaries": 1
+},
+"nexu-io/opengame": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"홈 폴더나 시스템 전체 삭제",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
+],
+"skills": 107,
+"binaries": 0
+},
+"hejingzhouai/geminidock": {
+"pushed": "2026-12-13",
+"verdict": "caution",
+"risk": [
+"로그인 시 자동 실행 등록"
+],
+"skills": 1,
+"binaries": 0
+},
+"EL4CTEO/fast-anything": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"홈 폴더나 시스템 전체 삭제",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
+],
+"skills": 4,
+"binaries": 0
+},
+"DeadInternetStudios/100x-engineer-skill": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"로그인 시 자동 실행 등록",
+"관리자 권한(sudo) 사용"
+],
+"skills": 28,
+"binaries": 0
+},
+"zhenbai123/GPT-code-video-skills": {
+"pushed": "2026-12-12",
+"verdict": "danger",
+"risk": [
+"눈에 안 보이는 숨은 문자"
+],
+"skills": 1,
+"binaries": 0
+},
+"maobao-ai/banana3-25d-parallax": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"cayden970207/nb3-pixel-character-craft": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"erkamyaman/sleepytoken": {
+"pushed": "2026-12-14",
+"verdict": "caution",
+"risk": [
+"개인 파일 폴더 통째로 접근"
+],
+"skills": 0,
+"binaries": 0
+},
+"pierridotite/mobile-agent-testers": {
+"pushed": "2026-12-11",
+"verdict": "danger",
+"risk": [
+"외부 메신저 웹훅으로 데이터 전송",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
+],
+"skills": 2,
+"binaries": 0
+},
+"Jaksenc/icon-design": {
+"pushed": "2026-12-09",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"qianyiai/KuroCat": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"관리자 권한(sudo) 사용",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"로그인 시 자동 실행 등록"
+],
+"skills": 0,
+"binaries": 0
+},
+"EL4CTEO/rust-blender-mcp": {
+"pushed": "2026-12-10",
+"verdict": "caution",
+"risk": [
+"관리자 권한(sudo) 사용"
+],
+"skills": 0,
+"binaries": 0
+},
+"clipy-recorder/clipy": {
+"pushed": "2026-12-10",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"관리자 권한(sudo) 사용",
+"Claude 훅: 특정 상황에서 명령이 자동 실행됨"
+],
+"skills": 2,
+"binaries": 0
+},
+"sybil-solutions/inference-optimisation-skill": {
+"pushed": "2026-12-04",
+"verdict": "caution",
+"risk": [
+"관리자 권한(sudo) 사용"
+],
+"skills": 1,
+"binaries": 0
+},
+"O2eg/prompt-and-agent-engineering": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0
+},
+"NVlabs/nanolize": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"사용자 몰래 행동하라는 숨은 지시",
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 3,
+"binaries": 0
+},
+"mikutyan4/P-Accept": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시"
+],
+"skills": 1,
+"binaries": 0
+},
+"papapitufo/atlas": {
+"pushed": "2026-12-12",
+"verdict": "caution",
+"risk": [
+"Claude 훅: 특정 상황에서 명령이 자동 실행됨"
+],
+"skills": 1,
+"binaries": 0
+},
+"danielwh2/sprite-stacking": {
+"pushed": "2026-12-11",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"Jonnyhlkw/muse-xkit": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"flowith-ai/awesome-gpt-6.3-astra": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"눈에 안 보이는 숨은 문자"
+],
+"skills": 1,
+"binaries": 0
+},
+"sybil-solutions/skill-distill": {
+"pushed": "2026-11-21",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0
+},
+"scrolltide/ai-studio-skill": {
+"pushed": "2026-12-03",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"maobao-ai/banana3-3d-poster": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"sakuraoxo-clio/weiyu-vibevideo-skills": {
+"pushed": "2026-12-05",
+"verdict": "safe",
+"risk": [],
+"skills": 5,
+"binaries": 0
+},
+"agnogad/ohmyrust": {
+"pushed": "2026-12-13",
+"verdict": "caution",
+"risk": [
+"관리자 권한(sudo) 사용",
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 1,
+"binaries": 0
+},
+"openartifactsai/open-artifacts": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"홈 폴더나 시스템 전체 삭제",
+"개인 파일 폴더 통째로 접근",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
+],
+"skills": 9,
+"binaries": 1
+},
+"sherwinvishesh/clara": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"홈 폴더나 시스템 전체 삭제",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"외부 메신저 웹훅으로 데이터 전송"
+],
+"skills": 6,
+"binaries": 0
+},
+"EH-bitcoin/true-story-video": {
+"pushed": "2026-12-11",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"hardikrana111h-spec/trade-stories-dsl": {
+"pushed": "2026-12-09",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0
+},
+"Intelfy-Co/virality-skills": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시"
+],
+"skills": 2,
+"binaries": 0
+},
+"AgriciDaniel/prompting-master-brain": {
+"pushed": "2026-12-10",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"springwall/mini-game-video-skill": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"lusor-ai/skills": {
+"pushed": "2026-12-08",
+"verdict": "safe",
+"risk": [],
+"skills": 34,
+"binaries": 0
+},
+"Carm1ne6/quant-strategies": {
+"pushed": "2026-12-11",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시"
+],
+"skills": 34,
+"binaries": 0
+},
+"SaschaHeyer/model-bunker": {
+"pushed": "2026-12-11",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
+],
+"skills": 1,
+"binaries": 0
+},
+"JamesDimachkie/make-the-film": {
+"pushed": "2026-12-06",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"Moh4696/inkworks-skill": {
+"pushed": "2026-11-25",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 1,
+"binaries": 0
+},
+"kaomei/explainer-video": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"mocasus/unprompted": {
+"pushed": "2026-12-05",
+"verdict": "safe",
+"risk": [],
+"skills": 8,
+"binaries": 0
+},
+"morluto/rea": {
+"pushed": "2026-12-14",
+"verdict": "danger",
+"risk": [
+"난독화된 코드를 실행",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용",
+"로그인 시 자동 실행 등록"
+],
+"skills": 0,
+"binaries": 0
+},
+"DietrichGebert/ponytail": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시"
+],
+"skills": 14,
+"binaries": 0
+},
+"anthropics/skills": {
+"pushed": "2026-12-04",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 20,
+"binaries": 0
+},
+"garrytan/gstack": {
+"pushed": "2026-12-14",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"홈 폴더나 시스템 전체 삭제",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"외부 메신저 웹훅으로 데이터 전송"
+],
+"skills": 75,
+"binaries": 0
+},
+"Leonxlnx/taste-skill": {
+"pushed": "2026-12-14",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0
+},
+"pbakaus/impeccable": {
+"pushed": "2026-12-14",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"홈 폴더나 시스템 전체 삭제",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"Claude 훅: 특정 상황에서 명령이 자동 실행됨"
+],
+"skills": 27,
+"binaries": 0
+},
+"addyosmani/agent-skills": {
+"pushed": "2026-12-03",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시"
+],
+"skills": 26,
+"binaries": 0
+},
+"thedotmack/claude-mem": {
+"pushed": "2026-12-14",
+"verdict": "danger",
+"risk": [
+"키체인(저장된 비밀번호) 접근",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"외부 메신저 웹훅으로 데이터 전송",
+"홈 폴더나 시스템 전체 삭제"
+],
+"skills": 48,
+"binaries": 0
+},
+"paperclipai/paperclip": {
+"pushed": "2026-12-14",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"외부 메신저 웹훅으로 데이터 전송",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"홈 폴더나 시스템 전체 삭제"
+],
+"skills": 25,
+"binaries": 0
+},
+"nexu-io/open-design": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"외부 메신저 웹훅으로 데이터 전송",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"홈 폴더나 시스템 전체 삭제",
+"설치할 때 자동 실행되는 스크립트(postinstall)"
+],
+"skills": 3,
+"binaries": 0
+},
+"tt-a1i/archify": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
+],
+"skills": 6,
+"binaries": 0
+},
+"Egonex-AI/Understand-Anything": {
+"pushed": "2026-12-13",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"Claude 훅: 특정 상황에서 명령이 자동 실행됨",
+"로그인 시 자동 실행 등록"
+],
+"skills": 9,
+"binaries": 0
+},
+"career-ops-hq/career-ops": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"SSH·클라우드 인증 정보나 브라우저 쿠키 읽기",
+"사용자 몰래 행동하라는 숨은 지시",
+"홈 폴더나 시스템 전체 삭제",
+"설치할 때 자동 실행되는 스크립트(postinstall)"
+],
+"skills": 15,
+"binaries": 0
+},
+"cathrynlavery/diagram-design": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시"
+],
+"skills": 1,
+"binaries": 0
+},
+"ComposioHQ/awesome-claude-skills": {
+"pushed": "2026-09-18",
+"verdict": "safe",
+"risk": [],
+"skills": 864,
+"binaries": 0
+},
+"blader/humanizer": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0
+},
+"code-yeongyu/oh-my-openagent": {
+"pushed": "2026-12-14",
+"verdict": "danger",
+"risk": [
+"홈 폴더나 시스템 전체 삭제",
+"외부 메신저 웹훅으로 데이터 전송",
+"사용자 몰래 행동하라는 숨은 지시",
+"키체인(저장된 비밀번호) 접근"
+],
+"skills": 13,
+"binaries": 0
+},
+"ayghri/i-have-adhd": {
+"pushed": "2026-12-10",
+"verdict": "caution",
+"risk": [
+"Claude 훅: 특정 상황에서 명령이 자동 실행됨",
+"눈에 안 보이는 숨은 문자"
+],
+"skills": 2,
+"binaries": 0
+},
+"emilkowalski/skills": {
+"pushed": "2026-12-13",
+"verdict": "danger",
+"risk": [
+"사용자 몰래 행동하라는 숨은 지시",
+"눈에 안 보이는 숨은 문자"
+],
+"skills": 22,
+"binaries": 0
+},
+"K-Dense-AI/scientific-agent-skills": {
+"pushed": "2026-12-07",
+"verdict": "danger",
+"risk": [
+"홈 폴더나 시스템 전체 삭제",
+"사용자 몰래 행동하라는 숨은 지시",
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 177,
+"binaries": 0
+}
+}
