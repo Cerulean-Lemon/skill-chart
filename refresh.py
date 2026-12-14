@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "launcher"))
 from skill_chart import scan_dir, RULES_VERSION  # 맥 설치 도우미와 같은 검사 규칙을 쓴다
 
-MAX_SCAN_KB = 300_000  # 이보다 큰 저장소는 검사하지 못하므로 차트에서 뺀다
+MAX_SCAN_KB = 1_500_000  # 이보다 큰 저장소는 검사하지 못하므로 차트에서 뺀다
 KST = dt.timezone(dt.timedelta(hours=9))
 TOPICS = ["claude-skills", "agent-skills", "claude-code", "claude-code-plugin", "agent-skill", "claude-skill"]
 

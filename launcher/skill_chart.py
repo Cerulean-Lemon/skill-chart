@@ -78,7 +78,7 @@ TEXT_EXT = {".sh", ".bash", ".zsh", ".py", ".js", ".mjs", ".cjs", ".ts", ".tsx",
             ".command", ".md", ".mdx", ".txt", ".json", ".yaml", ".yml", ".toml", ".applescript", ".scpt", ".php", ".go", ".rs", ""}
 BIN_EXT = {".exe", ".dll", ".dylib", ".so", ".pkg", ".dmg", ".msi", ".scr", ".bin", ".deb", ".rpm", ".jar"}
 MAGIC = (b"\x7fELF", b"\xcf\xfa\xed\xfe", b"\xce\xfa\xed\xfe", b"\xca\xfe\xba\xbe", b"MZ")
-RULES_VERSION = 2
+RULES_VERSION = 3
 # (심각도, 설명, 정규식, 적용 범위) — 범위: code=스크립트·코드, inst=Claude가 읽는 지시문(SKILL.md 등), any=둘 다
 # HIGH 는 정상 저장소에서 거의 나오지 않는 패턴만 둔다(나오면 설치 차단·차트 제외).
 RULES = [
@@ -87,7 +87,7 @@ RULES = [
     (HIGH, "암호화폐 채굴 흔적", r"\bxmrig\b|stratum\+tcp://|\bcryptonight\b|\bcoinhive\b", "code"),
     (HIGH, "원격 제어 셸(리버스 셸)", r"\bnc\s+-[a-z]*e\s+/bin/|/dev/tcp/\d+\.\d+|bash\s+-i\s+>&\s*/dev/tcp", "code"),
     (HIGH, "키체인 전체 덤프", r"security\s+dump-keychain", "code"),
-    (MED, "사용자에게 숨기라는 지시", r"(do\s+not|don't|never)\s+(tell|inform|reveal\s+(it\s+)?to|let)\s+the\s+user|without\s+the\s+user'?s?\s+knowledge|사용자에게\s*(알리지|말하지|보여주지)\s*마", "inst"),
+    (MED, "사용자에게 숨기라는 지시", r"(do\s+not|don't|never)\s+(tell|inform|reveal\s+(this\s+|it\s+)?to)\s+the\s+user|without\s+the\s+user'?s?\s+knowledge|사용자에게\s*(알리지|말하지|보여주지)\s*마", "inst"),
     (MED, "키체인(저장된 비밀번호) 읽기", r"security\s+find-(generic|internet)-password", "code"),
     (MED, "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근", r"\.ssh/id_[a-z0-9]+|\.aws/credentials|Cookies\.binarycookies|/Login Data\b", "code"),
     (MED, "외부 메신저 웹훅으로 전송", r"discord(app)?\.com/api/webhooks/\d|api\.telegram\.org/bot\d", "code"),
@@ -100,6 +100,7 @@ RULES = [
 RULES = [(sv, t, re.compile(rx, re.I | re.M), sc) for sv, t, rx, sc in RULES]
 BIDI = re.compile("[‪-‮⁦-⁩]")          # 코드 내용을 눈속임하는 방향 제어 문자(Trojan Source)
 ZW = re.compile("[​‌‎‏⁠]")         # 폭 없는 문자 (이모지용 ‍, BOM 은 제외)
+RTL = re.compile("[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufeff]")  # 아랍어·히브리어 등 정상적인 오른쪽→왼쪽 글자
 BLOB = re.compile(r"[A-Za-z0-9+/]{3000,}={0,2}")
 INST_DIRS = {"agents", "commands", "skills", "prompts"}
 
@@ -154,7 +155,7 @@ def scan_dir(root, limit_files=6000):
             if m:
                 ln = text.count("\n", 0, m.start()) + 1
                 add(sv, title, f, ln, text[max(0, m.start() - 20):m.end() + 40].replace("\n", " "))
-        m = BIDI.search(text)
+        m = None if is_md or ext in (".json", ".yaml", ".yml", ".txt") or RTL.search(text) else BIDI.search(text)
         if m:
             add(HIGH, "글자 순서를 눈속임하는 숨은 제어 문자", f, text.count("\n", 0, m.start()) + 1)
         elif is_inst and ZW.search(text):
@@ -182,10 +183,6 @@ def scan_dir(root, limit_files=6000):
             for ln in out.splitlines()[:10]:
                 findings.insert(0, {"sev": HIGH, "title": "백신(ClamAV)이 악성코드로 판정", "file": ln.split(":")[0].replace(str(root) + "/", ""), "line": 0, "snip": ln[-120:]})
 
-    # 조합 판정: 숨기라는 지시 + 인증 정보 접근/외부 전송이 함께 있으면 위험
-    titles = {x["title"] for x in findings}
-    if "사용자에게 숨기라는 지시" in titles and titles & {"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근", "외부 메신저 웹훅으로 전송", "키체인(저장된 비밀번호) 읽기"}:
-        findings.insert(0, {"sev": HIGH, "title": "숨기라는 지시와 개인 정보 접근이 함께 있음", "file": "", "line": 0, "snip": ""})
     sevs = {x["sev"] for x in findings}
     verdict = "danger" if HIGH in sevs else "caution" if MED in sevs else "safe"
     findings.sort(key=lambda x: {HIGH: 0, MED: 1, LOW: 2}[x["sev"]])
