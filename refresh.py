@@ -12,7 +12,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE / "launcher"))
-from skill_chart import scan_dir  # 맥 설치 도우미와 같은 검사 규칙을 쓴다
+from skill_chart import scan_dir, RULES_VERSION  # 맥 설치 도우미와 같은 검사 규칙을 쓴다
 
 MAX_SCAN_KB = 300_000  # 이보다 큰 저장소는 검사하지 못하므로 차트에서 뺀다
 KST = dt.timezone(dt.timedelta(hours=9))
@@ -102,7 +102,7 @@ def safety(x, cache):
     """저장소를 받아 정적 검사한다. 같은 커밋 시점이면 캐시를 쓴다."""
     key = x["repo"]
     c = cache.get(key)
-    if c and c.get("pushed") == x.get("pushed"):
+    if c and c.get("pushed") == x.get("pushed") and c.get("v") == RULES_VERSION:
         return c
     if x.get("size", 0) > MAX_SCAN_KB:
         c = {"pushed": x.get("pushed"), "verdict": "unchecked", "risk": ["용량이 커서 검사하지 못함"]}
@@ -122,6 +122,7 @@ def safety(x, cache):
             c = {"pushed": x.get("pushed"), "verdict": "unchecked", "risk": [f"검사 오류: {e.__class__.__name__}"]}
         finally:
             shutil.rmtree(tmp, ignore_errors=True)
+    c["v"] = RULES_VERSION
     cache[key] = c
     return c
 

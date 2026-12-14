@@ -21,16 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: GitHub에서 스킬 데이터 수집
-        if: github.event_name != 'push'
+      - name: GitHub에서 스킬 데이터 수집 + 안전 검사
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 refresh.py
-      - name: 한국어 요약 반영 (push 때는 검색 없이 재계산만)
-        if: github.event_name == 'push'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: python3 refresh.py --offline
       - name: 변경된 데이터 커밋
         run: |
           git config user.name "skill-chart-bot"
