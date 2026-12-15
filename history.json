@@ -20,17 +20,17 @@
   "papapitufo/atlas": 17,
   "danielwh2/sprite-stacking": 18,
   "flowith-ai/awesome-gpt-6.3-astra": 19,
-  "crispens/fanqiecli": 20,
-  "Jonnyhlkw/muse-xkit": 21,
+  "CharlieDreemur/Anyone3D": 20,
+  "JJordan0C/owlr-ai": 21,
   "DrHazemAli/well-architected": 22,
-  "scrolltide/ai-studio-skill": 23,
-  "sybil-solutions/skill-distill": 24,
-  "oil-oil/xhs-check": 25,
-  "JJordan0C/owlr-ai": 26,
+  "Jonnyhlkw/muse-xkit": 23,
+  "oil-oil/xhs-check": 24,
+  "scrolltide/ai-studio-skill": 25,
+  "sybil-solutions/skill-distill": 26,
   "sherwinvishesh/clara": 27,
-  "JamesDimachkie/make-the-film": 28,
-  "agnogad/ohmyrust": 29,
-  "sakuraoxo-clio/weiyu-vibevideo-skills": 30
+  "shell-media478/steinberg-groove-agent-6": 28,
+  "JamesDimachkie/make-the-film": 29,
+  "agnogad/ohmyrust": 30
  },
  "prev_rank": {
   "erkamyaman/rust-anything": 1,
@@ -178,6 +178,7 @@
   "Billyhub86/datadog-agent": "2026-12-16",
   "Bochyn/LiDAR-to-CAD": "2026-12-16",
   "KnowifyLab/Understand-Anything": "2026-12-16",
-  "CherryHQ/cherry-studio": "2026-12-16"
+  "CherryHQ/cherry-studio": "2026-12-16",
+  "CharlieDreemur/Anyone3D": "2026-12-16"
  }
 }

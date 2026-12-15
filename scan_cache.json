@@ -49,7 +49,7 @@
 "v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -867,6 +867,14 @@
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 10,
+"binaries": 0,
+"v": 3
+},
+"CharlieDreemur/Anyone3D": {
+"pushed": "2026-12-15",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
 "binaries": 0,
 "v": 3
 }
