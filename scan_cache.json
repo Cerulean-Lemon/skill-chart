@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -20,7 +20,7 @@
 "v": 3
 },
 "nexu-io/opengame": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -28,7 +28,7 @@
 "v": 3
 },
 "hejingzhouai/geminidock": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -49,7 +49,7 @@
 "v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-14",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -68,7 +68,7 @@
 "v": 3
 },
 "maobao-ai/banana3-25d-parallax": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -111,7 +111,7 @@
 "v": 3
 },
 "qianyiai/KuroCat": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -148,7 +148,7 @@
 "v": 3
 },
 "O2eg/prompt-and-agent-engineering": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -172,7 +172,7 @@
 "v": 3
 },
 "papapitufo/atlas": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -220,7 +220,7 @@
 "v": 3
 },
 "maobao-ai/banana3-3d-poster": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -246,7 +246,7 @@
 "v": 3
 },
 "openartifactsai/open-artifacts": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "danger",
 "risk": [
 "글자 순서를 눈속임하는 숨은 제어 문자",
@@ -367,12 +367,13 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
 ],
-"skills": 8,
+"skills": 0,
 "binaries": 0,
 "v": 3
 },
@@ -397,18 +398,18 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"skills": 75,
+"skills": 76,
 "binaries": 0,
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -416,10 +417,10 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
-"skills": 27,
+"skills": 26,
 "binaries": 0,
 "v": 3
 },
@@ -432,7 +433,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -440,25 +441,25 @@
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 48,
+"skills": 51,
 "binaries": 0,
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "danger",
 "risk": [
 "글자 순서를 눈속임하는 숨은 제어 문자",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"관리자 권한(sudo) 사용"
 ],
-"skills": 65,
+"skills": 24,
 "binaries": 0,
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -466,7 +467,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -484,7 +485,7 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -519,15 +520,15 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-14",
-"verdict": "caution",
+"pushed": "2026-12-15",
+"verdict": "danger",
 "risk": [
+"인터넷에서 받은 내용을 풀어서 바로 실행",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
-"외부 메신저 웹훅으로 전송",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"알아보기 어렵게 인코딩된 긴 코드 덩어리"
+"외부 메신저 웹훅으로 전송"
 ],
-"skills": 3,
+"skills": 13,
 "binaries": 0,
 "v": 3
 },
@@ -583,7 +584,7 @@
 "v": 2
 },
 "lumtekvn/lumreels": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -602,7 +603,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -610,7 +611,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -631,12 +632,16 @@
 "v": 3
 },
 "CherryHQ/cherry-studio": {
-"pushed": "2026-12-14",
-"verdict": "unchecked",
+"pushed": "2026-12-15",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"설치할 때 자동 실행되는 스크립트(postinstall)",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
-"v": 2
+"skills": 0,
+"binaries": 0,
+"v": 3
 },
 "VoltAgent/awesome-openclaw-skills": {
 "pushed": "2026-12-13",
@@ -746,17 +751,17 @@
 "v": 2
 },
 "DrHazemAli/well-architected": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"skills": 138,
+"skills": 139,
 "binaries": 0,
 "v": 3
 },
 "crispens/fanqiecli": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-15",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -766,7 +771,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-15",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -804,6 +809,64 @@
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 0,
+"binaries": 0,
+"v": 3
+},
+"oil-oil/xhs-check": {
+"pushed": "2026-12-15",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"JJordan0C/owlr-ai": {
+"pushed": "2026-12-15",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"erick-hj010/muse-self-guide": {
+"pushed": "2026-12-15",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"shell-media478/steinberg-groove-agent-6": {
+"pushed": "2026-12-14",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Billyhub86/datadog-agent": {
+"pushed": "2026-12-13",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Bochyn/LiDAR-to-CAD": {
+"pushed": "2026-12-14",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"KnowifyLab/Understand-Anything": {
+"pushed": "2026-12-15",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 10,
 "binaries": 0,
 "v": 3
 }
