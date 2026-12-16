@@ -28,11 +28,11 @@
 "v": 3
 },
 "hejingzhouai/geminidock": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-16",
 "verdict": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)",
-"로그인 시 자동 실행 등록"
+"로그인 시 자동 실행 등록",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 2,
 "binaries": 0,
@@ -49,7 +49,7 @@
 "v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-16",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -76,7 +76,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-character-craft": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-16",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -84,7 +84,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-16",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -111,7 +111,7 @@
 "v": 3
 },
 "qianyiai/KuroCat": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-16",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -188,7 +188,7 @@
 "v": 3
 },
 "Jonnyhlkw/muse-xkit": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-16",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -282,10 +282,10 @@
 "v": 3
 },
 "Intelfy-Co/virality-skills": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-16",
 "verdict": "safe",
 "risk": [],
-"skills": 2,
+"skills": 3,
 "binaries": 0,
 "v": 3
 },
@@ -541,11 +541,9 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-13",
-"verdict": "caution",
-"risk": [
-"눈에 안 보이는 숨은 문자"
-],
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
 "skills": 22,
 "binaries": 0,
 "v": 3
@@ -821,7 +819,7 @@
 "v": 3
 },
 "JJordan0C/owlr-ai": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-16",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -892,6 +890,30 @@
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"TiElixir/blender-anything": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"nexu-io/opendesign-tv": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
+"skills": 18,
+"binaries": 0,
+"v": 3
+},
+"nanfeng081/ShiJieMath": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
 "skills": 1,
 "binaries": 0,
 "v": 3
