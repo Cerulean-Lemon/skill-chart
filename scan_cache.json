@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -28,7 +28,7 @@
 "v": 3
 },
 "hejingzhouai/geminidock": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "로그인 시 자동 실행 등록",
@@ -76,7 +76,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-character-craft": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -84,7 +84,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -111,7 +111,7 @@
 "v": 3
 },
 "qianyiai/KuroCat": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -172,7 +172,7 @@
 "v": 3
 },
 "papapitufo/atlas": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -180,7 +180,7 @@
 "v": 3
 },
 "danielwh2/sprite-stacking": {
-"pushed": "2026-12-11",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -188,7 +188,7 @@
 "v": 3
 },
 "Jonnyhlkw/muse-xkit": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -282,7 +282,7 @@
 "v": 3
 },
 "Intelfy-Co/virality-skills": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 3,
@@ -386,7 +386,7 @@
 "v": 3
 },
 "anthropics/skills": {
-"pushed": "2026-12-04",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -485,7 +485,7 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -541,10 +541,10 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
-"skills": 22,
+"skills": 23,
 "binaries": 0,
 "v": 3
 },
@@ -609,7 +609,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -769,7 +769,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -819,7 +819,7 @@
 "v": 3
 },
 "JJordan0C/owlr-ai": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -859,7 +859,7 @@
 "v": 3
 },
 "KnowifyLab/Understand-Anything": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -877,7 +877,7 @@
 "v": 3
 },
 "icodehq/icode-dive": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -885,7 +885,7 @@
 "v": 3
 },
 "PopostAI/popost": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -895,7 +895,7 @@
 "v": 3
 },
 "TiElixir/blender-anything": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -911,7 +911,7 @@
 "v": 3
 },
 "nanfeng081/ShiJieMath": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -919,7 +919,7 @@
 "v": 3
 },
 "Juliasantoso76/carbide-create": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -933,6 +933,62 @@
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
 "skills": 72,
+"binaries": 0,
+"v": 3
+},
+"nexu-io/opentv": {
+"pushed": "2026-12-17",
+"verdict": "safe",
+"risk": [],
+"skills": 18,
+"binaries": 0,
+"v": 3
+},
+"Prithvi-Web/cinematic-city-blender": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"DeadInternetStudios/dead-internet-skills": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"deonmenezes/hinge-skillAll": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"vbc-official/vn-tmdt-compliance": {
+"pushed": "2026-12-17",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"n4wmachine/creator-distill": {
+"pushed": "2026-12-17",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0,
+"v": 3
+},
+"GuptaAminata/cartoon-animator-5-pipeline": {
+"pushed": "2026-12-17",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
 "binaries": 0,
 "v": 3
 }
