@@ -86,5 +86,13 @@
  "TiElixir/blender-anything": "휴대폰으로 찍은 공간을 실제 크기 그대로 블렌더에 옮겨줘요",
  "nanfeng081/ShiJieMath": "광고 없는 오프라인 고교 수학 교재와 AI 교재 제작 도구",
  "nexu-io/opendesign-tv": "숏드라마·모션코믹 템플릿 200여 개를 한 번에 리믹스해요",
- "satyaxbt/reel-skills": "AI 에이전트용 영상 룩 65종과 예시 영상을 무료로 제공해요"
+ "satyaxbt/reel-skills": "AI 에이전트용 영상 룩 65종과 예시 영상을 무료로 제공해요",
+ "DeadInternetStudios/dead-internet-skills": "AI 에이전트용 스킬 모음 (아직 설명·내용이 거의 없는 새 저장소)",
+ "GuptaAminata/cartoon-animator-5-pipeline": "2D 캐릭터 리깅·모션캡처를 지원하는 Cartoon Animator 5 작업 환경 패키지",
+ "Prithvi-Web/cinematic-city-blender": "코드만으로 Blender에서 시네마틱 도시 영상을 만드는 가이드와 스킬",
+ "danielwh2/ply2d": "가벼운 2.5D 픽셀아트 엔진과 React 컴포넌트, 코딩 에이전트용 스킬",
+ "deonmenezes/hinge-skillAll": "데이팅 앱 힌지에서 내 말투로 댓글·답장을 써 주는 스킬",
+ "n4wmachine/creator-distill": "유튜브 채널 내용을 AI가 참고할 마크다운 지식집으로 정리",
+ "nexu-io/opentv": "숏드라마·모션코믹 템플릿 200여 개를 클릭 한 번으로 리믹스하는 오픈소스 영상 도구",
+ "vbc-official/vn-tmdt-compliance": "베트남 전자상거래 법규에 맞게 쇼핑몰 사이트를 점검·정비하는 도구"
 }

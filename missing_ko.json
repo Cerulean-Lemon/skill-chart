@@ -1,10 +1,1 @@
-{
- "DeadInternetStudios/dead-internet-skills": "",
- "GuptaAminata/cartoon-animator-5-pipeline": "Reallusion's Cartoon Animator 5 Pipeline packages the studio's 2D animation suite for Windows production workflows, with sprite-based character rigging and motion capture import for team pipelines.",
- "Prithvi-Web/cinematic-city-blender": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
- "danielwh2/ply2d": "ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.",
- "deonmenezes/hinge-skillAll": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
- "n4wmachine/creator-distill": "Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
- "nexu-io/opentv": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost mode",
- "vbc-official/vn-tmdt-compliance": "VN TMĐT Compliance - Bộ công cụ & AI Skill chuẩn hóa pháp lý website Thương mại điện tử Việt Nam theo Luật TMĐT 2025, Nghị định 248/2026/NĐ-CP & Nghị định 30/2020/NĐ-CP"
-}
+{}
