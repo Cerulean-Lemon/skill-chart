@@ -18,11 +18,11 @@
   "PopostAI/popost": 15,
   "O2eg/prompt-and-agent-engineering": 16,
   "Prithvi-Web/cinematic-city-blender": 17,
-  "Jaksenc/icon-design": 18,
-  "flowith-ai/awesome-gpt-6.3-astra": 19,
+  "flowith-ai/awesome-gpt-6.3-astra": 18,
+  "Jaksenc/icon-design": 19,
   "EL4CTEO/rust-blender-mcp": 20,
   "NVlabs/nanolize": 21,
-  "danielwh2/sprite-stacking": 22,
+  "danielwh2/ply2d": 22,
   "CharlieDreemur/Anyone3D": 23,
   "Intelfy-Co/virality-skills": 24,
   "papapitufo/atlas": 25,
@@ -193,6 +193,7 @@
   "deonmenezes/hinge-skillAll": "2026-12-18",
   "vbc-official/vn-tmdt-compliance": "2026-12-18",
   "n4wmachine/creator-distill": "2026-12-18",
-  "GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18"
+  "GuptaAminata/cartoon-animator-5-pipeline": "2026-12-18",
+  "danielwh2/ply2d": "2026-12-18"
  }
 }

@@ -39,7 +39,7 @@
 "v": 3
 },
 "EL4CTEO/fast-anything": {
-"pushed": "2026-12-13",
+"pushed": "2026-12-18",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -49,7 +49,7 @@
 "v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-18",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -367,13 +367,12 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)",
-"관리자 권한(sudo) 사용"
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
-"skills": 0,
+"skills": 8,
 "binaries": 0,
 "v": 3
 },
@@ -398,13 +397,13 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"skills": 76,
+"skills": 77,
 "binaries": 0,
 "v": 3
 },
@@ -417,7 +416,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -446,15 +445,14 @@
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-17",
-"verdict": "danger",
+"pushed": "2026-12-18",
+"verdict": "caution",
 "risk": [
-"글자 순서를 눈속임하는 숨은 제어 문자",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"관리자 권한(sudo) 사용"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 24,
+"skills": 52,
 "binaries": 0,
 "v": 3
 },
@@ -467,7 +465,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -520,7 +518,7 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
@@ -528,7 +526,7 @@
 "받은 스크립트를 바로 실행 (curl | sh)",
 "외부 메신저 웹훅으로 전송"
 ],
-"skills": 13,
+"skills": 16,
 "binaries": 0,
 "v": 3
 },
@@ -601,7 +599,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -989,6 +987,14 @@
 "verdict": "safe",
 "risk": [],
 "skills": 0,
+"binaries": 0,
+"v": 3
+},
+"danielwh2/ply2d": {
+"pushed": "2026-12-17",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
 "binaries": 0,
 "v": 3
 }
