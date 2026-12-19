@@ -1,10 +1,1 @@
-{
- "A7s-AI/a7s-builder": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
- "DeadInternetStudios/unslop-godot": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
- "UcheKulkarni94/cinema-4d-2025": "Cinema 4D 2025 is 3D modeling and animation software used by motion designers to build scenes and render them for film and broadcast.",
- "cayden970207/nb3-pixel-scene-craft": "🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.",
- "cayden970207/pixel-barista": "☕ Pixel Barista — Curated compilation of independent studio-grade pixel-art game AI Agent skills, shaders & indie tools (Characters · Isometric Scenes · 2.5D Water & Layers).",
- "ndragun92/gamedev-craft": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
- "xiaoguo123456/qc-meteo": "免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote MCP Server",
- "xuliang2024/lowb": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
-}
+{}
