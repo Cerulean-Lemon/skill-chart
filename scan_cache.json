@@ -39,7 +39,7 @@
 "v": 3
 },
 "EL4CTEO/fast-anything": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -367,10 +367,11 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"관리자 권한(sudo) 사용"
 ],
 "skills": 8,
 "binaries": 0,
@@ -408,7 +409,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -445,14 +446,15 @@
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"관리자 권한(sudo) 사용",
+"사용자에게 숨기라는 지시"
 ],
-"skills": 52,
+"skills": 45,
 "binaries": 0,
 "v": 3
 },
@@ -518,13 +520,13 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
-"받은 스크립트를 바로 실행 (curl | sh)",
-"외부 메신저 웹훅으로 전송"
+"외부 메신저 웹훅으로 전송",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 16,
 "binaries": 0,
@@ -599,7 +601,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
