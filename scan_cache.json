@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -20,7 +20,7 @@
 "v": 3
 },
 "nexu-io/opengame": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -49,7 +49,7 @@
 "v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -111,7 +111,7 @@
 "v": 3
 },
 "qianyiai/KuroCat": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -148,15 +148,15 @@
 "v": 3
 },
 "O2eg/prompt-and-agent-engineering": {
-"pushed": "2026-12-15",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
-"skills": 0,
+"skills": 16,
 "binaries": 0,
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -398,7 +398,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -417,7 +417,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -425,7 +425,7 @@
 "v": 3
 },
 "addyosmani/agent-skills": {
-"pushed": "2026-12-03",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -433,7 +433,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -441,7 +441,7 @@
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 55,
+"skills": 56,
 "binaries": 0,
 "v": 3
 },
@@ -459,7 +459,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -467,7 +467,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -485,18 +485,18 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "로그인 시 자동 실행 등록"
 ],
-"skills": 15,
+"skills": 10,
 "binaries": 0,
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -609,7 +609,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -749,7 +749,7 @@
 "v": 2
 },
 "DrHazemAli/well-architected": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -819,10 +819,10 @@
 "v": 3
 },
 "JJordan0C/owlr-ai": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
-"skills": 1,
+"skills": 2,
 "binaries": 0,
 "v": 3
 },
@@ -859,7 +859,7 @@
 "v": 3
 },
 "KnowifyLab/Understand-Anything": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -877,7 +877,7 @@
 "v": 3
 },
 "icodehq/icode-dive": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -911,7 +911,7 @@
 "v": 3
 },
 "nanfeng081/ShiJieMath": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -937,7 +937,7 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
@@ -979,7 +979,7 @@
 "v": 3
 },
 "n4wmachine/creator-distill": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-18",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -1003,7 +1003,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1013,7 +1013,7 @@
 "v": 3
 },
 "A7s-AI/a7s-builder": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "caution",
 "risk": [
 "외부 메신저 웹훅으로 전송"
@@ -1023,7 +1023,7 @@
 "v": 3
 },
 "ndragun92/gamedev-craft": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 20,
@@ -1039,7 +1039,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-scene-craft": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-19",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1069,6 +1069,14 @@
 "verdict": "safe",
 "risk": [],
 "skills": 0,
+"binaries": 0,
+"v": 3
+},
+"DanteboIz420/immersive-section-skill": {
+"pushed": "2026-12-18",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
 "binaries": 0,
 "v": 3
 }
