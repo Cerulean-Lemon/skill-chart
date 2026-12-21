@@ -1,1 +1,8 @@
-{}
+{
+ "DsokeyyV/web-vuln-skills": "Complete web exploitation reference: 21 vulnerability classes, exploit chains, WAF/filter bypass, payloads, checklists, and AI-agent skill files - zero to advanced, for authorized testing only.",
+ "Motionsites-AI/walk-in-skill": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
+ "Newzil-git/3DWorldBuilding.skill": "Build, inspect, optimize, and render reusable photorealistic 3D worlds in Blender with AI agents.",
+ "PallavAg/skydive-mac-cli": "Run ChatGPT Skydive from your terminal or AI agent. Native macOS CLI, JSON replies, portable agent skill.",
+ "XHToken/spark-ace-harness": "Edge models need edge-native agent harnesses — SparkACEHarness for 1.7B local models: decode guardrails, declarative skills, on-device redaction & OfficeBench.",
+ "getcheap-dev/get-cheap-claude": "Claude API 中转测评｜AI中转站分组对比"
+}

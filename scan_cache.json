@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -20,7 +20,7 @@
 "v": 3
 },
 "nexu-io/opengame": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -28,7 +28,7 @@
 "v": 3
 },
 "hejingzhouai/geminidock": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "로그인 시 자동 실행 등록",
@@ -49,7 +49,7 @@
 "v": 3
 },
 "DeadInternetStudios/100x-engineer-skill": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -84,7 +84,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -156,7 +156,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -414,7 +414,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -455,7 +455,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -463,7 +463,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -481,7 +481,7 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -492,7 +492,7 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -545,7 +545,7 @@
 "v": 3
 },
 "K-Dense-AI/scientific-agent-skills": {
-"pushed": "2026-12-14",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -605,7 +605,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -755,7 +755,7 @@
 "v": 3
 },
 "crispens/fanqiecli": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -817,7 +817,7 @@
 "v": 3
 },
 "JJordan0C/owlr-ai": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -857,7 +857,7 @@
 "v": 3
 },
 "KnowifyLab/Understand-Anything": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -875,7 +875,7 @@
 "v": 3
 },
 "icodehq/icode-dive": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -893,7 +893,7 @@
 "v": 3
 },
 "TiElixir/blender-anything": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -935,12 +935,12 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
 ],
-"skills": 18,
+"skills": 22,
 "binaries": 0,
 "v": 3
 },
@@ -1001,7 +1001,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1079,7 +1079,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1100,7 +1100,7 @@
 "v": 3
 },
 "JLSteenwyk/iris": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-21",
 "verdict": "safe",
 "risk": [],
 "skills": 18,
@@ -1133,6 +1133,54 @@
 },
 "ZeeMaicee/project-blueprint": {
 "pushed": "2026-12-18",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"getcheap-dev/get-cheap-claude": {
+"pushed": "2026-12-21",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Motionsites-AI/walk-in-skill": {
+"pushed": "2026-12-21",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"XHToken/spark-ace-harness": {
+"pushed": "2026-12-21",
+"verdict": "safe",
+"risk": [],
+"skills": 6,
+"binaries": 0,
+"v": 3
+},
+"Newzil-git/3DWorldBuilding.skill": {
+"pushed": "2026-12-18",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"PallavAg/skydive-mac-cli": {
+"pushed": "2026-12-16",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"DsokeyyV/web-vuln-skills": {
+"pushed": "2026-12-17",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
