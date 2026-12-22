@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -28,7 +28,7 @@
 "v": 3
 },
 "hejingzhouai/geminidock": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "caution",
 "risk": [
 "로그인 시 자동 실행 등록",
@@ -156,7 +156,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -172,7 +172,7 @@
 "v": 3
 },
 "papapitufo/atlas": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -282,7 +282,7 @@
 "v": 3
 },
 "Intelfy-Co/virality-skills": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 4,
@@ -383,7 +383,7 @@
 "v": 3
 },
 "anthropics/skills": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-22",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -422,7 +422,7 @@
 "v": 3
 },
 "addyosmani/agent-skills": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -481,18 +481,18 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "로그인 시 자동 실행 등록"
 ],
-"skills": 10,
+"skills": 15,
 "binaries": 0,
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -857,7 +857,7 @@
 "v": 3
 },
 "KnowifyLab/Understand-Anything": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -867,7 +867,7 @@
 "v": 3
 },
 "CharlieDreemur/Anyone3D": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -875,10 +875,10 @@
 "v": 3
 },
 "icodehq/icode-dive": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
-"skills": 0,
+"skills": 1,
 "binaries": 0,
 "v": 3
 },
@@ -945,7 +945,7 @@
 "v": 3
 },
 "Prithvi-Web/cinematic-city-blender": {
-"pushed": "2026-12-16",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1001,7 +1001,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1011,7 +1011,7 @@
 "v": 3
 },
 "A7s-AI/a7s-builder": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-22",
 "verdict": "caution",
 "risk": [
 "외부 메신저 웹훅으로 전송"
@@ -1092,7 +1092,7 @@
 "v": 3
 },
 "chen9965/shift": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 3,
@@ -1100,7 +1100,7 @@
 "v": 3
 },
 "JLSteenwyk/iris": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 18,
@@ -1156,7 +1156,7 @@
 "v": 3
 },
 "XHToken/spark-ace-harness": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -1181,6 +1181,62 @@
 },
 "DsokeyyV/web-vuln-skills": {
 "pushed": "2026-12-17",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"khang99kl/orca": {
+"pushed": "2026-12-22",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"binkljinokef/rea": {
+"pushed": "2026-12-22",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"zeeekh35k/skills": {
+"pushed": "2026-12-22",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"bharinosha/t3code": {
+"pushed": "2026-12-22",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"chen9965/skillblock": {
+"pushed": "2026-12-20",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"casoukmilert/ponytail": {
+"pushed": "2026-12-22",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"0xkaka/cf-node-launcher": {
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,

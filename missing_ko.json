@@ -1,1 +1,9 @@
-{}
+{
+ "0xkaka/cf-node-launcher": "零依赖 Cloudflare Pages EdgeTunnel 一键节点部署 & 自动淘真反代家宽 ProxyIP 工具（中文 Web 控制台 + CLI + AI Agent SKILL）",
+ "bharinosha/t3code": "t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.",
+ "binkljinokef/rea": "rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.",
+ "casoukmilert/ponytail": "ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude Code and Codex.",
+ "chen9965/skillblock": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+ "khang99kl/orca": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+ "zeeekh35k/skills": "skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release."
+}
