@@ -20,7 +20,7 @@
 "v": 3
 },
 "nexu-io/opengame": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -122,7 +122,7 @@
 "v": 3
 },
 "EL4CTEO/rust-blender-mcp": {
-"pushed": "2026-12-18",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -367,7 +367,7 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 8,
@@ -395,7 +395,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -406,7 +406,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -430,7 +430,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -438,12 +438,12 @@
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 56,
+"skills": 57,
 "binaries": 0,
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -455,7 +455,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -481,13 +481,13 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "로그인 시 자동 실행 등록"
 ],
-"skills": 15,
+"skills": 10,
 "binaries": 0,
 "v": 3
 },
@@ -516,7 +516,7 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
@@ -597,7 +597,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -935,12 +935,12 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
 ],
-"skills": 22,
+"skills": 23,
 "binaries": 0,
 "v": 3
 },
@@ -1220,7 +1220,7 @@
 "v": 3
 },
 "chen9965/skillblock": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-22",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1240,6 +1240,14 @@
 "verdict": "safe",
 "risk": [],
 "skills": 1,
+"binaries": 0,
+"v": 3
+},
+"MiniH3/video-skills": {
+"pushed": "2026-12-22",
+"verdict": "safe",
+"risk": [],
+"skills": 8,
 "binaries": 0,
 "v": 3
 }
