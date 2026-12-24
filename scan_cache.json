@@ -20,7 +20,7 @@
 "v": 3
 },
 "nexu-io/opengame": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -367,7 +367,7 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 8,
@@ -395,7 +395,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -406,7 +406,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -430,7 +430,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -438,12 +438,12 @@
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 57,
+"skills": 60,
 "binaries": 0,
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -455,7 +455,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -481,7 +481,7 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -516,7 +516,7 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
@@ -597,7 +597,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1079,7 +1079,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1188,7 +1188,7 @@
 "v": 3
 },
 "khang99kl/orca": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1196,7 +1196,7 @@
 "v": 3
 },
 "binkljinokef/rea": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1204,7 +1204,7 @@
 "v": 3
 },
 "zeeekh35k/skills": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1212,7 +1212,7 @@
 "v": 3
 },
 "bharinosha/t3code": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1228,7 +1228,7 @@
 "v": 3
 },
 "casoukmilert/ponytail": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1236,7 +1236,7 @@
 "v": 3
 },
 "0xkaka/cf-node-launcher": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1314,6 +1314,30 @@
 "v": 3
 },
 "hatice-smirnov/universal-audio-manley-vox-box": {
+"pushed": "2026-12-23",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"PanShan2002/copilot-workspace": {
+"pushed": "2026-12-23",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"grace3171/universal-audio-la-2a-silver": {
+"pushed": "2026-12-23",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"crngo/mcp-cli": {
 "pushed": "2026-12-23",
 "verdict": "safe",
 "risk": [],
