@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -84,7 +84,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -156,7 +156,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -414,7 +414,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -463,7 +463,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -508,7 +508,7 @@
 "v": 3
 },
 "blader/humanizer": {
-"pushed": "2026-12-19",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -605,13 +605,13 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
-"실행 파일(프로그램 바이너리) 포함"
+"실행 파일(프로그램 바이너리) 포함",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
 "skills": 6,
 "binaries": 1,
@@ -765,7 +765,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-20",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -893,7 +893,7 @@
 "v": 3
 },
 "TiElixir/blender-anything": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -935,12 +935,12 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
 ],
-"skills": 23,
+"skills": 25,
 "binaries": 0,
 "v": 3
 },
@@ -1001,7 +1001,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1011,7 +1011,7 @@
 "v": 3
 },
 "A7s-AI/a7s-builder": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "외부 메신저 웹훅으로 전송"
@@ -1252,7 +1252,7 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "caution",
 "risk": [
 "관리자 권한(sudo) 사용"
@@ -1306,7 +1306,7 @@
 "v": 3
 },
 "Patho60/tabby-coder": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1314,7 +1314,7 @@
 "v": 3
 },
 "hatice-smirnov/universal-audio-manley-vox-box": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1322,7 +1322,7 @@
 "v": 3
 },
 "PanShan2002/copilot-workspace": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1330,7 +1330,7 @@
 "v": 3
 },
 "grace3171/universal-audio-la-2a-silver": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1338,7 +1338,127 @@
 "v": 3
 },
 "crngo/mcp-cli": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"adaptyteam/paywall-expert": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"xingrui7878-crypto/LokoSpace-AI-Desktop": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0,
+"v": 3
+},
+"aimrdy/dotta-experiments": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"binkljinokef/hyperframes": {
 "pushed": "2026-12-23",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"margaretthompson1990/claude-code-skills": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Forgta/guidance-ai": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"kbansal41/waves-cla-effects": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"forgwe958/claude-code-cli": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0,
+"v": 3
+},
+"liromanov2002/agent-e": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Gitsolutions39/grok-cli": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"kevincarter5229/claude-code-hooks": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"manojh3670/universal-audio-thermionic-culture-vulture": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"naveensite9/universal-audio-1176-classic-limiter": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Darkgoodserver8616/universal-audio-luna-recording-system": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"free-short74/claude-agent-sdk": {
+"pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
