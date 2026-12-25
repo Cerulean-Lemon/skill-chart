@@ -1,1 +1,4 @@
-{}
+{
+ "dilmithjone/ninjaone-mcp-katalan": "Inspect alerts, run scripts, and reboot devices through governed NinjaOne MCP tools.",
+ "pingdotgg/t3os": "An OS for your agents. Pretty sloppy. Early alpha. Be careful."
+}

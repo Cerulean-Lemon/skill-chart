@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -156,7 +156,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -406,7 +406,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -414,7 +414,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -537,7 +537,7 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-17",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 23,
@@ -605,7 +605,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -765,7 +765,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -935,7 +935,7 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
@@ -1001,7 +1001,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1079,7 +1079,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1188,7 +1188,7 @@
 "v": 3
 },
 "khang99kl/orca": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1212,7 +1212,7 @@
 "v": 3
 },
 "bharinosha/t3code": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1252,7 +1252,7 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "관리자 권한(sudo) 사용"
@@ -1270,7 +1270,7 @@
 "v": 3
 },
 "atharvamhaske/viral-hook-launch": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1370,7 +1370,7 @@
 "v": 3
 },
 "binkljinokef/hyperframes": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1469,6 +1469,26 @@
 "pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"dilmithjone/ninjaone-mcp-katalan": {
+"pushed": "2026-12-25",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"pingdotgg/t3os": {
+"pushed": "2026-12-25",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"관리자 권한(sudo) 사용"
+],
 "skills": 0,
 "binaries": 0,
 "v": 3
