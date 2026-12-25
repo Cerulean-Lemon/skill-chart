@@ -1,7 +1,6 @@
 {
  "Darkgoodserver8616/universal-audio-luna-recording-system": "Universal Audio Luna is a DAW for Mac and Windows that records, edits, and mixes music while modeling vintage analog hardware in real time.",
  "Forgta/guidance-ai": "For operations teams writing internal procedures, Guidance AI is the Windows app that turns drafts into step-by-step guides and keeps them current as processes change.",
- "Gitsolutions39/grok-cli": "Grok Cli is xAI's terminal client for running Grok models from the command line, installed on Windows for scripted prompts and piped file input.",
  "adaptyteam/paywall-expert": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
  "aimrdy/dotta-experiments": "A Claude Code skill for hi-bit style: real 3D objects drawn as crisp pixel art. Comes with a katana, a pistol that comes apart and an F-35. WebGPU + Three.js.",
  "binkljinokef/hyperframes": "hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.",
@@ -13,5 +12,6 @@
  "manojh3670/universal-audio-thermionic-culture-vulture": "For mixing and mastering engineers, Thermionic Culture Vulture emulates the analog saturation and harmonic distortion of the original valve unit.",
  "margaretthompson1990/claude-code-skills": "For developers using Claude Code, Claude Code Skills is a skill pack that adds reusable slash-command workflows to the coding agent.",
  "naveensite9/universal-audio-1176-classic-limiter": "Universal Audio 1176 Classic Limiter; FET compressor and limiter plugin for Windows desktop; fast attack, parallel compression and 4 ratio buttons. Mix and mastering engineers.",
+ "parkeroleg/patronus-ai": "Patronus AI; LLM evaluation and guardrails platform for AI teams; automated red-teaming, hallucination detection and PII compliance checks.",
  "xingrui7878-crypto/LokoSpace-AI-Desktop": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE s"
 }

@@ -367,7 +367,7 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 8,
@@ -395,13 +395,13 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"skills": 77,
+"skills": 74,
 "binaries": 0,
 "v": 3
 },
@@ -430,7 +430,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -443,7 +443,7 @@
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -455,7 +455,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -463,7 +463,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -516,7 +516,7 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
@@ -597,7 +597,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1402,7 +1402,7 @@
 "v": 3
 },
 "forgwe958/claude-code-cli": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-25",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -1458,6 +1458,14 @@
 "v": 3
 },
 "free-short74/claude-agent-sdk": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"parkeroleg/patronus-ai": {
 "pushed": "2026-12-24",
 "verdict": "safe",
 "risk": [],

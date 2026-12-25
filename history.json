@@ -4,12 +4,12 @@
   "adaptyteam/paywall-expert": 1,
   "lymvista/DeskDive": 2,
   "doorlessai/explainer-video": 3,
-  "Misakago/langcore-live2d-studio": 4,
-  "TiElixir/blender-anything": 5,
-  "xingrui7878-crypto/LokoSpace-AI-Desktop": 6,
+  "xingrui7878-crypto/LokoSpace-AI-Desktop": 4,
+  "Misakago/langcore-live2d-studio": 5,
+  "TiElixir/blender-anything": 6,
   "nexu-io/opentv": 7,
-  "erkamyaman/sleepytoken": 8,
-  "aimrdy/dotta-experiments": 9,
+  "aimrdy/dotta-experiments": 8,
+  "erkamyaman/sleepytoken": 9,
   "cayden970207/nb3-pixel-character-craft": 10,
   "xuliang2024/lowb": 11,
   "NVlabs/nanolize": 12,
@@ -20,17 +20,17 @@
   "binkljinokef/hyperframes": 17,
   "maobao-ai/banana3-25d-parallax": 18,
   "atharvamhaske/viral-hook-launch": 19,
-  "EL4CTEO/rust-blender-mcp": 20,
-  "flowith-ai/awesome-gpt-6.3-astra": 21,
+  "flowith-ai/awesome-gpt-6.3-astra": 20,
+  "EL4CTEO/rust-blender-mcp": 21,
   "A7s-AI/a7s-builder": 22,
   "hejingzhouai/geminidock": 23,
   "crispens/fanqiecli": 24,
   "khang99kl/orca": 25,
-  "Jaksenc/icon-design": 26,
-  "JJordan0C/owlr-ai": 27,
-  "hatice-smirnov/universal-audio-manley-vox-box": 28,
-  "grace3171/universal-audio-la-2a-silver": 29,
-  "PanShan2002/copilot-workspace": 30
+  "grace3171/universal-audio-la-2a-silver": 26,
+  "margaretthompson1990/claude-code-skills": 27,
+  "Jaksenc/icon-design": 28,
+  "Forgta/guidance-ai": 29,
+  "manojh3670/universal-audio-thermionic-culture-vulture": 30
  },
  "prev_rank": {
   "lymvista/DeskDive": 1,
@@ -249,6 +249,7 @@
   "manojh3670/universal-audio-thermionic-culture-vulture": "2026-12-25",
   "naveensite9/universal-audio-1176-classic-limiter": "2026-12-25",
   "Darkgoodserver8616/universal-audio-luna-recording-system": "2026-12-25",
-  "free-short74/claude-agent-sdk": "2026-12-25"
+  "free-short74/claude-agent-sdk": "2026-12-25",
+  "parkeroleg/patronus-ai": "2026-12-25"
  }
 }
