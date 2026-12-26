@@ -1,1 +1,3 @@
-{}
+{
+ "Gitsolutions39/grok-cli": "Grok Cli is xAI's terminal client for running Grok models from the command line, installed on Windows for scripted prompts and piped file input."
+}

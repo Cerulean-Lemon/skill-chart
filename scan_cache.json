@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -60,7 +60,7 @@
 "v": 3
 },
 "zhenbai123/GPT-code-video-skills": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -84,7 +84,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -156,7 +156,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +164,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -397,13 +397,13 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"skills": 74,
+"skills": 72,
 "binaries": 0,
 "v": 3
 },
@@ -484,7 +484,7 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -495,7 +495,7 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-22",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -540,7 +540,7 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 23,
@@ -768,7 +768,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -896,7 +896,7 @@
 "v": 3
 },
 "TiElixir/blender-anything": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -938,7 +938,7 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
@@ -1004,7 +1004,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1082,7 +1082,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1255,7 +1255,7 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "관리자 권한(sudo) 사용"
@@ -1485,7 +1485,7 @@
 "v": 3
 },
 "pingdotgg/t3os": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
