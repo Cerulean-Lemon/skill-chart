@@ -7,13 +7,13 @@
   "Misakago/langcore-live2d-studio": 4,
   "TiElixir/blender-anything": 5,
   "nexu-io/opentv": 6,
-  "erkamyaman/sleepytoken": 7,
-  "aimrdy/dotta-experiments": 8,
+  "aimrdy/dotta-experiments": 7,
+  "erkamyaman/sleepytoken": 8,
   "NVlabs/nanolize": 9,
-  "cayden970207/nb3-pixel-character-craft": 10,
-  "dilmithjone/ninjaone-mcp-katalan": 11,
-  "xuliang2024/lowb": 12,
-  "pingdotgg/t3os": 13,
+  "pingdotgg/t3os": 10,
+  "cayden970207/nb3-pixel-character-craft": 11,
+  "dilmithjone/ninjaone-mcp-katalan": 12,
+  "xuliang2024/lowb": 13,
   "zhenbai123/GPT-code-video-skills": 14,
   "mikutyan4/P-Accept": 15,
   "O2eg/prompt-and-agent-engineering": 16,
@@ -26,11 +26,11 @@
   "A7s-AI/a7s-builder": 23,
   "khang99kl/orca": 24,
   "hejingzhouai/geminidock": 25,
-  "Jaksenc/icon-design": 26,
-  "bharinosha/t3code": 27,
-  "margaretthompson1990/claude-code-skills": 28,
-  "atharvamhaske/viral-hook-launch": 29,
-  "Forgta/guidance-ai": 30
+  "Motionsites-AI/cinematic-scroll": 26,
+  "atharvamhaske/viral-hook-launch": 27,
+  "manojh3670/universal-audio-thermionic-culture-vulture": 28,
+  "Jaksenc/icon-design": 29,
+  "margaretthompson1990/claude-code-skills": 30
  },
  "prev_rank": {
   "adaptyteam/paywall-expert": 1,
@@ -252,6 +252,7 @@
   "free-short74/claude-agent-sdk": "2026-12-25",
   "parkeroleg/patronus-ai": "2026-12-25",
   "dilmithjone/ninjaone-mcp-katalan": "2026-12-26",
-  "pingdotgg/t3os": "2026-12-26"
+  "pingdotgg/t3os": "2026-12-26",
+  "Motionsites-AI/cinematic-scroll": "2026-12-26"
  }
 }

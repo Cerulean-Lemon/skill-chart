@@ -367,9 +367,11 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-25",
-"verdict": "safe",
-"risk": [],
+"pushed": "2026-12-26",
+"verdict": "caution",
+"risk": [
+"관리자 권한(sudo) 사용"
+],
 "skills": 8,
 "binaries": 0,
 "v": 3
@@ -406,7 +408,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -414,7 +416,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -430,32 +432,33 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
-"키체인(저장된 비밀번호) 읽기",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"키체인(저장된 비밀번호) 읽기"
 ],
 "skills": 60,
 "binaries": 0,
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"관리자 권한(sudo) 사용",
+"사용자에게 숨기라는 지시"
 ],
-"skills": 51,
+"skills": 45,
 "binaries": 0,
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -463,7 +466,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -516,13 +519,13 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
-"받은 스크립트를 바로 실행 (curl | sh)",
-"외부 메신저 웹훅으로 전송"
+"외부 메신저 웹훅으로 전송",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 16,
 "binaries": 0,
@@ -597,7 +600,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-26",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1490,6 +1493,14 @@
 "관리자 권한(sudo) 사용"
 ],
 "skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Motionsites-AI/cinematic-scroll": {
+"pushed": "2026-12-25",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
 "binaries": 0,
 "v": 3
 }
