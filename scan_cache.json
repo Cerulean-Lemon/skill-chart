@@ -367,10 +367,11 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
-"관리자 권한(sudo) 사용"
+"관리자 권한(sudo) 사용",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
 "skills": 8,
 "binaries": 0,
@@ -408,7 +409,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -445,7 +446,7 @@
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -466,7 +467,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -484,13 +485,13 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "로그인 시 자동 실행 등록"
 ],
-"skills": 10,
+"skills": 15,
 "binaries": 0,
 "v": 3
 },
@@ -519,7 +520,7 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
@@ -600,7 +601,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -938,7 +939,7 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
@@ -1485,11 +1486,11 @@
 "v": 3
 },
 "pingdotgg/t3os": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
 "skills": 0,
@@ -1501,6 +1502,14 @@
 "verdict": "safe",
 "risk": [],
 "skills": 1,
+"binaries": 0,
+"v": 3
+},
+"cscsearching/ai-api-price-calculator": {
+"pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
 "binaries": 0,
 "v": 3
 }

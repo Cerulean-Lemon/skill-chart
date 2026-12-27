@@ -17,20 +17,20 @@
   "zhenbai123/GPT-code-video-skills": 14,
   "mikutyan4/P-Accept": 15,
   "O2eg/prompt-and-agent-engineering": 16,
-  "nyosegawa/muse-talk": 17,
-  "margaretthompson1990/claude-code-skills": 18,
-  "Forgta/guidance-ai": 19,
-  "Darkgoodserver8616/universal-audio-luna-recording-system": 20,
-  "Gitsolutions39/grok-cli": 21,
-  "parkeroleg/patronus-ai": 22,
-  "free-short74/claude-agent-sdk": 23,
-  "PanShan2002/copilot-workspace": 24,
-  "kevincarter5229/claude-code-hooks": 25,
-  "forgwe958/claude-code-cli": 26,
-  "maobao-ai/banana3-25d-parallax": 27,
-  "liromanov2002/agent-e": 28,
-  "Patho60/tabby-coder": 29,
-  "manojh3670/universal-audio-thermionic-culture-vulture": 30
+  "cscsearching/ai-api-price-calculator": 17,
+  "forgwe958/claude-code-cli": 18,
+  "PanShan2002/copilot-workspace": 19,
+  "margaretthompson1990/claude-code-skills": 20,
+  "nyosegawa/muse-talk": 21,
+  "Forgta/guidance-ai": 22,
+  "Darkgoodserver8616/universal-audio-luna-recording-system": 23,
+  "kevincarter5229/claude-code-hooks": 24,
+  "liromanov2002/agent-e": 25,
+  "Gitsolutions39/grok-cli": 26,
+  "Patho60/tabby-coder": 27,
+  "manojh3670/universal-audio-thermionic-culture-vulture": 28,
+  "parkeroleg/patronus-ai": 29,
+  "crngo/mcp-cli": 30
  },
  "prev_rank": {
   "adaptyteam/paywall-expert": 1,
@@ -253,6 +253,7 @@
   "parkeroleg/patronus-ai": "2026-12-25",
   "dilmithjone/ninjaone-mcp-katalan": "2026-12-26",
   "pingdotgg/t3os": "2026-12-26",
-  "Motionsites-AI/cinematic-scroll": "2026-12-26"
+  "Motionsites-AI/cinematic-scroll": "2026-12-26",
+  "cscsearching/ai-api-price-calculator": "2026-12-27"
  }
 }
