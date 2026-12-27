@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -60,9 +60,11 @@
 "v": 3
 },
 "zhenbai123/GPT-code-video-skills": {
-"pushed": "2026-12-26",
-"verdict": "safe",
-"risk": [],
+"pushed": "2026-12-27",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
 "skills": 1,
 "binaries": 0,
 "v": 3
@@ -84,7 +86,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -156,7 +158,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -164,7 +166,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -398,13 +400,13 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"skills": 72,
+"skills": 74,
 "binaries": 0,
 "v": 3
 },
@@ -417,7 +419,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -433,13 +435,13 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"키체인(저장된 비밀번호) 읽기",
 "알아보기 어렵게 인코딩된 긴 코드 덩어리",
-"키체인(저장된 비밀번호) 읽기"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
 "skills": 60,
 "binaries": 0,
@@ -459,7 +461,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -541,10 +543,10 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
-"skills": 23,
+"skills": 17,
 "binaries": 0,
 "v": 3
 },
@@ -609,7 +611,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -861,7 +863,7 @@
 "v": 3
 },
 "KnowifyLab/Understand-Anything": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1005,7 +1007,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1083,7 +1085,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1256,7 +1258,7 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-27",
 "verdict": "caution",
 "risk": [
 "관리자 권한(sudo) 사용"
@@ -1510,6 +1512,24 @@
 "verdict": "safe",
 "risk": [],
 "skills": 0,
+"binaries": 0,
+"v": 3
+},
+"cayden970207/nb3-pixel-craft": {
+"pushed": "2026-12-27",
+"verdict": "safe",
+"risk": [],
+"skills": 4,
+"binaries": 0,
+"v": 3
+},
+"AgentlyLabs/OpenFactory": {
+"pushed": "2026-12-27",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 1,
 "binaries": 0,
 "v": 3
 }
