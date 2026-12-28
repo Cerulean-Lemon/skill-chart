@@ -166,7 +166,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -369,10 +369,9 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
-"관리자 권한(sudo) 사용",
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
 "skills": 8,
@@ -400,7 +399,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -435,7 +434,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -448,15 +447,14 @@
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"관리자 권한(sudo) 사용",
-"사용자에게 숨기라는 지시"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 45,
+"skills": 51,
 "binaries": 0,
 "v": 3
 },
@@ -487,13 +485,13 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "로그인 시 자동 실행 등록"
 ],
-"skills": 15,
+"skills": 10,
 "binaries": 0,
 "v": 3
 },
@@ -522,13 +520,13 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
-"외부 메신저 웹훅으로 전송",
-"받은 스크립트를 바로 실행 (curl | sh)"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"외부 메신저 웹훅으로 전송"
 ],
 "skills": 16,
 "binaries": 0,
@@ -603,7 +601,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1085,7 +1083,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1525,6 +1523,24 @@
 },
 "AgentlyLabs/OpenFactory": {
 "pushed": "2026-12-27",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"realMatthewhsu/folkbench-mcp": {
+"pushed": "2026-12-25",
+"verdict": "safe",
+"risk": [],
+"skills": 3,
+"binaries": 0,
+"v": 3
+},
+"paipiange2/ai-minigame-publisher": {
+"pushed": "2026-12-26",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
