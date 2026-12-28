@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -60,7 +60,7 @@
 "v": 3
 },
 "zhenbai123/GPT-code-video-skills": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -86,7 +86,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -158,7 +158,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -410,7 +410,7 @@
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -418,7 +418,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -459,7 +459,7 @@
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -467,7 +467,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -496,7 +496,7 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -512,7 +512,7 @@
 "v": 3
 },
 "blader/humanizer": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -541,7 +541,7 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -549,7 +549,7 @@
 "v": 3
 },
 "K-Dense-AI/scientific-agent-skills": {
-"pushed": "2026-12-21",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -609,7 +609,7 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -769,7 +769,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-26",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -939,12 +939,12 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
 ],
-"skills": 25,
+"skills": 26,
 "binaries": 0,
 "v": 3
 },
@@ -1005,7 +1005,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1256,7 +1256,7 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "관리자 권한(sudo) 사용"
@@ -1274,7 +1274,7 @@
 "v": 3
 },
 "atharvamhaske/viral-hook-launch": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1318,7 +1318,7 @@
 "v": 3
 },
 "hatice-smirnov/universal-audio-manley-vox-box": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1326,7 +1326,7 @@
 "v": 3
 },
 "PanShan2002/copilot-workspace": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1334,7 +1334,7 @@
 "v": 3
 },
 "grace3171/universal-audio-la-2a-silver": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1342,7 +1342,7 @@
 "v": 3
 },
 "crngo/mcp-cli": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1438,7 +1438,7 @@
 "v": 3
 },
 "manojh3670/universal-audio-thermionic-culture-vulture": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1446,7 +1446,7 @@
 "v": 3
 },
 "naveensite9/universal-audio-1176-classic-limiter": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1470,7 +1470,7 @@
 "v": 3
 },
 "parkeroleg/patronus-ai": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1478,7 +1478,7 @@
 "v": 3
 },
 "dilmithjone/ninjaone-mcp-katalan": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1522,7 +1522,7 @@
 "v": 3
 },
 "AgentlyLabs/OpenFactory": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-28",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1545,6 +1545,122 @@
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"farrashaykar/not-just-x": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"LiteLoaderCC/LiteloaderCC": {
+"pushed": "2026-12-28",
+"verdict": "caution",
+"risk": [
+"실행 파일(프로그램 바이너리) 포함"
+],
+"skills": 0,
+"binaries": 2,
+"v": 3
+},
+"sherwinvishesh/bungee": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"QiuChenly/how-qiuchenly-works": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 5,
+"binaries": 0,
+"v": 3
+},
+"binkljinokef/anthropics-skills": {
+"pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"boraiks/illustrate": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"Serion89/gamedev": {
+"pushed": "2026-12-26",
+"verdict": "unchecked",
+"risk": [
+"검사 오류: TimeoutExpired"
+],
+"v": 3
+},
+"hungphamwp/bo-anh-dien-anh-ai": {
+"pushed": "2026-12-23",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"Octobersama/android-jailbreak-skills": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"CaoGongce02/insight-research-skills": {
+"pushed": "2026-12-25",
+"verdict": "safe",
+"risk": [],
+"skills": 7,
+"binaries": 0,
+"v": 3
+},
+"8toy/antigravity-skills": {
+"pushed": "2026-12-26",
+"verdict": "caution",
+"risk": [
+"실행 파일(프로그램 바이너리) 포함"
+],
+"skills": 43,
+"binaries": 2,
+"v": 3
+},
+"codesiddhant/3d-animator-lite": {
+"pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"aminulzisan/kinetic-reel-editor": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"KrisWuli006/ecommerce-product-image-skill": {
+"pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
 "skills": 1,
 "binaries": 0,
 "v": 3
