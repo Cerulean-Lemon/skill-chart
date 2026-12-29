@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -158,7 +158,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -166,7 +166,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -369,9 +369,10 @@
 "v": 3
 },
 "morluto/rea": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
+"관리자 권한(sudo) 사용",
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
 ],
 "skills": 8,
@@ -399,7 +400,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -418,7 +419,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -434,32 +435,28 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-28",
-"verdict": "caution",
+"pushed": "2026-12-29",
+"verdict": "unchecked",
 "risk": [
-"받은 스크립트를 바로 실행 (curl | sh)",
-"키체인(저장된 비밀번호) 읽기",
-"알아보기 어렵게 인코딩된 긴 코드 덩어리",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"용량이 커서 검사하지 못함"
 ],
-"skills": 60,
-"binaries": 0,
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"관리자 권한(sudo) 사용",
+"사용자에게 숨기라는 지시"
 ],
-"skills": 51,
+"skills": 45,
 "binaries": 0,
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -467,7 +464,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -520,13 +517,13 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
-"받은 스크립트를 바로 실행 (curl | sh)",
-"외부 메신저 웹훅으로 전송"
+"외부 메신저 웹훅으로 전송",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 16,
 "binaries": 0,
@@ -601,7 +598,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -609,13 +606,13 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"실행 파일(프로그램 바이너리) 포함",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"실행 파일(프로그램 바이너리) 포함"
 ],
 "skills": 6,
 "binaries": 1,
@@ -650,12 +647,16 @@
 "v": 2
 },
 "sickn33/agentic-awesome-skills": {
-"pushed": "2026-12-13",
-"verdict": "unchecked",
+"pushed": "2026-12-29",
+"verdict": "caution",
 "risk": [
-"용량이 커서 검사하지 못함"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"눈에 안 보이는 숨은 문자",
+"사용자에게 숨기라는 지시"
 ],
-"v": 2
+"skills": 1969,
+"binaries": 0,
+"v": 3
 },
 "reactive-resume/reactive-resume": {
 "pushed": "2026-12-13",
@@ -769,7 +770,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -939,7 +940,7 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
@@ -1083,7 +1084,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1414,7 +1415,7 @@
 "v": 3
 },
 "liromanov2002/agent-e": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1454,7 +1455,7 @@
 "v": 3
 },
 "Darkgoodserver8616/universal-audio-luna-recording-system": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1478,7 +1479,7 @@
 "v": 3
 },
 "dilmithjone/ninjaone-mcp-katalan": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1550,7 +1551,7 @@
 "v": 3
 },
 "farrashaykar/not-just-x": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1659,6 +1660,22 @@
 },
 "KrisWuli006/ecommerce-product-image-skill": {
 "pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"Momentumeuvault/chat-gpt-astra-6.3-unlimited": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"Benchmarks-Last-Exam/BenchAuditor": {
+"pushed": "2026-12-28",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
