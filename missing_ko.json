@@ -1,17 +1,1 @@
-{
- "8toy/antigravity-skills": "Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.",
- "Benchmarks-Last-Exam/BenchAuditor": "Benchmarks test AI. BenchAuditor tests the benchmarks.",
- "CaoGongce02/insight-research-skills": "见地｜我用 Claude Code 和 Codex 做科研的七个 Skills。",
- "LiteLoaderCC/LiteloaderCC": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
- "Momentumeuvault/chat-gpt-astra-6.3-unlimited": "Chat GPT Astra 6.3 Unlimited is a desktop and web interface wrapper designed to provide unrestricted access to Astra 6.3 conversational AI workflows without standard rate limits. Power users, writers, and developers use ",
- "Octobersama/android-jailbreak-skills": "安卓设备内核漏洞提权技能集",
- "QiuChenly/how-qiuchenly-works": "跟秋城落叶（qiuchenly）协作的沟通方式与思维方式规范，Claude Skill，用户原话摘抄",
- "aminulzisan/kinetic-reel-editor": "AI video editor skill for Claude, Codex, Gemini CLI and Cursor. Turns a talking-head video into a finished reel with kinetic captions, motion graphics, text behind the speaker, sound effects and music.",
- "binkljinokef/anthropics-skills": "What are Agent Skills?",
- "boraiks/illustrate": "Name a thing, get an interactive cutaway of how it works. An agent skill.",
- "codesiddhant/3d-animator-lite": "3D animation skill for Claude Code: type one sentence, get a cinematic 3D animation as MP4. Only code (three.js + shaders): no AI video model, no Blender, no credits. Text to 3D video with ocean, clouds, rain, lightning,",
- "farrashaykar/not-just-x": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
- "hungphamwp/bo-anh-dien-anh-ai": "Skill Claude Code: từ 1 tấm ảnh làm 5 bộ ảnh chân dung điện ảnh giữ nguyên khuôn mặt (40 cảnh, chạy qua Muse hoặc lấy prompt)",
- "sherwinvishesh/bungee": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
- "sickn33/agentic-awesome-skills": "4,028+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
-}
+{}
