@@ -86,7 +86,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -482,7 +482,7 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
@@ -493,7 +493,7 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1006,7 +1006,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1257,7 +1257,7 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "관리자 권한(sudo) 사용"
@@ -1375,7 +1375,7 @@
 "v": 3
 },
 "binkljinokef/hyperframes": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-27",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1399,7 +1399,7 @@
 "v": 3
 },
 "kbansal41/waves-cla-effects": {
-"pushed": "2026-12-24",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1455,7 +1455,7 @@
 "v": 3
 },
 "Darkgoodserver8616/universal-audio-luna-recording-system": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1471,7 +1471,7 @@
 "v": 3
 },
 "parkeroleg/patronus-ai": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1487,11 +1487,11 @@
 "v": 3
 },
 "pingdotgg/t3os": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "받은 스크립트를 바로 실행 (curl | sh)",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "관리자 권한(sudo) 사용"
 ],
 "skills": 0,
@@ -1515,7 +1515,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-craft": {
-"pushed": "2026-12-27",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 4,
@@ -1523,7 +1523,7 @@
 "v": 3
 },
 "AgentlyLabs/OpenFactory": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1533,7 +1533,7 @@
 "v": 3
 },
 "realMatthewhsu/folkbench-mcp": {
-"pushed": "2026-12-25",
+"pushed": "2026-12-29",
 "verdict": "safe",
 "risk": [],
 "skills": 3,
@@ -1559,7 +1559,7 @@
 "v": 3
 },
 "LiteLoaderCC/LiteloaderCC": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-29",
 "verdict": "caution",
 "risk": [
 "실행 파일(프로그램 바이너리) 포함"
@@ -1679,6 +1679,91 @@
 "verdict": "safe",
 "risk": [],
 "skills": 1,
+"binaries": 0,
+"v": 3
+},
+"superdesk-one/superdesk": {
+"pushed": "2026-12-29",
+"verdict": "safe",
+"risk": [],
+"skills": 0,
+"binaries": 0,
+"v": 3
+},
+"fournarin/claymation": {
+"pushed": "2026-12-29",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"frankchu91/elemental-agent-skills": {
+"pushed": "2026-12-29",
+"verdict": "safe",
+"risk": [],
+"skills": 3,
+"binaries": 0,
+"v": 3
+},
+"fxrnands/kisalora-animation": {
+"pushed": "2026-12-29",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"sanskarprajapati/claude-2D-animation": {
+"pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"f/face-3d-skill": {
+"pushed": "2026-12-27",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"Hash-7777/Opus-5.6_blender_motion_graphics_skill": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"ESRHENG/ai-ugc-realism-skill": {
+"pushed": "2026-12-24",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"KrisWuli006/amazon-product-research-skill": {
+"pushed": "2026-12-26",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"jidouqie/goldcage": {
+"pushed": "2026-12-29",
+"verdict": "danger",
+"risk": [
+"원격 제어 셸(리버스 셸)",
+"받은 스크립트를 바로 실행 (curl | sh)",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"로그인 시 자동 실행 등록"
+],
+"skills": 0,
 "binaries": 0,
 "v": 3
 }
