@@ -1,13 +1,1 @@
-{
- "ESRHENG/ai-ugc-realism-skill": "Agent skill for photorealistic phone-shot UGC-style AI video: six realism rules, character sheet, product references, ten-block prompt structure.",
- "Hash-7777/Opus-5.6_blender_motion_graphics_skill": "Text in, film out: an open source AI agent skill that turns one sentence into a 3D motion graphics video in Blender, with voice cloning, original music and hooks built on psychology.",
- "KrisWuli006/amazon-product-research-skill": "亚马逊选品与竞品分析 AI Skill｜Amazon Product Research for Codex. 分析 ASIN、竞品 Listing、关键词和买家评论，离线计算品牌集中度，生成选品报告与图表。",
- "f/face-3d-skill": "Claude Code skill: turn a few phone videos of your face into a realistic 3D head that moves, in the browser and in Blender",
- "fournarin/claymation": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
- "frankchu91/elemental-agent-skills": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
- "fxrnands/kisalora-animation": "Skill Claude untuk membuat short animasi kartun 2.5D berbahasa Indonesia: dari ide, naskah, dan storyboard sampai video siap render, lengkap dengan subtitle dan thumbnail.",
- "jotage0410/genealogia-brasil": "Métodos, listas de arquivos e ajuda para pesquisar a história da sua família no Brasil. Mande o link no Claude e converse. Cresce com quem usa e contribui.",
- "paipiange2/easygame": "拍片哥EasyGame（原 ai-minigame-publisher）— AI 小游戏多平台一键发布与小白可视化工作台（400+ OpenGame 模板、扫码/填 Key 登录、可选 AI 二创、17 平台一键上架）| Visual studio & one-click publisher for 17 platforms",
- "sanskarprajapati/claude-2D-animation": "A skill that lets Claude make short 2D cartoon clips with voice, lip sync and sound. Works with any image tool.",
- "superdesk-one/superdesk": "Tokenized stocks next to the real share price, and 22 market radars for crypto and stocks. Runs in the browser, with an MCP server for AI agents."
-}
+{}
