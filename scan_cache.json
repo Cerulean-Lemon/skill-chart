@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -86,7 +86,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -158,7 +158,7 @@
 "v": 3
 },
 "NVlabs/nanolize": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -166,7 +166,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -399,7 +399,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -426,7 +426,7 @@
 "v": 3
 },
 "addyosmani/agent-skills": {
-"pushed": "2026-12-23",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -462,7 +462,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -491,10 +491,10 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
-"skills": 1,
+"skills": 2,
 "binaries": 0,
 "v": 3
 },
@@ -507,7 +507,7 @@
 "v": 3
 },
 "blader/humanizer": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -604,13 +604,13 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
-"실행 파일(프로그램 바이너리) 포함"
+"실행 파일(프로그램 바이너리) 포함",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
 "skills": 6,
 "binaries": 1,
@@ -645,14 +645,14 @@
 "v": 2
 },
 "sickn33/agentic-awesome-skills": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "눈에 안 보이는 숨은 문자",
 "사용자에게 숨기라는 지시"
 ],
-"skills": 1969,
+"skills": 2555,
 "binaries": 0,
 "v": 3
 },
@@ -1004,7 +1004,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1513,7 +1513,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-craft": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 4,
@@ -1549,7 +1549,7 @@
 "v": 3
 },
 "farrashaykar/not-just-x": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1557,7 +1557,7 @@
 "v": 3
 },
 "LiteLoaderCC/LiteloaderCC": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "caution",
 "risk": [
 "실행 파일(프로그램 바이너리) 포함"
@@ -1673,7 +1673,7 @@
 "v": 3
 },
 "Benchmarks-Last-Exam/BenchAuditor": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1697,7 +1697,7 @@
 "v": 3
 },
 "frankchu91/elemental-agent-skills": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 3,
@@ -1705,7 +1705,7 @@
 "v": 3
 },
 "fxrnands/kisalora-animation": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1729,7 +1729,7 @@
 "v": 3
 },
 "Hash-7777/Opus-5.6_blender_motion_graphics_skill": {
-"pushed": "2026-12-28",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1766,7 +1766,7 @@
 "v": 3
 },
 "jotage0410/genealogia-brasil": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -1779,6 +1779,38 @@
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
 ],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"DeadInternetStudios/wet-pixels": {
+"pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"xraymemory/shrooms.md": {
+"pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"luisMDev/game-mechanics-skill": {
+"pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"ghostayame/data-broker-opt-out-skill": {
+"pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
 "skills": 1,
 "binaries": 0,
 "v": 3
