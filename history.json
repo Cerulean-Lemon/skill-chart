@@ -2,9 +2,9 @@
  "date": "2026-12-31",
  "rising_rank": {
   "DeadInternetStudios/wet-pixels": 1,
-  "lymvista/DeskDive": 2,
-  "LiteLoaderCC/LiteloaderCC": 3,
-  "xraymemory/shrooms.md": 4,
+  "xraymemory/shrooms.md": 2,
+  "lymvista/DeskDive": 3,
+  "LiteLoaderCC/LiteloaderCC": 4,
   "luisMDev/game-mechanics-skill": 5,
   "doorlessai/explainer-video": 6,
   "farrashaykar/not-just-x": 7,
@@ -16,12 +16,12 @@
   "adaptyteam/paywall-expert": 13,
   "nexu-io/opentv": 14,
   "NVlabs/nanolize": 15,
-  "erkamyaman/sleepytoken": 16,
-  "cayden970207/nb3-pixel-craft": 17,
-  "ghostayame/data-broker-opt-out-skill": 18,
+  "ghostayame/data-broker-opt-out-skill": 16,
+  "erkamyaman/sleepytoken": 17,
+  "cayden970207/nb3-pixel-craft": 18,
   "frankchu91/elemental-agent-skills": 19,
-  "jotage0410/genealogia-brasil": 20,
-  "realMatthewhsu/folkbench-mcp": 21,
+  "realMatthewhsu/folkbench-mcp": 20,
+  "jotage0410/genealogia-brasil": 21,
   "sherwinvishesh/bungee": 22,
   "fournarin/claymation": 23,
   "zhenbai123/GPT-code-video-skills": 24,
@@ -289,6 +289,7 @@
   "DeadInternetStudios/wet-pixels": "2026-12-31",
   "xraymemory/shrooms.md": "2026-12-31",
   "luisMDev/game-mechanics-skill": "2026-12-31",
-  "ghostayame/data-broker-opt-out-skill": "2026-12-31"
+  "ghostayame/data-broker-opt-out-skill": "2026-12-31",
+  "gokayfem/conceptual-smooth-rigging": "2026-12-31"
  }
 }

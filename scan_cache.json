@@ -434,7 +434,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -442,19 +442,20 @@
 "v": 3
 },
 "paperclipai/paperclip": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"관리자 권한(sudo) 사용",
+"사용자에게 숨기라는 지시"
 ],
-"skills": 51,
+"skills": 45,
 "binaries": 0,
 "v": 3
 },
 "nexu-io/open-design": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -480,13 +481,13 @@
 "v": 3
 },
 "career-ops-hq/career-ops": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "로그인 시 자동 실행 등록"
 ],
-"skills": 10,
+"skills": 15,
 "binaries": 0,
 "v": 3
 },
@@ -515,13 +516,13 @@
 "v": 3
 },
 "code-yeongyu/oh-my-openagent": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "danger",
 "risk": [
 "인터넷에서 받은 내용을 풀어서 바로 실행",
 "설치할 때 자동 실행되는 스크립트(postinstall)",
-"받은 스크립트를 바로 실행 (curl | sh)",
-"외부 메신저 웹훅으로 전송"
+"외부 메신저 웹훅으로 전송",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 16,
 "binaries": 0,
@@ -596,7 +597,7 @@
 "v": 2
 },
 "hesreallyhim/awesome-claude-code": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -938,7 +939,7 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
@@ -1082,7 +1083,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1397,7 +1398,7 @@
 "v": 3
 },
 "kbansal41/waves-cla-effects": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1453,7 +1454,7 @@
 "v": 3
 },
 "Darkgoodserver8616/universal-audio-luna-recording-system": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1469,7 +1470,7 @@
 "v": 3
 },
 "parkeroleg/patronus-ai": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1485,12 +1486,12 @@
 "v": 3
 },
 "pingdotgg/t3os": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
-"받은 스크립트를 바로 실행 (curl | sh)",
-"관리자 권한(sudo) 사용"
+"관리자 권한(sudo) 사용",
+"받은 스크립트를 바로 실행 (curl | sh)"
 ],
 "skills": 0,
 "binaries": 0,
@@ -1521,7 +1522,7 @@
 "v": 3
 },
 "AgentlyLabs/OpenFactory": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1549,7 +1550,7 @@
 "v": 3
 },
 "farrashaykar/not-just-x": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1753,12 +1754,12 @@
 "v": 3
 },
 "jidouqie/goldcage": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-30",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
-"받은 스크립트를 바로 실행 (curl | sh)",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"받은 스크립트를 바로 실행 (curl | sh)",
 "로그인 시 자동 실행 등록"
 ],
 "skills": 0,
@@ -1766,10 +1767,10 @@
 "v": 3
 },
 "jotage0410/genealogia-brasil": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
-"skills": 17,
+"skills": 18,
 "binaries": 0,
 "v": 3
 },
@@ -1792,7 +1793,7 @@
 "v": 3
 },
 "xraymemory/shrooms.md": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1808,6 +1809,14 @@
 "v": 3
 },
 "ghostayame/data-broker-opt-out-skill": {
+"pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"gokayfem/conceptual-smooth-rigging": {
 "pushed": "2026-12-30",
 "verdict": "safe",
 "risk": [],
