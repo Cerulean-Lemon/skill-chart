@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -86,7 +86,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -166,7 +166,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -399,7 +399,7 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
@@ -418,7 +418,7 @@
 "v": 3
 },
 "pbakaus/impeccable": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 26,
@@ -463,7 +463,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -492,7 +492,7 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -605,13 +605,13 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
-"실행 파일(프로그램 바이너리) 포함",
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
+"실행 파일(프로그램 바이너리) 포함"
 ],
 "skills": 6,
 "binaries": 1,
@@ -646,14 +646,14 @@
 "v": 2
 },
 "sickn33/agentic-awesome-skills": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "눈에 안 보이는 숨은 문자",
 "사용자에게 숨기라는 지시"
 ],
-"skills": 2555,
+"skills": 1943,
 "binaries": 0,
 "v": 3
 },
@@ -769,7 +769,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-29",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -1005,7 +1005,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1374,11 +1374,11 @@
 "v": 3
 },
 "binkljinokef/hyperframes": {
-"pushed": "2026-12-27",
-"verdict": "safe",
-"risk": [],
-"skills": 0,
-"binaries": 0,
+"pushed": "2026-12-31",
+"verdict": "unchecked",
+"risk": [
+"내려받지 못함"
+],
 "v": 3
 },
 "margaretthompson1990/claude-code-skills": {
@@ -1514,7 +1514,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-craft": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 4,
@@ -1558,7 +1558,7 @@
 "v": 3
 },
 "LiteLoaderCC/LiteloaderCC": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "실행 파일(프로그램 바이너리) 포함"
@@ -1690,7 +1690,7 @@
 "v": 3
 },
 "fournarin/claymation": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1754,7 +1754,7 @@
 "v": 3
 },
 "jidouqie/goldcage": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1775,7 +1775,7 @@
 "v": 3
 },
 "paipiange2/easygame": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1785,7 +1785,7 @@
 "v": 3
 },
 "DeadInternetStudios/wet-pixels": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1801,7 +1801,7 @@
 "v": 3
 },
 "luisMDev/game-mechanics-skill": {
-"pushed": "2026-12-30",
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1818,6 +1818,48 @@
 },
 "gokayfem/conceptual-smooth-rigging": {
 "pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"yasirnoori/unslop-dashboard": {
+"pushed": "2026-12-31",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"sunmodza/picgrep": {
+"pushed": "2026-12-31",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 4,
+"binaries": 0,
+"v": 3
+},
+"starl3xx/ethical-genealogy-agent-kit": {
+"pushed": "2026-12-31",
+"verdict": "safe",
+"risk": [],
+"skills": 6,
+"binaries": 0,
+"v": 3
+},
+"Pythonation/saql-3d-stores": {
+"pushed": "2026-12-27",
+"verdict": "safe",
+"risk": [],
+"skills": 3,
+"binaries": 0,
+"v": 3
+},
+"aigogogo123/opd2515-ipados27-flasher": {
+"pushed": "2026-12-31",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
