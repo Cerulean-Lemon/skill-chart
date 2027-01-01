@@ -1,1 +1,14 @@
-{}
+{
+ "Asakitan/midolan-atelier-skills": "米多岚角色画室 · 两套角色制作 Skill，从数学原画、逐笔回放到 Blender 绑定、步态和衣发模拟。含 17 张例图与复现指南。",
+ "DanisFabric/pixel-city-atlas": "Turn real places into interactive isometric pixel cities. Follow a commuter, ride a ferry and watch the city light up at dusk. An MIT-licensed agent skill for Claude Code, Codex, Cursor, Gemini CLI and OpenCode.",
+ "bikinmotion/bloodmotion": "Hyperframes alternative, written in blood language, HTML to video engine, without a browser",
+ "chenhonggang-dev/astra-playbook": "Manual Claude Code skill for tracing values across files. In four paired runs of one role-filter task, DeepSeek V4.1 Flash took 60.55% less total time with the instructions; both groups passed 4/4 functional checks.",
+ "chillchill416/single-file-html-qa": "给 AI 反复修改的单文件 HTML 做改前/改后回归检查：一条命令 12 项断言，管保护文案、打印、溢出、对比度、报错。Agent Skill + CLI，MIT。",
+ "coder-xieshijie/dev-skills": "Production-grade Agent Skills: from requirement to a verified, mergeable pull request.",
+ "kkmookhey/outpace": "Incident response toolkit for AI agents and responders: hunt logs for known attacker indicators, investigate a breach from EDR, web, database, cloud and identity logs, and write an evidence-cited report. Three Claude Cod",
+ "lusor-ai/phone-cli": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
+ "lutfur-rahman-build/ai-talking-head-reel-editor": "FREE AI talking head reel editor skill for Claude Code & AI agents — raw talking-head video to premium vertical reel with Bangla + English word-timed captions, B-roll, 3D props, SFX and music.",
+ "marcohildebrandmh-ops/booca-all-sports": "Free 3D compendium of human movement: one muscle figure, man or woman, 414 sports, 1,928 motions. See which muscle works, live in the browser. Refine motions with your own AI (MCP + skills). For animation, games and lear",
+ "wyhqyhyyzyq/step-three-view-toolkit": "三视图工具包 · V4.1 专业预览版支持按需导入 SLDPRT、独立轴测图和孔槽标注复核，保留 V3.0.2 离线与报价版。仅供工程审图。 / Three-View Drawing Toolkit · V4.1 preview adds on-demand SLDPRT import, isometric DXF placement and hole and slot checks. V3.0.2 offline and quotat",
+ "xzx34/PaperDraw": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex"
+}

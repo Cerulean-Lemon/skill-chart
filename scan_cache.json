@@ -1,6 +1,6 @@
 {
 "Misakago/langcore-live2d-studio": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -86,7 +86,7 @@
 "v": 3
 },
 "erkamyaman/sleepytoken": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -166,7 +166,7 @@
 "v": 3
 },
 "mikutyan4/P-Accept": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -399,18 +399,18 @@
 "v": 3
 },
 "garrytan/gstack": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
-"skills": 74,
+"skills": 75,
 "binaries": 0,
 "v": 3
 },
 "Leonxlnx/taste-skill": {
-"pushed": "2026-12-28",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 17,
@@ -434,7 +434,7 @@
 "v": 3
 },
 "thedotmack/claude-mem": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -461,7 +461,7 @@
 "v": 3
 },
 "tt-a1i/archify": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "unchecked",
 "risk": [
 "용량이 커서 검사하지 못함"
@@ -490,7 +490,7 @@
 "v": 3
 },
 "cathrynlavery/diagram-design": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -527,7 +527,7 @@
 "v": 3
 },
 "ayghri/i-have-adhd": {
-"pushed": "2026-12-10",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 2,
@@ -535,10 +535,10 @@
 "v": 3
 },
 "emilkowalski/skills": {
-"pushed": "2026-12-28",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
-"skills": 17,
+"skills": 18,
 "binaries": 0,
 "v": 3
 },
@@ -603,11 +603,11 @@
 "v": 3
 },
 "alibaba/open-code-review": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
-"설치할 때 자동 실행되는 스크립트(postinstall)",
 "받은 스크립트를 바로 실행 (curl | sh)",
+"설치할 때 자동 실행되는 스크립트(postinstall)",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "실행 파일(프로그램 바이너리) 포함"
 ],
@@ -644,14 +644,14 @@
 "v": 2
 },
 "sickn33/agentic-awesome-skills": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)",
-"눈에 안 보이는 숨은 문자",
-"사용자에게 숨기라는 지시"
+"사용자에게 숨기라는 지시",
+"눈에 안 보이는 숨은 문자"
 ],
-"skills": 1943,
+"skills": 3464,
 "binaries": 0,
 "v": 3
 },
@@ -767,7 +767,7 @@
 "v": 3
 },
 "doorlessai/explainer-video": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
 "알아보기 어렵게 인코딩된 긴 코드 덩어리"
@@ -937,12 +937,12 @@
 "v": 3
 },
 "nexu-io/opentv": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
 "설치할 때 자동 실행되는 스크립트(postinstall)"
 ],
-"skills": 27,
+"skills": 28,
 "binaries": 0,
 "v": 3
 },
@@ -1003,7 +1003,7 @@
 "v": 3
 },
 "xuliang2024/lowb": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1081,7 +1081,7 @@
 "v": 3
 },
 "mirabase/mirabase": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "danger",
 "risk": [
 "원격 제어 셸(리버스 셸)",
@@ -1089,7 +1089,7 @@
 "받은 스크립트를 바로 실행 (curl | sh)",
 "SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
-"skills": 0,
+"skills": 1,
 "binaries": 0,
 "v": 3
 },
@@ -1254,9 +1254,10 @@
 "v": 3
 },
 "lymvista/DeskDive": {
-"pushed": "2026-12-29",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
 "관리자 권한(sudo) 사용"
 ],
 "skills": 1,
@@ -1484,12 +1485,12 @@
 "v": 3
 },
 "pingdotgg/t3os": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
-"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근",
 "관리자 권한(sudo) 사용",
-"받은 스크립트를 바로 실행 (curl | sh)"
+"받은 스크립트를 바로 실행 (curl | sh)",
+"SSH·클라우드 인증 정보나 브라우저 쿠키 경로 접근"
 ],
 "skills": 0,
 "binaries": 0,
@@ -1512,7 +1513,7 @@
 "v": 3
 },
 "cayden970207/nb3-pixel-craft": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 4,
@@ -1520,7 +1521,7 @@
 "v": 3
 },
 "AgentlyLabs/OpenFactory": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "caution",
 "risk": [
 "받은 스크립트를 바로 실행 (curl | sh)"
@@ -1548,7 +1549,7 @@
 "v": 3
 },
 "farrashaykar/not-just-x": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1680,7 +1681,7 @@
 "v": 3
 },
 "superdesk-one/superdesk": {
-"pushed": "2026-12-29",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 0,
@@ -1688,7 +1689,7 @@
 "v": 3
 },
 "fournarin/claymation": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1765,7 +1766,7 @@
 "v": 3
 },
 "jotage0410/genealogia-brasil": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 18,
@@ -1783,7 +1784,7 @@
 "v": 3
 },
 "DeadInternetStudios/wet-pixels": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 1,
@@ -1841,7 +1842,7 @@
 "v": 3
 },
 "starl3xx/ethical-genealogy-agent-kit": {
-"pushed": "2026-12-31",
+"pushed": "2027-01-01",
 "verdict": "safe",
 "risk": [],
 "skills": 6,
@@ -1862,6 +1863,115 @@
 "risk": [],
 "skills": 1,
 "binaries": 0,
+"v": 3
+},
+"marcohildebrandmh-ops/booca-all-sports": {
+"pushed": "2026-12-31",
+"verdict": "caution",
+"risk": [
+"실행 파일(프로그램 바이너리) 포함",
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
+],
+"skills": 2,
+"binaries": 2361,
+"v": 3
+},
+"lusor-ai/phone-cli": {
+"pushed": "2027-01-01",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)"
+],
+"skills": 3,
+"binaries": 0,
+"v": 3
+},
+"lutfur-rahman-build/ai-talking-head-reel-editor": {
+"pushed": "2026-12-30",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"chenhonggang-dev/astra-playbook": {
+"pushed": "2026-12-31",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0,
+"v": 3
+},
+"Asakitan/midolan-atelier-skills": {
+"pushed": "2027-01-01",
+"verdict": "safe",
+"risk": [],
+"skills": 2,
+"binaries": 0,
+"v": 3
+},
+"kkmookhey/outpace": {
+"pushed": "2027-01-01",
+"verdict": "safe",
+"risk": [],
+"skills": 3,
+"binaries": 0,
+"v": 3
+},
+"chillchill416/single-file-html-qa": {
+"pushed": "2026-12-28",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"wyhqyhyyzyq/step-three-view-toolkit": {
+"pushed": "2027-01-01",
+"verdict": "safe",
+"risk": [],
+"skills": 14,
+"binaries": 0,
+"v": 3
+},
+"DanisFabric/pixel-city-atlas": {
+"pushed": "2027-01-01",
+"verdict": "caution",
+"risk": [
+"알아보기 어렵게 인코딩된 긴 코드 덩어리"
+],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"coder-xieshijie/dev-skills": {
+"pushed": "2026-12-29",
+"verdict": "caution",
+"risk": [
+"눈에 안 보이는 숨은 문자"
+],
+"skills": 8,
+"binaries": 0,
+"v": 3
+},
+"xzx34/PaperDraw": {
+"pushed": "2027-01-01",
+"verdict": "safe",
+"risk": [],
+"skills": 1,
+"binaries": 0,
+"v": 3
+},
+"bikinmotion/bloodmotion": {
+"pushed": "2027-01-01",
+"verdict": "caution",
+"risk": [
+"받은 스크립트를 바로 실행 (curl | sh)",
+"실행 파일(프로그램 바이너리) 포함",
+"관리자 권한(sudo) 사용"
+],
+"skills": 1,
+"binaries": 12,
 "v": 3
 }
 }
