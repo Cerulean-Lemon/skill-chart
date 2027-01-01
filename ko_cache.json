@@ -192,5 +192,17 @@
  "xuliang2024/lowb": "ChatGPT·Claude 등 AI 구독권과 API 중계 서비스 최저가를 비교해요",
  "yasirnoori/unslop-dashboard": "AI로 대충 만든 티 나는 대시보드를 디자이너가 만든 듯 다듬어 줘요",
  "zeeekh35k/skills": "사칭 의심, 설치 주의: 개발 스킬을 모았다는 저장소",
- "zhenbai123/GPT-code-video-skills": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원"
+ "zhenbai123/GPT-code-video-skills": "코드로 영상을 만드는 스킬 662개 통합 팩. 영상 프롬프트 역추출 지원",
+ "Asakitan/midolan-atelier-skills": "캐릭터 원화부터 블렌더 리깅, 걸음걸이, 옷·머리 움직임까지 만드는 중국어 스킬",
+ "DanisFabric/pixel-city-atlas": "실제 장소를 돌아다닐 수 있는 입체 픽셀 도시로 만들어 줘요",
+ "bikinmotion/bloodmotion": "브라우저 없이 HTML을 영상으로 뽑아 주는 Hyperframes 대체 도구",
+ "chenhonggang-dev/astra-playbook": "여러 파일에 흩어진 값의 흐름을 따라가며 코드를 확인하게 돕는 스킬",
+ "chillchill416/single-file-html-qa": "AI로 고친 HTML 페이지가 깨지지 않았는지 전후를 비교해 점검해 줘요",
+ "coder-xieshijie/dev-skills": "요구사항 정리부터 검증된 코드 제출까지 개발 과정을 이끄는 스킬 모음",
+ "kkmookhey/outpace": "해킹 사고의 로그를 추적해 원인을 찾고 근거를 담은 보고서를 써 줘요",
+ "lusor-ai/phone-cli": "AI가 실제 아이폰과 안드로이드폰을 직접 조작하게 해 주는 도구",
+ "lutfur-rahman-build/ai-talking-head-reel-editor": "말하는 영상을 자막·보조 화면·효과음까지 넣은 세로 릴스로 편집해 줘요 (영어·벵골어)",
+ "marcohildebrandmh-ops/booca-all-sports": "스포츠 414종의 동작과 쓰이는 근육을 3D로 보여 주는 무료 자료집",
+ "wyhqyhyyzyq/step-three-view-toolkit": "3D 설계 파일을 삼면도로 바꾸고 치수 표기를 점검하는 중국어 도구",
+ "xzx34/PaperDraw": "논문에 들어갈 그림과 표를 AI가 그려 주는 도구"
 }
